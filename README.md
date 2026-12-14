@@ -20,7 +20,7 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 ## Installieren
 
 * **Android (Beta):** APK unter [Releases](https://github.com/Hadewin666/verda-stelo/releases) herunterladen. Bequemer geht es mit [Obtainium](https://obtainium.imranr.dev/): Repository-Adresse eintragen, dann kommen Updates automatisch.
-* **F-Droid:** geplant
+* **F-Droid:** beantragt
 
 ## Aufbau
 
@@ -73,3 +73,9 @@ Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der 
 * Maskottchen: [@almostdesigner](https://github.com/almostdesigner), CC BY-SA 4.0
 * Sprachausgabe: erzeugt mit [eSpeak NG](https://github.com/espeak-ng/espeak-ng)
 * Soundeffekte: eigens erzeugt, CC0
+
+## Entstehung
+
+Verda Stelo ist mit umfangreicher Hilfe eines KI-Assistenten (Claude von Anthropic) entstanden. Große Teile des Android-Codes, der Anpassungen an LibreLingo, der Build-Skripte und der Kursinhalte hat die KI geschrieben. Ich teste die App selbst und pflege das Projekt. Gerade beim Kurs freue ich mich über Korrekturen von Esperanto-Sprechenden.
+
+> **English:** This app was developed with substantial help from an AI assistant (Claude by Anthropic), which wrote large parts of the code and course content. I test the app myself and maintain the project. Corrections, especially to the course, are very welcome.
