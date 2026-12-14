@@ -1,0 +1,50 @@
+# Wird beim Start per envsubst ausgefuellt (HA_WEBHOOK_URL aus docker-compose)
+server {
+    listen 80;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+    # relative Weiterleitungen, damit es hinter Caddy/Reverse-Proxy sauber klappt
+    absolute_redirect off;
+
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+
+    # Docker-internes DNS, falls HA_WEBHOOK_URL einen Hostnamen enthaelt
+    resolver 127.0.0.11 ipv6=off valid=30s;
+    set $ha_webhook "${HA_WEBHOOK_URL}";
+
+    location / {
+        # Unbekannte Seiten bekommen die App-Shell (Client-Routing)
+        try_files $uri $uri/ $uri/index.html /service-worker-index.html;
+    }
+
+    # Service Worker und Manifest nie lange zwischenspeichern, sonst kommen Updates nicht an
+    location = /service-worker.js {
+        add_header Cache-Control "no-cache";
+        try_files $uri =404;
+    }
+    location = /manifest.json {
+        add_header Cache-Control "no-cache";
+        try_files $uri =404;
+    }
+
+    # Gebaute Dateien haben Hash-Namen und duerfen ewig im Cache bleiben
+    location /client/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        try_files $uri =404;
+    }
+
+    # "Lektion geschafft" -> optional an Home Assistant weiterreichen
+    location = /api/geuebt {
+        if ($ha_webhook = "") {
+            return 204;
+        }
+        proxy_method POST;
+        proxy_set_header Content-Length 0;
+        proxy_pass_request_body off;
+        proxy_pass $ha_webhook$is_args$args;
+        proxy_connect_timeout 3s;
+        proxy_read_timeout 5s;
+    }
+}

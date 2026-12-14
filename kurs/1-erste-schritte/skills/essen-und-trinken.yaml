@@ -1,0 +1,117 @@
+Skill:
+  Name: Essen und Trinken
+  Id: 4
+  Thumbnails:
+  - 🍞
+  - 💧
+  - ☕
+New words:
+- Word: pano
+  Translation: Brot
+  Images:
+  - 🍞
+  - 🍞
+  - 🍞
+- Word: akvo
+  Translation: Wasser
+  Images:
+  - 💧
+  - 💧
+  - 💧
+- Word: kafo
+  Translation: Kaffee
+  Images:
+  - ☕
+  - ☕
+  - ☕
+- Word: teo
+  Translation: Tee
+  Images:
+  - 🍵
+  - 🍵
+  - 🍵
+- Word: lakto
+  Translation: Milch
+  Images:
+  - 🥛
+  - 🥛
+  - 🥛
+- Word: pomo
+  Translation: Apfel
+  Images:
+  - 🍎
+  - 🍎
+  - 🍎
+- Word: fromaĝo
+  Translation: Käse
+  Images:
+  - 🧀
+  - 🧀
+  - 🧀
+- Word: manĝi
+  Translation: essen
+- Word: trinki
+  Translation: trinken
+- Word: ŝati
+  Translation: mögen
+Phrases:
+- Phrase: Mi manĝas panon.
+  Translation: Ich esse Brot.
+- Phrase: Vi trinkas kafon.
+  Translation: Du trinkst Kaffee.
+- Phrase: Ŝi trinkas teon kaj akvon.
+  Translation: Sie trinkt Tee und Wasser.
+- Phrase: La kato trinkas lakton.
+  Translation: Die Katze trinkt Milch.
+- Phrase: Ĉu vi manĝas fromaĝon?
+  Translation: Isst du Käse?
+- Phrase: Li manĝas pomon.
+  Translation: Er isst einen Apfel.
+- Phrase: Mi ŝatas kafon.
+  Translation: Ich mag Kaffee.
+- Phrase: La hundo manĝas fiŝon.
+  Translation: Der Hund isst Fisch.
+  Alternative translations:
+  - Der Hund frisst Fisch.
+Mini-dictionary:
+  Esperanto:
+  - manĝas:
+    - isst
+    - esse
+    - essen
+  - panon: Brot (Akkusativ)
+  - trinkas:
+    - trinkt
+    - trinke
+    - trinkst
+  - kafon: Kaffee (Akkusativ)
+  - teon: Tee (Akkusativ)
+  - akvon: Wasser (Akkusativ)
+  - lakton: Milch (Akkusativ)
+  - fromaĝon: Käse (Akkusativ)
+  - pomon: Apfel (Akkusativ)
+  - ŝatas:
+    - mag
+    - mögen
+  - fiŝon: Fisch (Akkusativ)
+  Deutsch:
+  - Brot: pano
+  - Wasser: akvo
+  - Kaffee: kafo
+  - Tee: teo
+  - Milch: lakto
+  - Apfel: pomo
+  - Käse: fromaĝo
+  - essen:
+    - manĝi
+    - manĝas
+  - trinken:
+    - trinki
+    - trinkas
+  - mögen: ŝati
+  - esse: manĝas
+  - trinkst: trinkas
+  - trinkt: trinkas
+  - Isst: manĝas
+  - einen: (entfällt in Esperanto)
+  - mag: ŝatas

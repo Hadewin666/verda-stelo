@@ -1,0 +1,148 @@
+Skill:
+  Name: Begrüßung
+  Id: 1
+  Thumbnails:
+  - 👋
+  - 🙏
+  - 👍
+New words:
+- Word: saluton
+  Translation: Hallo
+  Also accepted:
+  - Hi
+  - Servus
+  Images:
+  - 👋
+  - 👋
+  - 👋
+- Word: dankon
+  Translation: danke
+  Also accepted:
+  - Dankeschön
+  Images:
+  - 🙏
+  - 🙏
+  - 🙏
+- Word: jes
+  Translation: ja
+  Images:
+  - 👍
+  - 👍
+  - 👍
+- Word: ne
+  Translation: nein
+  Images:
+  - 👎
+  - 👎
+  - 👎
+- Word: bonvolu
+  Translation: bitte
+- Word: ĝis revido
+  Synonyms:
+  - ĝis
+  Translation: auf Wiedersehen
+  Also accepted:
+  - tschüss
+  Images:
+  - 🚪
+  - 🚪
+  - 🚪
+- Word: bonan tagon
+  Translation: guten Tag
+  Images:
+  - ☀️
+  - ☀️
+  - ☀️
+- Word: bonan matenon
+  Translation: guten Morgen
+  Images:
+  - 🌅
+  - 🌅
+  - 🌅
+- Word: bonan vesperon
+  Translation: guten Abend
+  Images:
+  - 🌆
+  - 🌆
+  - 🌆
+- Word: bonan nokton
+  Translation: gute Nacht
+  Images:
+  - 🌙
+  - 🌙
+  - 🌙
+Phrases:
+- Phrase: Saluton, amiko!
+  Translation: Hallo, Freund!
+- Phrase: Bonan tagon!
+  Translation: Guten Tag!
+- Phrase: Dankon, ĝis revido!
+  Alternative versions:
+  - Dankon, ĝis!
+  Translation: Danke, auf Wiedersehen!
+- Phrase: Jes, dankon.
+  Translation: Ja, danke.
+- Phrase: Ne, dankon.
+  Translation: Nein, danke.
+- Phrase: Kiel vi fartas?
+  Translation: Wie geht es dir?
+  Alternative translations:
+  - Wie geht es Ihnen?
+  - Wie geht es euch?
+  - Wie gehts dir?
+- Phrase: Mi fartas bone.
+  Translation: Mir geht es gut.
+  Alternative translations:
+  - Es geht mir gut.
+  - Mir gehts gut.
+- Phrase: Bonan nokton, amiko!
+  Translation: Gute Nacht, Freund!
+Mini-dictionary:
+  Esperanto:
+  - Saluton: Hallo
+  - amiko: Freund
+  - Bonan: guten (Akkusativ von bona)
+  - tagon: Tag (Akkusativ)
+  - Dankon: danke
+  - ĝis: bis
+  - revido: Wiedersehen
+  - Jes: ja
+  - Ne:
+    - nein
+    - nicht
+  - Kiel: wie
+  - vi:
+    - du
+    - Sie
+    - ihr
+  - fartas: geht es (farti = sich befinden)
+  - Mi: ich
+  - bone: gut (Adverb)
+  - nokton: Nacht (Akkusativ)
+  Deutsch:
+  - Hallo: saluton
+  - danke: dankon
+  - ja: jes
+  - nein: ne
+  - bitte: bonvolu
+  - auf: (auf Wiedersehen = ĝis revido)
+  - Wiedersehen: revido
+  - guten: bona / bonan
+  - Tag: tago
+  - Morgen:
+    - morgaŭ
+    - mateno (der Morgen)
+  - Abend: vespero
+  - gute: bona / bonan
+  - Nacht: nokto
+  - Freund: amiko
+  - Wie: kiel
+  - geht:
+    - iras
+    - (es geht mir = mi fartas)
+  - es: ĝi
+  - dir: al vi
+  - Mir: al mi
+  - gut:
+    - bona
+    - bone

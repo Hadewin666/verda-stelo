@@ -1,0 +1,68 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Signieren nur, wenn ein Keystore angegeben ist (GitHub Actions / lokal).
+// F-Droid baut unsigniert und signiert selbst.
+def keystorePath = System.getenv('VERDASTELO_KEYSTORE')
+
+android {
+    namespace 'io.github.hadewin666.verdastelo'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'io.github.hadewin666.verdastelo'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0-beta'
+    }
+
+    signingConfigs {
+        if (keystorePath) {
+            release {
+                storeFile file(keystorePath)
+                storePassword System.getenv('VERDASTELO_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('VERDASTELO_KEY_ALIAS')
+                keyPassword System.getenv('VERDASTELO_KEY_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keystorePath) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    // Keine Google-Abhaengigkeits-Metadaten in die APK (Wunsch von F-Droid)
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+// Die Web-App muss vorher gebaut sein (scripts/build-android-assets.sh)
+tasks.register('checkWebAssets') {
+    doLast {
+        if (!file('src/main/assets/www/course/esperanto-de/index.html').exists()) {
+            throw new GradleException('Web-App fehlt in src/main/assets/www. Bitte zuerst ' +
+                    'scripts/build-android-assets.sh im Hauptordner ausfuehren.')
+        }
+    }
+}
+tasks.named('preBuild') {
+    dependsOn 'checkWebAssets'
+}

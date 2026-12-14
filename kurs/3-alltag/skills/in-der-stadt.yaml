@@ -1,0 +1,111 @@
+Skill:
+  Name: In der Stadt
+  Id: 12
+  Thumbnails:
+  - 🏙️
+  - 🛣️
+  - 🏫
+New words:
+- Word: urbo
+  Translation: Stadt
+  Images:
+  - 🏙️
+  - 🏙️
+  - 🏙️
+- Word: strato
+  Translation: Straße
+  Images:
+  - 🛣️
+  - 🛣️
+  - 🛣️
+- Word: lernejo
+  Translation: Schule
+  Images:
+  - 🏫
+  - 🏫
+  - 🏫
+- Word: vendejo
+  Translation: Laden
+  Also accepted:
+  - Geschäft
+  Images:
+  - 🏪
+  - 🏪
+  - 🏪
+- Word: stacidomo
+  Translation: Bahnhof
+  Images:
+  - 🚉
+  - 🚉
+  - 🚉
+- Word: restoracio
+  Translation: Restaurant
+  Images:
+  - 🍽️
+  - 🍽️
+  - 🍽️
+- Word: iri
+  Translation: gehen
+- Word: veni
+  Translation: kommen
+Phrases:
+- Phrase: Mi iras al la lernejo.
+  Translation: Ich gehe zur Schule.
+  Alternative translations:
+  - Ich gehe in die Schule.
+- Phrase: La vendejo estas en la urbo.
+  Translation: Der Laden ist in der Stadt.
+  Alternative translations:
+  - Das Geschäft ist in der Stadt.
+- Phrase: Kie estas la stacidomo?
+  Translation: Wo ist der Bahnhof?
+- Phrase: Ni manĝas en restoracio.
+  Translation: Wir essen in einem Restaurant.
+- Phrase: Ŝi iras al la vendejo.
+  Translation: Sie geht zum Laden.
+  Alternative translations:
+  - Sie geht in den Laden.
+- Phrase: La strato estas longa.
+  Translation: Die Straße ist lang.
+- Phrase: Mi venas de la stacidomo.
+  Translation: Ich komme vom Bahnhof.
+Mini-dictionary:
+  Esperanto:
+  - iras:
+    - gehe
+    - geht
+  - al: zu, nach
+  - lernejo: Schule
+  - vendejo: Laden
+  - en: in
+  - urbo: Stadt
+  - stacidomo: Bahnhof
+  - restoracio: Restaurant
+  - strato: Straße
+  - longa: lang
+  - venas:
+    - komme
+    - kommt
+    - kommst
+  - de: von
+  Deutsch:
+  - Stadt: urbo
+  - Straße: strato
+  - Schule: lernejo
+  - Laden: vendejo
+  - Bahnhof: stacidomo
+  - Restaurant: restoracio
+  - gehen:
+    - iri
+    - iras
+  - kommen:
+    - veni
+    - venas
+  - gehe: iras
+  - zur: al la
+  - in: en
+  - einem: (entfällt in Esperanto)
+  - zum: al la
+  - lang: longa
+  - komme: venas
+  - vom: de la

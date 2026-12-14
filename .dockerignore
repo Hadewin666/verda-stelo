@@ -1,0 +1,5 @@
+app/node_modules
+app/apps/*/node_modules
+app/apps/web/__sapper__
+app/apps/web/src/node_modules
+.env

@@ -1,0 +1,17 @@
+[
+  {
+    "url": "",
+    "repositoryURL": "https://github.com/kantord/LibreLingo",
+    "paths": {
+      "yamlFolder": "esperanto-de",
+      "jsonFolder": "esperanto-de"
+    },
+    "deploy": true,
+    "devtoolsEnabled": false,
+    "inProduction": true,
+    "name": "esperanto-de",
+    "source": "German",
+    "target": "Esperanto",
+    "description": "Esperanto für Deutschsprachige"
+  }
+]

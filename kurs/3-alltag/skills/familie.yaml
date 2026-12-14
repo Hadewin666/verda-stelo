@@ -1,0 +1,109 @@
+Skill:
+  Name: Familie
+  Id: 9
+  Thumbnails:
+  - 👨
+  - 👩
+  - 👪
+New words:
+- Word: patro
+  Translation: Vater
+  Images:
+  - 👨
+  - 👨
+  - 👨
+- Word: patrino
+  Translation: Mutter
+  Images:
+  - 👩
+  - 👩
+  - 👩
+- Word: gepatroj
+  Translation: Eltern
+  Images:
+  - 👪
+  - 👪
+  - 👪
+- Word: frato
+  Translation: Bruder
+  Images:
+  - 👦
+  - 👦
+  - 👦
+- Word: fratino
+  Translation: Schwester
+  Images:
+  - 👧
+  - 👧
+  - 👧
+- Word: filo
+  Translation: Sohn
+- Word: filino
+  Translation: Tochter
+- Word: edzo
+  Translation: Ehemann
+  Also accepted:
+  - Mann
+  Images:
+  - 🤵
+  - 🤵
+  - 🤵
+- Word: edzino
+  Translation: Ehefrau
+  Also accepted:
+  - Frau
+  Images:
+  - 👰
+  - 👰
+  - 👰
+Phrases:
+- Phrase: Mia patro kaj mia patrino
+  Translation: Mein Vater und meine Mutter
+- Phrase: Miaj gepatroj havas tri infanojn.
+  Translation: Meine Eltern haben drei Kinder.
+- Phrase: Ĉu vi havas fraton?
+  Translation: Hast du einen Bruder?
+- Phrase: Mi havas du fratinojn.
+  Translation: Ich habe zwei Schwestern.
+- Phrase: Mia edzino estas tre bela.
+  Translation: Meine Frau ist sehr schön.
+- Phrase: Ŝia filo estas malgranda.
+  Translation: Ihr Sohn ist klein.
+- Phrase: Lia filino havas katon.
+  Translation: Seine Tochter hat eine Katze.
+- Phrase: Nia familio estas granda.
+  Translation: Unsere Familie ist groß.
+Mini-dictionary:
+  Esperanto:
+  - patro: Vater
+  - patrino: Mutter
+  - gepatroj: Eltern
+  - infanojn: Kinder (Akkusativ)
+  - fraton: Bruder (Akkusativ)
+  - fratinojn: Schwestern (Akkusativ)
+  - edzino: Ehefrau
+  - Ŝia: ihr, ihre (von ŝi)
+  - filo: Sohn
+  - Lia: sein, seine
+  - filino: Tochter
+  - katon: Katze (Akkusativ)
+  - Nia: unser, unsere
+  - familio: Familie
+  Deutsch:
+  - Vater: patro
+  - Mutter: patrino
+  - Eltern: gepatroj
+  - Bruder: frato
+  - Schwester: fratino
+  - Sohn: filo
+  - Tochter: filino
+  - Ehemann: edzo
+  - Ehefrau: edzino
+  - Schwestern: fratinoj
+  - Ihr:
+    - ŝia
+    - ilia
+    - vi
+  - Seine: lia
+  - Unsere: nia
+  - Familie: familio

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verda Stelo</string>
+    <string name="reminder_channel">Tägliche Erinnerung</string>
+    <string name="reminder_title">Saluton! Zeit für Esperanto 🌟</string>
+    <string name="reminder_text">Dein Tagesziel wartet noch auf dich. Ein paar Minuten reichen, damit deine Serie weiterläuft.</string>
+</resources>

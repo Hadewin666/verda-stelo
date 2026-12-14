@@ -1,0 +1,115 @@
+Skill:
+  Name: Kennenlernen
+  Id: 16
+  Thumbnails:
+  - 📛
+  - 🗺️
+  - 🇩🇪
+New words:
+- Word: nomo
+  Translation: Name
+  Images:
+  - 📛
+  - 📛
+  - 📛
+- Word: lando
+  Translation: Land
+  Images:
+  - 🗺️
+  - 🗺️
+  - 🗺️
+- Word: Germanio
+  Translation: Deutschland
+  Images:
+  - 🇩🇪
+  - 🇩🇪
+  - 🇩🇪
+- Word: loĝi
+  Translation: wohnen
+  Images:
+  - 🏘️
+  - 🏘️
+  - 🏘️
+- Word: labori
+  Translation: arbeiten
+  Images:
+  - 💼
+  - 💼
+  - 💼
+- Word: lingvo
+  Translation: Sprache
+  Images:
+  - 💬
+  - 💬
+  - 💬
+- Word: jaro
+  Translation: Jahr
+  Images:
+  - 📆
+  - 📆
+  - 📆
+Phrases:
+- Phrase: Mia nomo estas Ludoviko.
+  Translation: Mein Name ist Ludwig.
+- Phrase: Mi loĝas en Germanio.
+  Translation: Ich wohne in Deutschland.
+  Alternative translations:
+  - Ich lebe in Deutschland.
+- Phrase: El kiu lando vi venas?
+  Translation: Aus welchem Land kommst du?
+  Alternative translations:
+  - Aus welchem Land kommen Sie?
+- Phrase: Mi venas el Germanio.
+  Translation: Ich komme aus Deutschland.
+- Phrase: Kie vi laboras?
+  Translation: Wo arbeitest du?
+  Alternative translations:
+  - Wo arbeiten Sie?
+- Phrase: Mi ŝatas lerni lingvojn.
+  Translation: Ich lerne gern Sprachen.
+  Alternative translations:
+  - Ich lerne gerne Sprachen.
+- Phrase: Mi ĝojas koni vin.
+  Translation: Freut mich, dich kennenzulernen.
+  Alternative translations:
+  - Es freut mich, Sie kennenzulernen.
+- Phrase: Esperanto estas facila lingvo.
+  Translation: Esperanto ist eine leichte Sprache.
+  Alternative translations:
+  - Esperanto ist eine einfache Sprache.
+Mini-dictionary:
+  Esperanto:
+  - nomo: Name
+  - loĝas: wohne, wohnt
+  - Germanio: Deutschland
+  - El: aus
+  - lando: Land
+  - laboras:
+    - arbeitest
+    - arbeitet
+  - lingvojn: Sprachen (Akkusativ)
+  - ĝojas: freue mich (ĝoji = sich freuen)
+  - koni: kennen
+  - vin: dich, Sie (Akkusativ)
+  - Esperanto: Esperanto
+  - facila: leicht, einfach
+  - lingvo: Sprache
+  Deutsch:
+  - Name: nomo
+  - Land: lando
+  - Deutschland: Germanio
+  - wohnen: loĝi
+  - arbeiten: labori
+  - Sprache: lingvo
+  - Jahr: jaro
+  - wohne: loĝas
+  - Aus: el
+  - welchem: kiu
+  - kommst: venas
+  - arbeitest: laboras
+  - Sprachen: lingvoj
+  - Freut: ĝojigas
+  - mich: min
+  - dich: vin
+  - kennenzulernen: koni
+  - leichte: facila

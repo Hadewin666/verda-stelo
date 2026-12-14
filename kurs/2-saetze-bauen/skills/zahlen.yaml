@@ -1,0 +1,120 @@
+Skill:
+  Name: Zahlen
+  Id: 7
+  Thumbnails:
+  - 1️⃣
+  - 2️⃣
+  - 3️⃣
+New words:
+- Word: unu
+  Translation: eins
+  Images:
+  - 1️⃣
+  - 1️⃣
+  - 1️⃣
+- Word: du
+  Translation: zwei
+  Images:
+  - 2️⃣
+  - 2️⃣
+  - 2️⃣
+- Word: tri
+  Translation: drei
+  Images:
+  - 3️⃣
+  - 3️⃣
+  - 3️⃣
+- Word: kvar
+  Translation: vier
+  Images:
+  - 4️⃣
+  - 4️⃣
+  - 4️⃣
+- Word: kvin
+  Translation: fünf
+  Images:
+  - 5️⃣
+  - 5️⃣
+  - 5️⃣
+- Word: ses
+  Translation: sechs
+  Images:
+  - 6️⃣
+  - 6️⃣
+  - 6️⃣
+- Word: sep
+  Translation: sieben
+  Images:
+  - 7️⃣
+  - 7️⃣
+  - 7️⃣
+- Word: ok
+  Translation: acht
+  Images:
+  - 8️⃣
+  - 8️⃣
+  - 8️⃣
+- Word: naŭ
+  Translation: neun
+  Images:
+  - 9️⃣
+  - 9️⃣
+  - 9️⃣
+- Word: dek
+  Translation: zehn
+  Images:
+  - 🔟
+  - 🔟
+  - 🔟
+Phrases:
+- Phrase: Mi havas du katojn.
+  Translation: Ich habe zwei Katzen.
+- Phrase: Tri hundoj kaj unu kato
+  Translation: Drei Hunde und eine Katze
+- Phrase: Ŝi havas kvin librojn.
+  Translation: Sie hat fünf Bücher.
+- Phrase: Ni estas kvar amikoj.
+  Translation: Wir sind vier Freunde.
+- Phrase: Ok kaj du estas dek.
+  Translation: Acht und zwei ist zehn.
+  Alternative translations:
+  - Acht und zwei sind zehn.
+  - Acht plus zwei ist zehn.
+- Phrase: Sep tagoj
+  Translation: Sieben Tage
+- Phrase: Dek unu birdoj
+  Translation: Elf Vögel
+- Phrase: Dudek tri
+  Translation: Dreiundzwanzig
+Mini-dictionary:
+  Esperanto:
+  - du: zwei
+  - katojn: Katzen (Akkusativ)
+  - Tri: drei
+  - hundoj: Hunde
+  - unu: eins, ein
+  - kvin: fünf
+  - kvar: vier
+  - Ok: acht
+  - dek: zehn
+  - Sep: sieben
+  - tagoj: Tage
+  - birdoj: Vögel
+  - Dudek: zwanzig
+  Deutsch:
+  - eins: unu
+  - zwei: du
+  - drei: tri
+  - vier: kvar
+  - fünf: kvin
+  - sechs: ses
+  - sieben: sep
+  - acht: ok
+  - neun: naŭ
+  - zehn: dek
+  - Katzen: katoj
+  - hat: havas
+  - Tage: tagoj
+  - Elf: dek unu
+  - Vögel: birdoj
+  - Dreiundzwanzig: dudek tri

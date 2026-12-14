@@ -1,0 +1,26 @@
+Verda Stelo („Grüner Stern“) bringt dir Esperanto bei: in kurzen täglichen Lektionen, ganz ohne Konto, Werbung oder Internetverbindung.
+
+<b>Der Kurs „Esperanto für Deutschsprachige“</b>
+• 4 Module, 16 Lektionen, über 130 Wörter und 120 Sätze
+• Grammatik-Erklärung auf Deutsch zu jeder Lektion
+• Von „Saluton!“ bis zur Wortbildung mit mal-, -in-, -ej- und Co.
+
+<b>Abwechslungsreiche Übungen</b>
+• Bildkarten
+• Multiple Choice
+• Wörter eintippen, mit Sonderzeichen-Tasten und x-System (cx → ĉ)
+• Hörverständnis mit Esperanto-Sprachausgabe
+• Sätze aus Wortbausteinen bauen, in beide Richtungen
+
+<b>Dranbleiben leicht gemacht</b>
+• Tagesziel und Serie 🔥
+• Tagesaufgabe: zuerst fällige Wiederholungen, dann die nächste Lektion
+• Wiederholung in wachsenden Abständen
+• Optionale tägliche Erinnerung, nur wenn das Tagesziel noch fehlt
+
+<b>Frei und privat</b>
+• Alle Inhalte stecken in der App, sie funktioniert komplett offline
+• Kein Konto, kein Tracking, keine Werbung
+• Quelloffen (AGPL-3.0), Kursinhalte unter CC BY-SA 4.0
+
+Verda Stelo basiert auf der Lernplattform LibreLingo. Dies ist eine Beta-Version. Rückmeldungen und Verbesserungen am Kurs sind herzlich willkommen!

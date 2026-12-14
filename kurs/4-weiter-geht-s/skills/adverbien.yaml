@@ -1,0 +1,101 @@
+Skill:
+  Name: Wie? – Adverbien
+  Id: 14
+  Thumbnails:
+  - 🏃
+  - 🐢
+  - 🏡
+New words:
+- Word: rapide
+  Translation: schnell
+  Images:
+  - 🏃
+  - 🏃
+  - 🏃
+- Word: malrapide
+  Translation: langsam
+  Images:
+  - 🐢
+  - 🐢
+  - 🐢
+- Word: hejme
+  Translation: zu Hause
+  Also accepted:
+  - daheim
+  Images:
+  - 🏡
+  - 🏡
+  - 🏡
+- Word: kune
+  Translation: zusammen
+  Images:
+  - 🤝
+  - 🤝
+  - 🤝
+- Word: ankaŭ
+  Translation: auch
+- Word: ĉiam
+  Translation: immer
+- Word: neniam
+  Translation: nie
+  Also accepted:
+  - niemals
+Phrases:
+- Phrase: Vi parolas Esperanton bone.
+  Translation: Du sprichst gut Esperanto.
+  Alternative translations:
+  - Du sprichst Esperanto gut.
+- Phrase: La hundo kuras rapide.
+  Translation: Der Hund rennt schnell.
+  Alternative translations:
+  - Der Hund läuft schnell.
+- Phrase: Mi estas hejme.
+  Translation: Ich bin zu Hause.
+  Alternative translations:
+  - Ich bin daheim.
+- Phrase: Ni manĝas kune.
+  Translation: Wir essen zusammen.
+- Phrase: Bonvolu paroli malrapide.
+  Translation: Bitte sprich langsam.
+  Alternative translations:
+  - Bitte sprechen Sie langsam.
+- Phrase: Mi ankaŭ ŝatas teon.
+  Translation: Ich mag auch Tee.
+- Phrase: Li neniam trinkas kafon.
+  Translation: Er trinkt nie Kaffee.
+  Alternative translations:
+  - Er trinkt niemals Kaffee.
+- Phrase: Hodiaŭ estas malvarme.
+  Translation: Heute ist es kalt.
+- Phrase: Ŝi estas ĉiam hejme.
+  Translation: Sie ist immer zu Hause.
+Mini-dictionary:
+  Esperanto:
+  - parolas:
+    - spricht
+    - sprichst
+  - kuras:
+    - rennt
+    - läuft
+  - rapide: schnell (Adverb)
+  - hejme: zu Hause
+  - kune: zusammen
+  - Bonvolu: bitte
+  - paroli: sprechen
+  - malrapide: langsam
+  - ankaŭ: auch
+  - neniam: nie
+  - malvarme: 'kalt (Adverb: Estas malvarme = Es ist kalt)'
+  - ĉiam: immer
+  Deutsch:
+  - schnell: rapide
+  - langsam: malrapide
+  - zu: al
+  - Hause: (zu Hause = hejme)
+  - zusammen: kune
+  - auch: ankaŭ
+  - immer: ĉiam
+  - nie: neniam
+  - sprichst: parolas
+  - rennt: kuras
+  - sprich: parolu (Befehlsform)

@@ -1,0 +1,73 @@
+Skill:
+  Name: Fragen
+  Id: 11
+New words:
+- Word: kio
+  Translation: was
+- Word: kiu
+  Translation: wer
+  Also accepted:
+  - welcher
+  - welche
+  - welches
+- Word: kie
+  Translation: wo
+- Word: kiam
+  Translation: wann
+- Word: kial
+  Translation: warum
+  Also accepted:
+  - wieso
+  - weshalb
+- Word: kiel
+  Translation: wie
+- Word: kiom
+  Translation: wie viel
+- Word: tio
+  Translation: das
+Phrases:
+- Phrase: Kio estas tio?
+  Translation: Was ist das?
+- Phrase: Kiu vi estas?
+  Translation: Wer bist du?
+  Alternative translations:
+  - Wer sind Sie?
+- Phrase: Kie estas la kato?
+  Translation: Wo ist die Katze?
+- Phrase: Kiam vi manĝas?
+  Translation: Wann isst du?
+- Phrase: Kial vi lernas Esperanton?
+  Translation: Warum lernst du Esperanto?
+- Phrase: Kiel vi nomiĝas?
+  Translation: Wie heißt du?
+  Alternative translations:
+  - Wie heißen Sie?
+- Phrase: Mi nomiĝas Ludoviko.
+  Translation: Ich heiße Ludwig.
+- Phrase: Kiom da kafo vi trinkas?
+  Translation: Wie viel Kaffee trinkst du?
+Mini-dictionary:
+  Esperanto:
+  - Kio: was
+  - tio: das
+  - Kiu:
+    - wer
+    - welcher
+  - Kie: wo
+  - Kiam: wann
+  - Kial: warum
+  - nomiĝas: heißt, heiße (nomiĝi)
+  - Ludoviko: Ludwig (Zamenhofs Vorname)
+  - Kiom: wie viel
+  - da: '(bei Mengenangaben: kiom da = wie viel)'
+  Deutsch:
+  - was: kio
+  - wer: kiu
+  - wo: kie
+  - wann: kiam
+  - warum: kial
+  - viel: multe (wie viel = kiom)
+  - lernst: lernas
+  - heißt: nomiĝas
+  - heiße: nomiĝas
+  - Ludwig: Ludoviko

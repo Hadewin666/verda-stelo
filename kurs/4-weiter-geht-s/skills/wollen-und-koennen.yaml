@@ -1,0 +1,109 @@
+Skill:
+  Name: Wollen und Können
+  Id: 15
+  Thumbnails:
+  - 🗣️
+  - 💡
+  - 😴
+New words:
+- Word: voli
+  Translation: wollen
+- Word: povi
+  Translation: können
+- Word: devi
+  Translation: müssen
+- Word: paroli
+  Translation: sprechen
+  Images:
+  - 🗣️
+  - 🗣️
+  - 🗣️
+- Word: kompreni
+  Translation: verstehen
+  Images:
+  - 💡
+  - 💡
+  - 💡
+- Word: dormi
+  Translation: schlafen
+  Images:
+  - 😴
+  - 😴
+  - 😴
+- Word: legi
+  Translation: lesen
+  Images:
+  - 📖
+  - 📖
+  - 📖
+- Word: skribi
+  Translation: schreiben
+  Images:
+  - ✍️
+  - ✍️
+  - ✍️
+Phrases:
+- Phrase: Mi volas lerni Esperanton.
+  Translation: Ich will Esperanto lernen.
+  Alternative translations:
+  - Ich möchte Esperanto lernen.
+- Phrase: Ĉu vi povas paroli malrapide?
+  Translation: Kannst du langsam sprechen?
+  Alternative translations:
+  - Können Sie langsam sprechen?
+- Phrase: Mi devas iri nun.
+  Translation: Ich muss jetzt gehen.
+- Phrase: Mi ne komprenas.
+  Translation: Ich verstehe nicht.
+  Alternative translations:
+  - Ich verstehe das nicht.
+- Phrase: Ŝi volas dormi.
+  Translation: Sie will schlafen.
+  Alternative translations:
+  - Sie möchte schlafen.
+- Phrase: Ni povas legi la libron kune.
+  Translation: Wir können das Buch zusammen lesen.
+- Phrase: Ĉu vi parolas Esperanton?
+  Translation: Sprichst du Esperanto?
+  Alternative translations:
+  - Sprechen Sie Esperanto?
+- Phrase: Mi ŝatus skribi leteron.
+  Translation: Ich würde gern einen Brief schreiben.
+  Alternative translations:
+  - Ich möchte einen Brief schreiben.
+Mini-dictionary:
+  Esperanto:
+  - volas: will
+  - lerni: lernen
+  - povas:
+    - kann
+    - kannst
+  - devas: muss
+  - iri: gehen
+  - komprenas: verstehe
+  - dormi: schlafen
+  - legi: lesen
+  - libron: Buch (Akkusativ)
+  - ŝatus: würde gern, möchte
+  - skribi: schreiben
+  - leteron: Brief (Akkusativ)
+  Deutsch:
+  - wollen: voli
+  - können:
+    - povi
+    - povas
+  - müssen: devi
+  - sprechen:
+    - paroli
+    - parolas
+  - verstehen: kompreni
+  - schlafen: dormi
+  - lesen: legi
+  - schreiben: skribi
+  - will: volas
+  - Kannst: povas
+  - muss: devas
+  - verstehe: komprenas
+  - würde: '(Bedingungsform: Endung -us)'
+  - gern: (würde gern = -us)
+  - Brief: letero

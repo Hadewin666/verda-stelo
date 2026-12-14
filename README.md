@@ -1,0 +1,75 @@
+# Verda Stelo ⭐ – Esperanto lernen
+
+Eine freie, Duolingo-artige Lern-App für Esperanto, für **Deutschsprachige**.
+Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als **Web-App** auf dem eigenen Server (z. B. Raspberry Pi mit Docker).
+
+* **Kurs „Esperanto für Deutschsprachige“**: 4 Module, 16 Lektionen, 137 Wörter, 122 Sätze, Grammatik-Erklärungen auf Deutsch
+* **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
+* **Dranbleiben**: Tagesziel, Serie 🔥, Tagesaufgabe, Wiederholung in wachsenden Abständen, tägliche Erinnerung (Android-App)
+* **Frei**: kein Konto, kein Tracking, keine Werbung. Software AGPL-3.0, Kurs CC BY-SA 4.0
+
+> **English:** Verda Stelo is a free, offline Esperanto course app (currently for German speakers), based on [LibreLingo](https://github.com/kantord/LibreLingo). Contributions, especially course content and translations, are welcome.
+
+<p>
+<img src="fastlane/metadata/android/de-DE/images/phoneScreenshots/1.png" width="160">
+<img src="fastlane/metadata/android/de-DE/images/phoneScreenshots/2.png" width="160">
+<img src="fastlane/metadata/android/de-DE/images/phoneScreenshots/3.png" width="160">
+<img src="fastlane/metadata/android/de-DE/images/phoneScreenshots/5.png" width="160">
+</p>
+
+## Installieren
+
+* **Android (Beta):** APK unter [Releases](https://github.com/Hadewin666/verda-stelo/releases) herunterladen. Bequemer geht es mit [Obtainium](https://obtainium.imranr.dev/): Repository-Adresse eintragen, dann kommen Updates automatisch.
+* **F-Droid:** geplant
+
+## Aufbau
+
+```
+android/         Android-App (Java, keine Fremdbibliotheken): WebView + lokale Inhalte + Erinnerung
+app/             Web-App (angepasstes LibreLingo, Svelte/Sapper) und Kurs-Exporter (Python)
+kurs/            Der Esperanto-Kurs (LibreLingo-YAML + Grammatik-Erklärungen)
+kurs-werkzeug/   Werkzeug zum Erzeugen und Prüfen des Kurses
+fastlane/        Store-Texte und Screenshots (F-Droid)
+fdroid/          Entwurf des F-Droid-Build-Rezepts
+scripts/         Build-Skripte
+Dockerfile, docker-compose.yml, nginx/, homeassistant/   Selbst hosten als Web-App
+```
+
+## Android-App bauen
+
+Voraussetzungen: Node.js ≥ 18, Python 3 mit venv, `espeak-ng`, `lame`, JDK 17, Android SDK.
+
+```bash
+./scripts/build-android-assets.sh   # Kurs exportieren, Sprachausgabe erzeugen, Web-App bauen
+cd android && gradle assembleDebug  # oder das Projekt "android" in Android Studio öffnen
+```
+
+Release-APKs baut GitHub Actions automatisch, sobald ein Tag wie `v0.1.0-beta` gepusht wird. Die Anleitung steht in [VEROEFFENTLICHEN.md](VEROEFFENTLICHEN.md).
+
+## Als Web-App selbst hosten (Docker)
+
+```bash
+docker compose up -d --build        # danach http://<server>:8095
+```
+
+Für die Installation als Handy-App (PWA) wird HTTPS gebraucht, zum Beispiel über einen Reverse Proxy wie Caddy. Optional erinnert Home Assistant täglich ans Üben (`homeassistant/esperanto.yaml`, Webhook-Adresse in `.env`).
+
+## Kurs bearbeiten
+
+Wörter, Sätze und Emojis stehen kompakt in `kurs-werkzeug/course_data.py`, die Grammatik-Texte in `intros.py`:
+
+```bash
+cd kurs-werkzeug && pip install pyyaml && python3 build_course.py ../kurs
+```
+
+Das Werkzeug prüft, ob jedes Wort aus den Sätzen im Mini-Wörterbuch steht. Jede Lektion hat eine feste `id`, an der der Lernfortschritt hängt. Neue Lektionen bekommen deshalb immer eine neue Nummer.
+
+Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der Esperanto-Community ist sehr willkommen! 💚
+
+## Lizenzen und Dank
+
+* Software: **AGPL-3.0-or-later**. Basiert auf [LibreLingo](https://github.com/kantord/LibreLingo) von Dániel Kántor und Mitwirkenden.
+* Kursinhalte (`kurs/`): **CC BY-SA 4.0**
+* Maskottchen: [@almostdesigner](https://github.com/almostdesigner), CC BY-SA 4.0
+* Sprachausgabe: erzeugt mit [eSpeak NG](https://github.com/espeak-ng/espeak-ng)
+* Soundeffekte: eigens erzeugt, CC0

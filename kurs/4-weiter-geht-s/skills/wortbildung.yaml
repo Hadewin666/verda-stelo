@@ -1,0 +1,95 @@
+Skill:
+  Name: Wortbildung
+  Id: 13
+  Thumbnails:
+  - 👎
+  - 🐶
+  - 🏰
+New words:
+- Word: malbona
+  Translation: schlecht
+  Images:
+  - 👎
+  - 👎
+  - 👎
+- Word: hundeto
+  Translation: Hündchen
+  Images:
+  - 🐶
+  - 🐶
+  - 🐶
+- Word: domego
+  Translation: großes Haus
+  Also accepted:
+  - Villa
+  Images:
+  - 🏰
+  - 🏰
+  - 🏰
+- Word: instruisto
+  Translation: Lehrer
+  Images:
+  - 🧑‍🏫
+  - 🧑‍🏫
+  - 🧑‍🏫
+- Word: kuiristo
+  Translation: Koch
+  Images:
+  - 🧑‍🍳
+  - 🧑‍🍳
+  - 🧑‍🍳
+- Word: lernanto
+  Translation: Schüler
+  Images:
+  - 🎒
+  - 🎒
+  - 🎒
+- Word: varmega
+  Translation: heiß
+  Images:
+  - 🥵
+  - 🥵
+  - 🥵
+- Word: malvarmega
+  Translation: eiskalt
+  Images:
+  - 🥶
+  - 🥶
+  - 🥶
+Phrases:
+- Phrase: La instruisto estas bona.
+  Translation: Der Lehrer ist gut.
+- Phrase: La hundeto estas tre malgranda.
+  Translation: Das Hündchen ist sehr klein.
+- Phrase: La kafo estas varmega!
+  Translation: Der Kaffee ist heiß!
+- Phrase: Mia frato estas kuiristo.
+  Translation: Mein Bruder ist Koch.
+- Phrase: La lernantoj lernas Esperanton.
+  Translation: Die Schüler lernen Esperanto.
+- Phrase: Tio ne estas malbona.
+  Translation: Das ist nicht schlecht.
+- Phrase: La akvo estas malvarmega.
+  Translation: Das Wasser ist eiskalt.
+Mini-dictionary:
+  Esperanto:
+  - instruisto: Lehrer
+  - hundeto: Hündchen
+  - varmega: heiß
+  - frato: Bruder
+  - kuiristo: Koch
+  - lernantoj: Schüler (Mehrzahl)
+  - malbona: schlecht
+  - malvarmega: eiskalt
+  Deutsch:
+  - schlecht: malbona
+  - Hündchen: hundeto
+  - großes: granda / grandan
+  - Lehrer: instruisto
+  - Koch: kuiristo
+  - Schüler:
+    - lernanto
+    - lernantoj
+  - heiß: varmega
+  - eiskalt: malvarmega
+  - nicht: ne

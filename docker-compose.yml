@@ -1,0 +1,12 @@
+services:
+  esperanto:
+    build: .
+    image: librelingo-esperanto:latest
+    container_name: esperanto
+    restart: unless-stopped
+    ports:
+      - "8095:80"
+    environment:
+      # Optional, fuer die taegliche Erinnerung ueber Home Assistant (siehe README).
+      # Leer lassen = keine Weiterleitung.
+      HA_WEBHOOK_URL: ${HA_WEBHOOK_URL:-}

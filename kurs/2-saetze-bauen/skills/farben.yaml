@@ -1,0 +1,94 @@
+Skill:
+  Name: Farben
+  Id: 8
+  Thumbnails:
+  - 🔴
+  - 🔵
+  - 🟢
+New words:
+- Word: ruĝa
+  Translation: rot
+  Images:
+  - 🔴
+  - 🔴
+  - 🔴
+- Word: blua
+  Translation: blau
+  Images:
+  - 🔵
+  - 🔵
+  - 🔵
+- Word: verda
+  Translation: grün
+  Images:
+  - 🟢
+  - 🟢
+  - 🟢
+- Word: flava
+  Translation: gelb
+  Images:
+  - 🟡
+  - 🟡
+  - 🟡
+- Word: nigra
+  Translation: schwarz
+  Images:
+  - ⚫
+  - ⚫
+  - ⚫
+- Word: blanka
+  Translation: weiß
+  Images:
+  - ⚪
+  - ⚪
+  - ⚪
+- Word: bruna
+  Translation: braun
+  Images:
+  - 🟤
+  - 🟤
+  - 🟤
+- Word: aŭ
+  Translation: oder
+Phrases:
+- Phrase: La ĉielo estas blua.
+  Translation: Der Himmel ist blau.
+- Phrase: Mi havas ruĝan pomon.
+  Translation: Ich habe einen roten Apfel.
+- Phrase: La arboj estas verdaj.
+  Translation: Die Bäume sind grün.
+- Phrase: Ĉu la kato estas nigra aŭ blanka?
+  Translation: Ist die Katze schwarz oder weiß?
+- Phrase: Mi ŝatas flavajn florojn.
+  Translation: Ich mag gelbe Blumen.
+- Phrase: La bruna hundo estas granda.
+  Translation: Der braune Hund ist groß.
+- Phrase: La lakto estas blanka.
+  Translation: Die Milch ist weiß.
+Mini-dictionary:
+  Esperanto:
+  - ĉielo: Himmel
+  - blua: blau
+  - ruĝan: rot (Akkusativ)
+  - arboj: Bäume
+  - verdaj: grün (Mehrzahl)
+  - nigra: schwarz
+  - aŭ: oder
+  - blanka: weiß
+  - flavajn: gelb (Akkusativ Mehrzahl)
+  - florojn: Blumen (Akkusativ)
+  - bruna: braun
+  - lakto: Milch
+  Deutsch:
+  - rot: ruĝa
+  - blau: blua
+  - grün: verda
+  - gelb: flava
+  - schwarz: nigra
+  - weiß: blanka
+  - braun: bruna
+  - oder: aŭ
+  - Himmel: ĉielo
+  - roten: ruĝa / ruĝan
+  - gelbe: flava / flavajn
+  - braune: bruna

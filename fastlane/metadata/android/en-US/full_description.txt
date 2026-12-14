@@ -1,0 +1,28 @@
+Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no account, no ads and no internet connection needed.
+
+<b>Please note:</b> the course and the interface are currently in <b>German</b> (Esperanto for German speakers).
+
+<b>The course</b>
+• 4 modules, 16 lessons, more than 130 words and 120 sentences
+• A grammar explanation for every lesson
+• From "Saluton!" to word building with mal-, -in-, -ej- and more
+
+<b>Varied exercises</b>
+• Picture cards
+• Multiple choice
+• Typing, with special character keys and the x-system (cx → ĉ)
+• Listening with Esperanto speech output
+• Building sentences from word tiles, in both directions
+
+<b>Keep going</b>
+• Daily goal and streak 🔥
+• Daily task: due reviews first, then the next lesson
+• Spaced repetition
+• Optional daily reminder, only if today's goal isn't reached yet
+
+<b>Free and private</b>
+• All content is inside the app and it works completely offline
+• No account, no tracking, no ads
+• Open source (AGPL-3.0), course content under CC BY-SA 4.0
+
+Verda Stelo is based on the LibreLingo learning platform. This is a beta version. Feedback and course improvements are very welcome!

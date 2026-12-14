@@ -1,0 +1,107 @@
+Skill:
+  Name: Eigenschaften
+  Id: 5
+  Thumbnails:
+  - 👍
+  - 🐘
+  - 🐜
+New words:
+- Word: bona
+  Translation: gut
+  Images:
+  - 👍
+  - 👍
+  - 👍
+- Word: granda
+  Translation: groß
+  Images:
+  - 🐘
+  - 🐘
+  - 🐘
+- Word: malgranda
+  Translation: klein
+  Images:
+  - 🐜
+  - 🐜
+  - 🐜
+- Word: bela
+  Translation: schön
+  Images:
+  - 🌸
+  - 🌸
+  - 🌸
+- Word: nova
+  Translation: neu
+  Images:
+  - ✨
+  - ✨
+  - ✨
+- Word: malnova
+  Translation: alt
+  Images:
+  - 🏚️
+  - 🏚️
+  - 🏚️
+- Word: varma
+  Translation: warm
+  Images:
+  - 🔥
+  - 🔥
+  - 🔥
+- Word: malvarma
+  Translation: kalt
+  Images:
+  - ❄️
+  - ❄️
+  - ❄️
+- Word: tre
+  Translation: sehr
+Phrases:
+- Phrase: La hundo estas granda.
+  Translation: Der Hund ist groß.
+- Phrase: La muso estas malgranda.
+  Translation: Die Maus ist klein.
+- Phrase: Mi ŝatas varman kafon.
+  Translation: Ich mag warmen Kaffee.
+- Phrase: La akvo estas malvarma.
+  Translation: Das Wasser ist kalt.
+- Phrase: Ŝi estas bela virino.
+  Translation: Sie ist eine schöne Frau.
+- Phrase: Mi trinkas malvarman akvon.
+  Translation: Ich trinke kaltes Wasser.
+- Phrase: La pano estas tre bona.
+  Translation: Das Brot ist sehr gut.
+- Phrase: La fromaĝo estas malnova.
+  Translation: Der Käse ist alt.
+Mini-dictionary:
+  Esperanto:
+  - granda: groß
+  - malgranda: klein
+  - varman: warm (Akkusativ)
+  - akvo: Wasser
+  - malvarma: kalt
+  - bela: schön
+  - malvarman: kalt (Akkusativ)
+  - pano: Brot
+  - tre: sehr
+  - bona: gut
+  - fromaĝo: Käse
+  - malnova: alt (für Dinge)
+  Deutsch:
+  - groß: granda
+  - klein: malgranda
+  - schön: bela
+  - neu: nova
+  - alt:
+    - malnova (Dinge)
+    - maljuna (Lebewesen)
+  - warm: varma
+  - kalt: malvarma
+  - sehr: tre
+  - warmen: varma / varman
+  - Das:
+    - la
+    - tio
+  - schöne: bela
+  - trinke: trinkas
+  - kaltes: malvarma / malvarman

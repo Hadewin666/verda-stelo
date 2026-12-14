@@ -1,0 +1,106 @@
+Skill:
+  Name: Gestern, heute, morgen
+  Id: 10
+  Thumbnails:
+  - ⏪
+  - 📅
+  - ⏩
+New words:
+- Word: hieraŭ
+  Translation: gestern
+  Images:
+  - ⏪
+  - ⏪
+  - ⏪
+- Word: hodiaŭ
+  Translation: heute
+  Images:
+  - 📅
+  - 📅
+  - 📅
+- Word: morgaŭ
+  Translation: morgen
+  Images:
+  - ⏩
+  - ⏩
+  - ⏩
+- Word: nun
+  Translation: jetzt
+  Images:
+  - ⏰
+  - ⏰
+  - ⏰
+- Word: ofte
+  Translation: oft
+- Word: estis
+  Translation: war
+  Also accepted:
+  - waren
+  - warst
+- Word: estos
+  Translation: wird sein
+- Word: lerni
+  Translation: lernen
+  Images:
+  - 📚
+  - 📚
+  - 📚
+Phrases:
+- Phrase: Hieraŭ mi manĝis fiŝon.
+  Translation: Gestern habe ich Fisch gegessen.
+  Alternative translations:
+  - Gestern aß ich Fisch.
+- Phrase: Morgaŭ ni trinkos kafon.
+  Translation: Morgen werden wir Kaffee trinken.
+  Alternative translations:
+  - Morgen trinken wir Kaffee.
+- Phrase: Hodiaŭ estas bona tago.
+  Translation: Heute ist ein guter Tag.
+- Phrase: La kafo estis varma.
+  Translation: Der Kaffee war warm.
+- Phrase: Nun mi lernas Esperanton.
+  Translation: Jetzt lerne ich Esperanto.
+  Alternative translations:
+  - Ich lerne jetzt Esperanto.
+- Phrase: Mi ofte trinkas teon.
+  Translation: Ich trinke oft Tee.
+- Phrase: Ŝi havis katon.
+  Translation: Sie hatte eine Katze.
+Mini-dictionary:
+  Esperanto:
+  - Hieraŭ: gestern
+  - manĝis: aß, hat gegessen
+  - Morgaŭ: morgen
+  - trinkos: wird trinken
+  - Hodiaŭ: heute
+  - tago: Tag
+  - kafo: Kaffee
+  - estis: war
+  - varma: warm
+  - Nun: jetzt
+  - lernas:
+    - lerne
+    - lernt
+    - lernst
+  - Esperanton: Esperanto (Akkusativ)
+  - ofte: oft
+  - havis: hatte
+  Deutsch:
+  - gestern: hieraŭ
+  - heute: hodiaŭ
+  - jetzt: nun
+  - oft: ofte
+  - war: estis
+  - wird: '(Zukunft: Endung -os)'
+  - sein:
+    - esti
+    - lia (Possessiv)
+  - lernen:
+    - lerni
+    - lernas
+  - gegessen: manĝis (Vergangenheit)
+  - werden: '(Zukunft: Endung -os)'
+  - guter: bona
+  - lerne: lernas
+  - Esperanto: Esperanto
+  - hatte: havis

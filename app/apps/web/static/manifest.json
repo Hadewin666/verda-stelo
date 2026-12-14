@@ -1,0 +1,30 @@
+{
+  "name": "Verda Stelo – Esperanto lernen",
+  "short_name": "Verda Stelo",
+  "description": "Esperanto lernen mit täglichen Lektionen – frei, offline und ohne Werbung",
+  "lang": "de",
+  "background_color": "#ede8e4",
+  "theme_color": "#325f74",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/course/esperanto-de/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "logo-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Build-Ergebnisse
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/www/
+android/local.properties
+app/node_modules/
+app/apps/*/node_modules/
+app/apps/web/__sapper__/
+app/apps/web/src/node_modules/
+app/apps/web/src/courses/
+app/apps/web/static/voice/*.mp3
+app/apps/answer-corrector/dist/
+app/courses/
+app/.venv/
+__pycache__/
+
+# Geheimnisse
+*.jks
+*.keystore
+.env
+build.log

@@ -1,0 +1,104 @@
+Skill:
+  Name: Mehrzahl
+  Id: 6
+  Thumbnails:
+  - 📕
+  - 🌷
+  - 🏠
+New words:
+- Word: libro
+  Translation: Buch
+  Images:
+  - 📕
+  - 📕
+  - 📕
+- Word: floro
+  Translation: Blume
+  Images:
+  - 🌷
+  - 🌷
+  - 🌷
+- Word: domo
+  Translation: Haus
+  Images:
+  - 🏠
+  - 🏠
+  - 🏠
+- Word: arbo
+  Translation: Baum
+  Images:
+  - 🌳
+  - 🌳
+  - 🌳
+- Word: infano
+  Translation: Kind
+  Images:
+  - 🧒
+  - 🧒
+  - 🧒
+- Word: havi
+  Translation: haben
+- Word: multaj
+  Translation: viele
+Phrases:
+- Phrase: La infanoj manĝas pomojn.
+  Translation: Die Kinder essen Äpfel.
+- Phrase: Ili estas miaj amikoj.
+  Translation: Sie sind meine Freunde.
+- Phrase: Mi havas multajn librojn.
+  Translation: Ich habe viele Bücher.
+- Phrase: La floroj estas belaj.
+  Translation: Die Blumen sind schön.
+- Phrase: La domoj estas novaj.
+  Translation: Die Häuser sind neu.
+- Phrase: Ĉu vi havas hundojn?
+  Translation: Hast du Hunde?
+  Alternative translations:
+  - Haben Sie Hunde?
+  - Habt ihr Hunde?
+- Phrase: Ni havas grandajn arbojn.
+  Translation: Wir haben große Bäume.
+Mini-dictionary:
+  Esperanto:
+  - infanoj: Kinder
+  - pomojn: Äpfel (Akkusativ Mehrzahl)
+  - Ili: sie (Mehrzahl)
+  - miaj: meine (Mehrzahl)
+  - amikoj: Freunde
+  - havas:
+    - habe
+    - hat
+    - hast
+    - haben
+  - multajn: viele (Akkusativ)
+  - librojn: Bücher (Akkusativ)
+  - floroj: Blumen
+  - belaj: schön (Mehrzahl)
+  - domoj: Häuser
+  - novaj: neu (Mehrzahl)
+  - hundojn: Hunde (Akkusativ)
+  - Ni: wir
+  - grandajn: groß (Akkusativ Mehrzahl)
+  - arbojn: Bäume (Akkusativ)
+  Deutsch:
+  - Buch: libro
+  - Blume: floro
+  - Haus: domo
+  - Baum: arbo
+  - Kind: infano
+  - haben:
+    - havi
+    - havas
+  - viele: multaj
+  - Kinder: infanoj
+  - Äpfel: pomoj
+  - sind: estas
+  - Freunde: amikoj
+  - habe: havas
+  - Bücher: libroj
+  - Blumen: floroj
+  - Häuser: domoj
+  - Hast: havas
+  - Hunde: hundoj
+  - große: granda / grandaj
+  - Bäume: arboj

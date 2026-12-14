@@ -1,0 +1,88 @@
+# Home-Assistant-Paket: taegliche Esperanto-Erinnerung aufs Handy
+#
+# 1. Diese Datei nach  <HA-config>/packages/esperanto.yaml  kopieren
+# 2. In configuration.yaml (falls noch nicht vorhanden):
+#      homeassistant:
+#        packages: !include_dir_named packages
+# 3. Unten die webhook_id durch etwas Zufaelliges ersetzen und
+#    notify.mobile_app_DEIN_HANDY durch deinen Notify-Dienst
+#    (Entwicklerwerkzeuge -> Aktionen -> "notify.mobile_app_" tippen)
+# 4. HA neu starten
+# 5. Auf dem Pi 4 in der .env eintragen:
+#      HA_WEBHOOK_URL=http://<IP-vom-Pi-5>:8123/api/webhook/<deine-webhook_id>
+#    und  docker compose up -d  ausfuehren
+
+input_boolean:
+  esperanto_tagesziel:
+    name: Esperanto-Tagesziel erreicht
+    icon: mdi:star-four-points
+
+input_number:
+  esperanto_lektionen_heute:
+    name: Esperanto-Lektionen heute
+    min: 0
+    max: 50
+    step: 1
+    mode: box
+    icon: mdi:school
+
+automation:
+  - id: esperanto_lektion_geschafft
+    alias: "Esperanto: Lektion geschafft"
+    mode: queued
+    triggers:
+      - trigger: webhook
+        webhook_id: esperanto-geuebt-BITTE-AENDERN
+        allowed_methods: [POST]
+        local_only: true
+    actions:
+      - action: input_number.set_value
+        target:
+          entity_id: input_number.esperanto_lektionen_heute
+        data:
+          value: "{{ trigger.query.heute | int(1) }}"
+      - if:
+          - condition: template
+            value_template: "{{ trigger.query.heute | int(0) >= trigger.query.ziel | int(1) }}"
+        then:
+          - action: input_boolean.turn_on
+            target:
+              entity_id: input_boolean.esperanto_tagesziel
+
+  - id: esperanto_tagesreset
+    alias: "Esperanto: neuer Tag"
+    triggers:
+      - trigger: time
+        at: "00:00:05"
+    actions:
+      - action: input_boolean.turn_off
+        target:
+          entity_id: input_boolean.esperanto_tagesziel
+      - action: input_number.set_value
+        target:
+          entity_id: input_number.esperanto_lektionen_heute
+        data:
+          value: 0
+
+  - id: esperanto_erinnerung
+    alias: "Esperanto: Erinnerung"
+    triggers:
+      - trigger: time
+        at: "19:00:00"
+      - trigger: time
+        at: "21:00:00"
+    conditions:
+      - condition: state
+        entity_id: input_boolean.esperanto_tagesziel
+        state: "off"
+    actions:
+      - action: notify.mobile_app_DEIN_HANDY
+        data:
+          title: "Esperanto 🔥"
+          message: >-
+            Saluton! Heute fehlt noch dein Tagesziel
+            ({{ states('input_number.esperanto_lektionen_heute') | int(0) }} Lektion(en) geschafft).
+            Ein paar Minuten reichen!
+          data:
+            clickAction: "https://esperanto.DEINE-DOMAIN.de/course/esperanto-de/"
+            url: "https://esperanto.DEINE-DOMAIN.de/course/esperanto-de/"

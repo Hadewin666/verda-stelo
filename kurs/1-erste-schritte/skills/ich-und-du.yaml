@@ -1,0 +1,122 @@
+Skill:
+  Name: Ich und du
+  Id: 2
+  Thumbnails:
+  - 👨
+  - 👩
+  - 👦
+New words:
+- Word: mi
+  Translation: ich
+- Word: vi
+  Translation: du
+  Also accepted:
+  - Sie
+  - ihr
+- Word: li
+  Translation: er
+- Word: ŝi
+  Translation: sie
+- Word: ni
+  Translation: wir
+- Word: estas
+  Translation: ist
+  Also accepted:
+  - bin
+  - bist
+  - sind
+  - seid
+- Word: mia
+  Translation: mein
+  Also accepted:
+  - meine
+- Word: viro
+  Translation: Mann
+  Images:
+  - 👨
+  - 👨
+  - 👨
+- Word: virino
+  Translation: Frau
+  Images:
+  - 👩
+  - 👩
+  - 👩
+- Word: knabo
+  Translation: Junge
+  Images:
+  - 👦
+  - 👦
+  - 👦
+- Word: knabino
+  Translation: Mädchen
+  Images:
+  - 👧
+  - 👧
+  - 👧
+- Word: amiko
+  Translation: Freund
+  Images:
+  - 🤝
+  - 🤝
+  - 🤝
+Phrases:
+- Phrase: Mi estas viro.
+  Translation: Ich bin ein Mann.
+- Phrase: Ŝi estas virino.
+  Translation: Sie ist eine Frau.
+- Phrase: Li estas knabo.
+  Translation: Er ist ein Junge.
+- Phrase: Ĉu vi estas knabino?
+  Translation: Bist du ein Mädchen?
+  Alternative translations:
+  - Sind Sie ein Mädchen?
+- Phrase: Jes, mi estas knabino.
+  Translation: Ja, ich bin ein Mädchen.
+- Phrase: Vi estas mia amiko.
+  Translation: Du bist mein Freund.
+- Phrase: La viro estas mia amiko.
+  Translation: Der Mann ist mein Freund.
+Mini-dictionary:
+  Esperanto:
+  - estas:
+    - ist
+    - bin
+    - bist
+    - sind
+  - viro: Mann
+  - Ŝi: sie (Einzahl)
+  - virino: Frau
+  - Li: er
+  - knabo: Junge
+  - Ĉu: Fragewort für Ja/Nein-Fragen
+  - knabino: Mädchen
+  - mia: mein, meine
+  - La:
+    - der
+    - die
+    - das
+  Deutsch:
+  - ich: mi
+  - du: vi
+  - er: li
+  - sie:
+    - ŝi
+    - ili
+    - vi (Höflichkeitsform)
+  - wir: ni
+  - ist: estas
+  - mein: mia
+  - Mann:
+    - viro
+    - edzo
+  - Frau:
+    - virino
+    - edzino
+  - Junge: knabo
+  - Mädchen: knabino
+  - bin: estas
+  - ein: (entfällt in Esperanto)
+  - eine: (entfällt in Esperanto)
+  - Bist: estas
+  - Der: la

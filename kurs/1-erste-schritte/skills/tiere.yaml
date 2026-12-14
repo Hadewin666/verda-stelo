@@ -1,0 +1,97 @@
+Skill:
+  Name: Tiere
+  Id: 3
+  Thumbnails:
+  - 🐕
+  - 🐈
+  - 🐦
+New words:
+- Word: hundo
+  Translation: Hund
+  Images:
+  - 🐕
+  - 🐕
+  - 🐕
+- Word: kato
+  Translation: Katze
+  Images:
+  - 🐈
+  - 🐈
+  - 🐈
+- Word: birdo
+  Translation: Vogel
+  Images:
+  - 🐦
+  - 🐦
+  - 🐦
+- Word: fiŝo
+  Translation: Fisch
+  Images:
+  - 🐟
+  - 🐟
+  - 🐟
+- Word: ĉevalo
+  Translation: Pferd
+  Images:
+  - 🐎
+  - 🐎
+  - 🐎
+- Word: bovino
+  Translation: Kuh
+  Images:
+  - 🐄
+  - 🐄
+  - 🐄
+- Word: muso
+  Translation: Maus
+  Images:
+  - 🐭
+  - 🐭
+  - 🐭
+- Word: kaj
+  Translation: und
+Phrases:
+- Phrase: La hundo kaj la kato
+  Translation: Der Hund und die Katze
+- Phrase: Ĝi estas kato.
+  Translation: Es ist eine Katze.
+  Alternative translations:
+  - Das ist eine Katze.
+- Phrase: La birdo kaj la fiŝo
+  Translation: Der Vogel und der Fisch
+- Phrase: Ĉu ĝi estas ĉevalo?
+  Translation: Ist es ein Pferd?
+  Alternative translations:
+  - Ist das ein Pferd?
+- Phrase: Ne, ĝi estas bovino.
+  Translation: Nein, es ist eine Kuh.
+  Alternative translations:
+  - Nein, das ist eine Kuh.
+- Phrase: Mia kato kaj mia hundo
+  Translation: Meine Katze und mein Hund
+- Phrase: La muso estas mia amiko.
+  Translation: Die Maus ist mein Freund.
+Mini-dictionary:
+  Esperanto:
+  - hundo: Hund
+  - kaj: und
+  - kato: Katze
+  - Ĝi: es
+  - birdo: Vogel
+  - fiŝo: Fisch
+  - ĉevalo: Pferd
+  - bovino: Kuh
+  - muso: Maus
+  Deutsch:
+  - Hund: hundo
+  - Katze: kato
+  - Vogel: birdo
+  - Fisch: fiŝo
+  - Pferd: ĉevalo
+  - Kuh: bovino
+  - Maus: muso
+  - und: kaj
+  - die: la
+  - Meine:
+    - mia
+    - miaj
