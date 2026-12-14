@@ -21,7 +21,7 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 
 ## Installieren
 
-* **Android (Beta):** APK unter [Releases](https://github.com/Hadewin666/verda-stelo/releases) herunterladen. Bequemer geht es mit [Obtainium](https://obtainium.imranr.dev/): Repository-Adresse eintragen, dann kommen Updates automatisch.
+* **Android (Beta):** APK unter [Releases](https://github.com/Hadewin666/verda-stelo/releases) herunterladen. Bequemer geht es mit [Obtainium](https://obtainium.imranr.dev/), dann kommen Updates automatisch. Schritt für Schritt: **[Anleitung für Obtainium](OBTAINIUM.md)**
 * **F-Droid:** beantragt
 
 ## Aufbau
@@ -72,7 +72,7 @@ Die Sprachdateien liegen fertig in `kurs/sprache/` (eine MP3 pro Wort oder Satz,
 
 * Nach einer Kursänderung erzeugt der GitHub-Workflow **Sprachausgabe** die fehlenden Dateien mit RHVoice und committet sie. Danach `git pull`, **bevor** du eine neue Version taggst.
 * Lokal geht es auch, mit den Paketen `rhvoice`, `rhvoice-esperanto` und `ffmpeg`: `app/scripts/sprache.py erzeugen <voice.json> kurs/sprache kurs/aufnahmen`.
-* **Eigene Aufnahmen** in `kurs/aufnahmen/` ersetzen die Computerstimme. Wie die Dateien heißen müssen, steht in [kurs/aufnahmen/LIESMICH.md](kurs/aufnahmen/LIESMICH.md).
+* **Eigene Aufnahmen** in `kurs/aufnahmen/` ersetzen die Computerstimme. Am bequemsten mit dem **Aufnahme-Studio**: `python3 app/scripts/aufnahme-studio.py` startet eine Seite für Handy oder PC, die Text für Text durch den Kurs führt. Details in [kurs/aufnahmen/LIESMICH.md](kurs/aufnahmen/LIESMICH.md).
 
 Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der Esperanto-Community ist sehr willkommen! 💚
 

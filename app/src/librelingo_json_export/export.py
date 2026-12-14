@@ -44,8 +44,11 @@ def _export_course_skills(export_path: str, course: Course, settings=DEFAULT_SET
     You probably don't need to call this function directly, because you
     can export the entire course as a whole into a JSON using export_course
     """
+    nr = 0
     for module in course.modules:
         for skill in module.skills:
+            nr += 1
+            voice.set_skill(nr, skill.name)
             _export_skill(export_path, skill, course, settings)
 
 

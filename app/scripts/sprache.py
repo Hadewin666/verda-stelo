@@ -22,7 +22,8 @@ Befehle:
 Eigene Aufnahmen: Datei in den Aufnahmen-Ordner legen, Name = Text in Klein-
 buchstaben, x-System statt Hutzeichen, Bindestriche statt Leer- und Satzzeichen.
 Beispiel: "Ĉu vi manĝas fromaĝon?" -> cxu-vi-mangxas-fromagxon.mp3 (auch .wav,
-.ogg, .m4a, .flac, .opus). "liste" zeigt die Namen an.
+.ogg, .webm, .m4a, .flac, .opus). "liste" zeigt die Namen an. Bequemer geht es
+mit dem Aufnahme-Studio (aufnahme-studio.py).
 """
 import hashlib
 import json
@@ -39,7 +40,7 @@ STIMME = "spomenka"
 TEMPO = 85  # Prozent, etwas langsamer als normal
 QUELLE_TTS = f"rhvoice:{STIMME}:{TEMPO}"
 
-AUFNAHME_ENDUNGEN = (".mp3", ".wav", ".ogg", ".m4a", ".flac", ".opus")
+AUFNAHME_ENDUNGEN = (".mp3", ".wav", ".ogg", ".webm", ".m4a", ".flac", ".opus")
 MANIFEST = "sprache.tsv"
 
 # Fuer reproduzierbare MP3-Dateien: keine Metadaten, feste Kodierung
@@ -55,25 +56,44 @@ def dateiname(text):
     return re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
 
 
-def lade_texte(voice_json):
-    return json.loads(Path(voice_json).read_text(encoding="utf-8"))
-
-
-def lade_manifest(ordner):
-    pfad = Path(ordner) / MANIFEST
+def lade_eintraege(voice_json):
+    "ID -> {text, lektion, nr, pos} (aeltere voice.json: ID -> Text)"
+    roh = json.loads(Path(voice_json).read_text(encoding="utf-8"))
     eintraege = {}
-    if pfad.exists():
-        for zeile in pfad.read_text(encoding="utf-8").splitlines()[1:]:
-            teile = zeile.split("\t")
-            if len(teile) == 3:
-                eintraege[teile[0]] = teile[1]
+    for key, wert in roh.items():
+        if isinstance(wert, str):
+            wert = {"text": wert, "lektion": "", "nr": 0, "pos": 0}
+        eintraege[key] = wert
     return eintraege
 
 
-def schreibe_manifest(ordner, texte, quellen):
-    zeilen = ["id\tquelle\ttext"]
-    for key, text in sorted(texte.items(), key=lambda kv: (kv[1].lower(), kv[0])):
-        zeilen.append(f"{key}\t{quellen[key]}\t{text}")
+def lade_texte(voice_json):
+    return {key: e["text"] for key, e in lade_eintraege(voice_json).items()}
+
+
+def lese_manifest(ordner):
+    "Zeilen der sprache.tsv als Dicts (Spalten laut Kopfzeile)"
+    pfad = Path(ordner) / MANIFEST
+    if not pfad.exists():
+        return []
+    zeilen = pfad.read_text(encoding="utf-8").splitlines()
+    kopf = zeilen[0].split("\t") if zeilen else []
+    return [dict(zip(kopf, z.split("\t"))) for z in zeilen[1:] if z.strip()]
+
+
+def lade_manifest(ordner):
+    return {z["id"]: z.get("quelle", "") for z in lese_manifest(ordner) if "id" in z}
+
+
+def schreibe_manifest(ordner, eintraege, quellen):
+    "Uebersicht in Kurs-Reihenfolge: Lektion fuer Lektion"
+    zeilen = ["id\tquelle\tnr\tlektion\ttext"]
+    reihe = sorted(
+        eintraege.items(),
+        key=lambda kv: (kv[1].get("nr", 0), kv[1].get("pos", 0), kv[1]["text"].lower()),
+    )
+    for key, e in reihe:
+        zeilen.append(f"{key}\t{quellen[key]}\t{e.get('nr', 0)}\t{e.get('lektion', '')}\t{e['text']}")
     (Path(ordner) / MANIFEST).write_text("\n".join(zeilen) + "\n", encoding="utf-8")
 
 
@@ -120,7 +140,8 @@ def uebernimm_aufnahme(datei, ziel):
 
 
 def erzeugen(voice_json, ordner, aufnahmen_ordner=None):
-    texte = lade_texte(voice_json)
+    eintraege = lade_eintraege(voice_json)
+    texte = {key: e["text"] for key, e in eintraege.items()}
     ordner = Path(ordner)
     ordner.mkdir(parents=True, exist_ok=True)
     alt = lade_manifest(ordner)
@@ -147,7 +168,7 @@ def erzeugen(voice_json, ordner, aufnahmen_ordner=None):
         if datei.stem not in texte:
             datei.unlink()
             weg += 1
-    schreibe_manifest(ordner, texte, quellen)
+    schreibe_manifest(ordner, eintraege, quellen)
     eigene = sum(1 for q in quellen.values() if q.startswith("aufnahme:"))
     print(f"Sprache: {len(texte)} Texte ({eigene} eigene Aufnahmen), "
           f"{neu} neu erzeugt, {weg} entfernt")

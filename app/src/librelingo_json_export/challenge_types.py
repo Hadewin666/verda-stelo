@@ -164,6 +164,11 @@ def create_chips_challenge_generator(reverse):
             return []
 
         chips = get_chips_from_phrase(get_input_texts, phrase, course)
+        solution_words = {
+            clean_word(word).lower()
+            for text in get_input_texts(phrase)
+            for word in get_chips_from_string(text)
+        }
         words = _define_words_in_sentence(course, get_phrase_text(phrase), reverse)
         if reverse:
             # Der Satz oben ist Esperanto: einzelne Woerter antippbar
@@ -178,7 +183,16 @@ def create_chips_challenge_generator(reverse):
                 "chips": chips,
                 # Esperanto-Bausteine werden beim Antippen vorgelesen
                 "chipAudio": (
-                    {} if reverse else {chip: voice_word(course, chip) for chip in chips}
+                    {}
+                    if reverse
+                    else {
+                        chip: voice_word(
+                            course,
+                            chip,
+                            nebenbei=clean_word(chip).lower() not in solution_words,
+                        )
+                        for chip in chips
+                    }
                 ),
                 # Der ganze Esperanto-Satz, vorgelesen nach dem Pruefen
                 "audio": voice(course, phrase.in_target_language[0]),

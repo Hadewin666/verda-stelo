@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#325f74">
+<title>Aufnahme-Studio · Verda Stelo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎙️%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --blau: #325f74; --gruen: #3d9970; --rot: #d64541; --sand: #f4f1ec;
+    --linie: #e4ded4; --text: #222; --leise: #6b6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--sand); color: var(--text);
+    font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+  header {
+    position: sticky; top: 0; z-index: 5; background: var(--blau); color: white;
+    padding: 10px 14px; display: flex; align-items: center; gap: 10px;
+  }
+  header h1 { font-size: 1.05rem; margin: 0; flex: 1; font-weight: 650; }
+  header .fortschritt { font-size: .85rem; opacity: .9; white-space: nowrap; }
+  .gesamt { height: 4px; background: rgba(255,255,255,.25); }
+  .gesamt div { height: 100%; background: #7fd3a8; width: 0; transition: width .3s; }
+  main { max-width: 680px; margin: 0 auto; padding: 14px; }
+  .leiste { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+  select, .schalter {
+    font: inherit; font-size: .95rem; padding: 8px 10px; border-radius: 10px;
+    border: 1px solid var(--linie); background: white;
+  }
+  select { flex: 1; min-width: 0; }
+  .schalter { display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+  .schalter input { width: 18px; height: 18px; margin: 0; }
+  .karte {
+    background: white; border-radius: 16px; padding: 18px 16px 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06); text-align: center;
+  }
+  .lektion { font-size: .8rem; color: var(--leise); text-transform: uppercase; letter-spacing: .04em; }
+  .text { font-size: 2rem; font-weight: 700; line-height: 1.2; margin: 10px 0 4px; overflow-wrap: anywhere; }
+  .text.lang { font-size: 1.5rem; }
+  .datei { font: .8rem ui-monospace, Menlo, Consolas, monospace; color: var(--leise); }
+  .status { display: inline-block; margin-top: 8px; font-size: .8rem; padding: 2px 10px; border-radius: 99px; background: #eee; color: #555; }
+  .status.fertig { background: #dff3e8; color: #1f7a4d; }
+  .aufnahme-bereich { margin: 18px 0 6px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .rec {
+    width: 92px; height: 92px; border-radius: 50%; border: 6px solid #f3c9c8;
+    background: var(--rot); color: white; font-size: 1rem; font-weight: 700;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 14px rgba(214,69,65,.35); transition: transform .1s;
+  }
+  .rec:active { transform: scale(.96); }
+  .rec .punkt { width: 30px; height: 30px; border-radius: 50%; background: white; }
+  .rec.laeuft .punkt { border-radius: 6px; width: 28px; height: 28px; }
+  .rec.laeuft { animation: puls 1.2s infinite; }
+  @keyframes puls { 50% { box-shadow: 0 0 0 12px rgba(214,69,65,.15); } }
+  .pegel { width: 220px; max-width: 80%; height: 8px; border-radius: 4px; background: #eee; overflow: hidden; }
+  .pegel div { height: 100%; width: 0; background: linear-gradient(90deg, var(--gruen), #f0b429 75%, var(--rot)); transition: width .05s; }
+  .zeit { font-size: .85rem; color: var(--leise); min-height: 1.2em; }
+  .knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  button.k {
+    font: inherit; font-size: .95rem; padding: 11px 8px; border-radius: 12px; cursor: pointer;
+    border: 1px solid var(--linie); background: white; color: var(--text);
+  }
+  button.k:disabled { opacity: .4; cursor: default; }
+  button.k.haupt { background: var(--gruen); border-color: var(--gruen); color: white; font-weight: 650; grid-column: 1 / -1; padding: 13px; }
+  button.k.gefahr { color: var(--rot); }
+  .nav { display: flex; gap: 8px; margin-top: 8px; }
+  .nav button { flex: 1; }
+  .hinweis { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #fff4d6; font-size: .9rem; display: none; text-align: left; }
+  .hinweis.sichtbar { display: block; }
+  .hinweis.fehler { background: #fde2e1; }
+  h2 { font-size: .95rem; margin: 22px 0 8px; color: var(--leise); font-weight: 600; }
+  ul.liste { list-style: none; margin: 0; padding: 0; background: white; border-radius: 14px; overflow: hidden; }
+  ul.liste li {
+    display: flex; align-items: center; gap: 10px; padding: 10px 14px; cursor: pointer;
+    border-top: 1px solid var(--linie);
+  }
+  ul.liste li:first-child { border-top: none; }
+  ul.liste li.aktiv { background: #eaf2f6; }
+  ul.liste .haken { width: 22px; text-align: center; color: var(--gruen); font-weight: 700; flex: none; }
+  ul.liste .t { flex: 1; overflow-wrap: anywhere; }
+  .hochladen { margin-top: 18px; background: white; border-radius: 14px; padding: 14px; }
+  .hochladen p { margin: 0 0 10px; font-size: .9rem; color: var(--leise); }
+  pre.protokoll { white-space: pre-wrap; font-size: .75rem; background: #f6f6f6; padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; display: none; }
+  details.tipps { margin-top: 18px; background: white; border-radius: 14px; padding: 12px 14px; font-size: .9rem; }
+  details.tipps summary { cursor: pointer; font-weight: 600; }
+  kbd { font: .75rem ui-monospace, monospace; border: 1px solid #ccc; border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; background: #fafafa; }
+  .nur-pc { display: none; }
+  @media (pointer: fine) { .nur-pc { display: inline; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎙️ Aufnahme-Studio</h1>
+  <span class="fortschritt" id="fortschritt">…</span>
+</header>
+<div class="gesamt"><div id="gesamtbalken"></div></div>
+
+<main>
+  <div class="leiste">
+    <select id="lektion" aria-label="Lektion"></select>
+    <label class="schalter"><input type="checkbox" id="nurOffen" checked> nur offene</label>
+  </div>
+
+  <section class="karte" id="karte">
+    <div class="lektion" id="kLektion"></div>
+    <div class="text" id="kText">Lade …</div>
+    <div class="datei" id="kDatei"></div>
+    <div class="status" id="kStatus"></div>
+
+    <div class="aufnahme-bereich">
+      <button class="rec" id="rec" aria-label="Aufnahme starten"><span class="punkt"></span></button>
+      <div class="pegel"><div id="pegel"></div></div>
+      <div class="zeit" id="zeit">Antippen und sprechen<span class="nur-pc"> (<kbd>Leertaste</kbd>)</span></div>
+    </div>
+
+    <div class="knoepfe">
+      <button class="k" id="vorlage">🔊 Computerstimme</button>
+      <button class="k" id="anhoeren" disabled>▶ Anhören<span class="nur-pc"> (<kbd>P</kbd>)</span></button>
+      <button class="k haupt" id="speichern" disabled>✓ Speichern &amp; weiter<span class="nur-pc"> (<kbd>Enter</kbd>)</span></button>
+    </div>
+    <div class="nav">
+      <button class="k" id="zurueck">‹ Zurück</button>
+      <button class="k" id="weiter">Weiter ›</button>
+    </div>
+    <div class="nav">
+      <button class="k gefahr" id="loeschen" style="display:none">🗑 Aufnahme löschen</button>
+    </div>
+    <div class="hinweis" id="hinweis"></div>
+  </section>
+
+  <h2 id="listeTitel">Texte dieser Lektion</h2>
+  <ul class="liste" id="liste"></ul>
+
+  <section class="hochladen">
+    <p id="hochladenText">Fertige Aufnahmen zu GitHub schicken. Dort werden sie umgewandelt und ersetzen die Computerstimme.</p>
+    <button class="k haupt" id="hochladen" style="width:100%">⬆ Hochladen</button>
+    <pre class="protokoll" id="protokoll"></pre>
+  </section>
+
+  <details class="tipps">
+    <summary>Tipps für gute Aufnahmen</summary>
+    <ul>
+      <li>Ruhiger Raum, Fenster zu, Fernseher aus. Weiche Möbel und Vorhänge schlucken Hall.</li>
+      <li>Handy oder Mikrofon etwa eine Handbreit bis 30 cm vom Mund.</li>
+      <li>Nach dem Antippen kurz warten, dann natürlich und deutlich sprechen, eher etwas langsamer.</li>
+      <li>Betonung im Esperanto immer auf der vorletzten Silbe: a<b>mi</b>ko, sa<b>lu</b>ton.</li>
+      <li>Stille am Anfang und Ende wird automatisch abgeschnitten, die Lautstärke angeglichen.</li>
+      <li>Nicht sicher bei der Aussprache? Erst die Computerstimme anhören.</li>
+    </ul>
+    <p class="nur-pc">Tasten: <kbd>Leertaste</kbd> aufnehmen/stoppen, <kbd>P</kbd> anhören, <kbd>V</kbd> Computerstimme, <kbd>Enter</kbd> speichern, <kbd>←</kbd> <kbd>→</kbd> blättern.</p>
+  </details>
+</main>
+
+<script>
+"use strict"
+const $ = (id) => document.getElementById(id)
+const MAX_SEK = 15
+
+let texte = []          // alle Texte in Kurs-Reihenfolge
+let aktuell = null      // slug
+let take = null         // { blob, url, typ }
+let stream = null, recorder = null, chunks = [], audioCtx = null, analyser = null
+let laeuft = false, startZeit = 0, timer = null, pegelTimer = null
+let spieler = null
+let geaendertNichtHochgeladen = null
+let speichertGerade = false
+
+const speicher = {
+  lesen(k, d) { try { const v = localStorage.getItem("studio-" + k); return v === null ? d : JSON.parse(v) } catch { return d } },
+  schreiben(k, v) { try { localStorage.setItem("studio-" + k, JSON.stringify(v)) } catch {} },
+}
+
+// ---------- Daten ----------
+async function laden() {
+  const antwort = await fetch("/api/texte")
+  if (!antwort.ok) { zeigeHinweis("Nicht angemeldet. Bitte den Link aus dem Terminal neu öffnen.", true); return }
+  const daten = await antwort.json()
+  texte = daten.texte
+  geaendertNichtHochgeladen = daten.offen
+  baueLektionsauswahl()
+  const gemerkt = speicher.lesen("aktuell", null)
+  aktuell = texte.some((t) => t.slug === gemerkt) ? gemerkt : null
+  if (!aktuell || !inFilter(eintrag(aktuell))) aktuell = naechster(null, 1)
+  zeichnen()
+}
+
+const eintrag = (slug) => texte.find((t) => t.slug === slug)
+const lektionsWahl = () => $("lektion").value
+const nurOffen = () => $("nurOffen").checked
+const inLektion = (t) => lektionsWahl() === "alle" || String(t.nr) === lektionsWahl()
+const inFilter = (t) => t && inLektion(t) && (!nurOffen() || !t.aufnahme || t.slug === aktuell)
+
+function baueLektionsauswahl() {
+  const wahl = $("lektion")
+  const vorher = wahl.value || speicher.lesen("lektion", "alle")
+  const lektionen = []
+  for (const t of texte) {
+    let l = lektionen.find((x) => x.nr === t.nr)
+    if (!l) { l = { nr: t.nr, name: t.lektion, alle: 0, fertig: 0 }; lektionen.push(l) }
+    l.alle++; if (t.aufnahme) l.fertig++
+  }
+  const fertig = texte.filter((t) => t.aufnahme).length
+  wahl.innerHTML = ""
+  wahl.append(new Option(`Alle Lektionen (${fertig}/${texte.length})`, "alle"))
+  for (const l of lektionen) {
+    const haken = l.fertig === l.alle ? " ✓" : ""
+    wahl.append(new Option(`${l.nr}. ${l.name} (${l.fertig}/${l.alle})${haken}`, String(l.nr)))
+  }
+  wahl.value = [...wahl.options].some((o) => o.value === vorher) ? vorher : "alle"
+}
+
+// naechster passender Text in Richtung (1 oder -1)
+function naechster(vonSlug, richtung) {
+  const start = vonSlug ? texte.findIndex((t) => t.slug === vonSlug) : (richtung > 0 ? -1 : texte.length)
+  for (let i = start + richtung; i >= 0 && i < texte.length; i += richtung) {
+    const t = texte[i]
+    if (inLektion(t) && (!nurOffen() || !t.aufnahme)) return t.slug
+  }
+  return null
+}
+
+// ---------- Anzeige ----------
+function zeichnen() {
+  const fertig = texte.filter((t) => t.aufnahme).length
+  $("fortschritt").textContent = `${fertig} / ${texte.length}`
+  $("gesamtbalken").style.width = texte.length ? `${(100 * fertig) / texte.length}%` : "0"
+  baueLektionsauswahl()
+
+  const t = aktuell && eintrag(aktuell)
+  const leer = !t
+  $("karte").style.opacity = leer ? 0.85 : 1
+  if (leer) {
+    const alleFertig = texte.filter(inLektion).every((x) => x.aufnahme)
+    $("kLektion").textContent = ""
+    $("kText").textContent = alleFertig ? "Alles aufgenommen 🎉" : "Nichts mehr offen"
+    $("kText").className = "text lang"
+    $("kDatei").textContent = alleFertig ? "Wähle eine andere Lektion oder schalte „nur offene“ aus." : ""
+    $("kStatus").style.display = "none"
+  } else {
+    $("kLektion").textContent = `${t.nr}. ${t.lektion}`
+    $("kText").textContent = t.text
+    $("kText").className = t.text.length > 22 ? "text lang" : "text"
+    $("kDatei").textContent = `${t.slug}`
+    $("kStatus").style.display = ""
+    $("kStatus").textContent = t.aufnahme ? "✓ schon aufgenommen" : "noch offen"
+    $("kStatus").className = "status" + (t.aufnahme ? " fertig" : "")
+  }
+  $("rec").disabled = leer
+  $("vorlage").disabled = leer || !t.vorlage
+  $("anhoeren").disabled = leer || (!take && !t.aufnahme)
+  $("speichern").disabled = !take || laeuft
+  $("zurueck").disabled = !naechster(aktuell, -1)
+  $("weiter").disabled = !naechster(aktuell, 1)
+  $("loeschen").style.display = t && t.aufnahme && !take ? "" : "none"
+  zeichneListe()
+  zeichneHochladen()
+}
+
+function zeichneListe() {
+  const liste = $("liste")
+  const sichtbar = texte.filter(inLektion)
+  $("listeTitel").textContent = lektionsWahl() === "alle" ? "Alle Texte" : "Texte dieser Lektion"
+  liste.innerHTML = ""
+  for (const t of sichtbar) {
+    const li = document.createElement("li")
+    li.className = t.slug === aktuell ? "aktiv" : ""
+    li.innerHTML = `<span class="haken">${t.aufnahme ? "✓" : "·"}</span><span class="t"></span>`
+    li.querySelector(".t").textContent = t.text
+    li.onclick = () => { gehe(t.slug); window.scrollTo({ top: 0, behavior: "smooth" }) }
+    liste.append(li)
+  }
+}
+
+function zeichneHochladen() {
+  const n = geaendertNichtHochgeladen
+  $("hochladen").textContent = n ? `⬆ ${n} ${n === 1 ? "Aufnahme" : "Aufnahmen"} hochladen` : "⬆ Hochladen"
+  $("hochladen").disabled = n === 0
+}
+
+function zeigeHinweis(text, fehler = false) {
+  const h = $("hinweis")
+  h.textContent = text
+  h.className = "hinweis sichtbar" + (fehler ? " fehler" : "")
+}
+const versteckeHinweis = () => { $("hinweis").className = "hinweis" }
+
+function gehe(slug) {
+  if (laeuft) stoppen(true)
+  verwerfeTake()
+  stoppeWiedergabe()
+  aktuell = slug
+  if (slug) speicher.schreiben("aktuell", slug)
+  versteckeHinweis()
+  $("zeit").innerHTML = 'Antippen und sprechen<span class="nur-pc"> (<kbd>Leertaste</kbd>)</span>'
+  zeichnen()
+}
+
+// ---------- Wiedergabe ----------
+function abspielen(url) {
+  stoppeWiedergabe()
+  spieler = new Audio(url)
+  spieler.play().catch(() => zeigeHinweis("Wiedergabe nicht möglich.", true))
+}
+function stoppeWiedergabe() { if (spieler) { spieler.pause(); spieler = null } }
+
+$("vorlage").onclick = () => { const t = eintrag(aktuell); if (t && t.vorlage) abspielen(`/vorlage/${t.vorlage}.mp3`) }
+$("anhoeren").onclick = () => {
+  const t = eintrag(aktuell)
+  if (take) abspielen(take.url)
+  else if (t && t.aufnahme) abspielen(`/aufnahme/${t.slug}?v=${Date.now()}`)
+}
+
+// ---------- Aufnahme ----------
+function typWaehlen() {
+  const kandidaten = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mp4", "audio/webm"]
+  return kandidaten.find((t) => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || ""
+}
+
+async function mikrofon() {
+  if (stream) return stream
+  if (!window.isSecureContext || !navigator.mediaDevices) {
+    throw new Error("Das Mikrofon geht nur über HTTPS. Bitte den https-Link aus dem Terminal benutzen.")
+  }
+  stream = await navigator.mediaDevices.getUserMedia({
+    audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true },
+  })
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)()
+  analyser = audioCtx.createAnalyser()
+  analyser.fftSize = 1024
+  audioCtx.createMediaStreamSource(stream).connect(analyser)
+  return stream
+}
+
+function pegelStarten() {
+  const daten = new Uint8Array(analyser.fftSize)
+  pegelTimer = setInterval(() => {
+    analyser.getByteTimeDomainData(daten)
+    let spitze = 0
+    for (const v of daten) spitze = Math.max(spitze, Math.abs(v - 128))
+    $("pegel").style.width = `${Math.min(100, (spitze / 128) * 140)}%`
+  }, 50)
+}
+
+async function starten() {
+  if (laeuft || !aktuell) return
+  stoppeWiedergabe()
+  versteckeHinweis()
+  try {
+    await mikrofon()
+  } catch (fehler) {
+    const text = fehler && fehler.name === "NotAllowedError"
+      ? "Mikrofon-Zugriff verweigert. Bitte in den Website-Einstellungen des Browsers erlauben."
+      : (fehler && fehler.message) || "Kein Mikrofon gefunden."
+    zeigeHinweis(text, true)
+    return
+  }
+  if (audioCtx.state === "suspended") await audioCtx.resume()
+  verwerfeTake()
+  const typ = typWaehlen()
+  recorder = new MediaRecorder(stream, typ ? { mimeType: typ } : undefined)
+  chunks = []
+  recorder.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data) }
+  recorder.onstop = fertigAufgenommen
+  recorder.start()
+  laeuft = true
+  startZeit = Date.now()
+  $("rec").classList.add("laeuft")
+  $("rec").setAttribute("aria-label", "Aufnahme stoppen")
+  pegelStarten()
+  timer = setInterval(() => {
+    const sek = (Date.now() - startZeit) / 1000
+    $("zeit").textContent = `Aufnahme läuft … ${sek.toFixed(1)} s (antippen zum Stoppen)`
+    if (sek >= MAX_SEK) stoppen()
+  }, 100)
+  zeichnen()
+}
+
+function stoppen(verwerfen = false) {
+  if (!laeuft) return
+  laeuft = false
+  clearInterval(timer); clearInterval(pegelTimer)
+  $("pegel").style.width = "0"
+  $("rec").classList.remove("laeuft")
+  $("rec").setAttribute("aria-label", "Aufnahme starten")
+  if (verwerfen) recorder.onstop = null
+  recorder.stop()
+}
+
+function fertigAufgenommen() {
+  const typ = (recorder.mimeType || chunks[0]?.type || "audio/webm").split(";")[0]
+  const blob = new Blob(chunks, { type: typ })
+  const sek = (Date.now() - startZeit) / 1000
+  if (blob.size < 1000 || sek < 0.3) {
+    $("zeit").textContent = "Zu kurz, bitte nochmal."
+    zeichnen()
+    return
+  }
+  take = { blob, typ, url: URL.createObjectURL(blob) }
+  $("zeit").textContent = `Aufgenommen (${sek.toFixed(1)} s). Anhören, dann speichern oder nochmal aufnehmen.`
+  zeichnen()
+  if (speicher.lesen("autoplay", true)) abspielen(take.url)
+}
+
+function verwerfeTake() {
+  if (take) URL.revokeObjectURL(take.url)
+  take = null
+}
+
+$("rec").onclick = () => (laeuft ? stoppen() : starten())
+
+// ---------- Speichern / Loeschen ----------
+async function speichern() {
+  if (!take || laeuft || !aktuell || speichertGerade) return
+  const slug = aktuell
+  speichertGerade = true
+  $("speichern").disabled = true
+  try {
+    const antwort = await fetch(`/api/aufnahme/${slug}`, {
+      method: "PUT", headers: { "Content-Type": take.typ }, body: take.blob,
+    })
+    if (!antwort.ok) throw new Error(await antwort.text())
+    const daten = await antwort.json()
+    eintrag(slug).aufnahme = daten.aufnahme
+    geaendertNichtHochgeladen = daten.offen
+    const weiter = naechster(slug, 1)
+    gehe(weiter)
+    $("zeit").textContent = "Gespeichert ✓ Weiter geht's."
+  } catch (fehler) {
+    zeigeHinweis("Speichern hat nicht geklappt: " + fehler.message, true)
+    zeichnen()
+  } finally {
+    speichertGerade = false
+  }
+}
+$("speichern").onclick = speichern
+
+let loeschBestaetigung = null
+$("loeschen").onclick = async () => {
+  const t = eintrag(aktuell)
+  if (!t || !t.aufnahme) return
+  if (!loeschBestaetigung) {
+    $("loeschen").textContent = "Wirklich löschen? Nochmal tippen"
+    loeschBestaetigung = setTimeout(() => { loeschBestaetigung = null; $("loeschen").textContent = "🗑 Aufnahme löschen" }, 3000)
+    return
+  }
+  clearTimeout(loeschBestaetigung); loeschBestaetigung = null
+  $("loeschen").textContent = "🗑 Aufnahme löschen"
+  const antwort = await fetch(`/api/aufnahme/${t.slug}`, { method: "DELETE" })
+  if (antwort.ok) {
+    t.aufnahme = null
+    geaendertNichtHochgeladen = (await antwort.json()).offen
+    $("zeit").textContent = "Aufnahme gelöscht."
+  }
+  zeichnen()
+}
+
+// ---------- Navigation ----------
+$("weiter").onclick = () => gehe(naechster(aktuell, 1))
+$("zurueck").onclick = () => gehe(naechster(aktuell, -1))
+$("lektion").onchange = () => { speicher.schreiben("lektion", lektionsWahl()); gehe(naechster(null, 1)) }
+$("nurOffen").onchange = () => { speicher.schreiben("nurOffen", nurOffen()); if (!inFilter(eintrag(aktuell))) gehe(naechster(null, 1)); else zeichnen() }
+$("nurOffen").checked = speicher.lesen("nurOffen", true)
+
+// ---------- Hochladen ----------
+$("hochladen").onclick = async () => {
+  const knopf = $("hochladen")
+  knopf.disabled = true
+  knopf.textContent = "Lade hoch …"
+  const protokoll = $("protokoll")
+  try {
+    const antwort = await fetch("/api/hochladen", { method: "POST" })
+    const daten = await antwort.json()
+    protokoll.style.display = "block"
+    protokoll.textContent = (daten.ok ? "✓ " : "✗ Fehler\n\n") + daten.protokoll
+    geaendertNichtHochgeladen = daten.offen
+  } catch (fehler) {
+    protokoll.style.display = "block"
+    protokoll.textContent = "✗ " + fehler.message
+  }
+  zeichneHochladen()
+}
+
+// ---------- Tastatur (PC) ----------
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT" || e.altKey || e.ctrlKey || e.metaKey) return
+  if (e.repeat) return
+  if (e.code === "Space") { e.preventDefault(); $("rec").click() }
+  else if (e.key === "Enter") { e.preventDefault(); speichern() }
+  else if (e.key === "p" || e.key === "P") $("anhoeren").click()
+  else if (e.key === "v" || e.key === "V") $("vorlage").click()
+  else if (e.key === "ArrowRight") $("weiter").click()
+  else if (e.key === "ArrowLeft") $("zurueck").click()
+})
+
+laden()
+</script>
+</body>
+</html>
