@@ -1,5 +1,3 @@
-# ENTWURF fuer fdroiddata (https://gitlab.com/fdroid/fdroiddata)
-# Datei dort unter metadata/io.github.hadewin666.verdastelo.yml einreichen.
 Categories:
   - Science & Education
 License: AGPL-3.0-or-later
@@ -22,9 +20,9 @@ Builds:
     sudo:
       - apt-get update
       - apt-get install -y nodejs npm python3-venv espeak-ng lame
-    prebuild: cd ../.. && ./scripts/build-android-assets.sh
     gradle:
       - yes
+    build: cd ../.. && ./scripts/build-android-assets.sh
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
