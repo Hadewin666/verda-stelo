@@ -84,12 +84,17 @@ GitHub baut jetzt automatisch die APK. Das dauert etwa 5–10 Minuten, den Forts
 
 1. In `android/app/build.gradle` `versionCode` um 1 erhöhen und `versionName` anpassen, z. B. `2` und `0.2.0-beta`.
 2. Änderungen beschreiben in `fastlane/metadata/android/de-DE/changelogs/<versionCode>.txt` (und `en-US`).
-3. Committen, taggen, pushen:
+3. Committen und pushen:
    ```bash
-   git add . && git commit -m "Version 0.2.0-beta"
-   git tag v0.2.0-beta && git push && git push origin v0.2.0-beta
+   git add . && git commit -m "Version 0.2.0-beta" && git push
    ```
-4. Für F-Droid später im fdroiddata-Rezept einen neuen `Builds`-Eintrag ergänzen. Mit `AutoUpdateMode` erkennt F-Droid neue Tags auch selbst.
+4. **Wurde der Kurs geändert**, erzeugt jetzt der Workflow **Sprachausgabe** die neuen Sprachdateien und committet sie. Warten, bis er unter *Actions* grün ist, dann `git pull`. Ohne Kursänderung entfällt das.
+5. Taggen:
+   ```bash
+   git tag v0.2.0-beta && git push origin v0.2.0-beta
+   ```
+   Fehlen beim Bauen Sprachdateien, bricht der Build mit einem Hinweis ab. Dann Schritt 4 nachholen und den Tag neu setzen (`git tag -d v0.2.0-beta && git push origin :refs/tags/v0.2.0-beta`, danach Schritt 5 wiederholen).
+6. Für F-Droid später im fdroiddata-Rezept einen neuen `Builds`-Eintrag ergänzen. Mit `AutoUpdateMode` erkennt F-Droid neue Tags auch selbst.
 
 ## Kurz zur Technik
 

@@ -1,7 +1,6 @@
 import editdistance  # type: ignore
 from librelingo_types import Course, Word
 from librelingo_utils import (
-    audio_id,
     clean_word,
     get_dumb_opaque_id,
     iterate_phrases,
@@ -9,6 +8,7 @@ from librelingo_utils import (
 )
 
 from .dictionary import _define_words_in_sentence
+from .voice import voice, voice_word
 
 _FILE_PICTURE = __import__("re").compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -31,10 +31,7 @@ def get_listening_challenge(source: Word, course: Course):
             "meaning": remove_control_characters_for_display(
                 source.in_source_language[0]
             ),
-            "audio": audio_id(
-                course.target_language,
-                remove_control_characters_for_display(source.in_target_language[0]),
-            ),
+            "audio": voice(course, source.in_target_language[0]),
             "id": get_dumb_opaque_id("Word", source, "listeningExercise"),
             "priority": 1,
             "group": get_dumb_opaque_id("Group", source),
@@ -56,6 +53,7 @@ def get_short_input_challenge(source: Word, course: Course):
             "phrase": _define_words_in_sentence(
                 course, source.in_source_language[0], reverse=False
             ),
+            "audio": voice(course, source.in_target_language[0]),
             "id": get_dumb_opaque_id("Word", source, "shortInput"),
             "priority": 1,
             "group": get_dumb_opaque_id("Group", source),
@@ -63,7 +61,7 @@ def get_short_input_challenge(source: Word, course: Course):
     ]
 
 
-def get_cards_challenge(word: Word, _):
+def get_cards_challenge(word: Word, course: Course):
     if not word.pictures:
         # Bildkarten ergeben ohne Bild keinen Sinn
         return []
@@ -79,6 +77,7 @@ def get_cards_challenge(word: Word, _):
             "meaningInSourceLanguage": remove_control_characters_for_display(
                 word.in_source_language[0]
             ),
+            "audio": voice(course, word.in_target_language[0]),
             "id": get_dumb_opaque_id("Word", word, "cards"),
             "priority": 0,
             "group": get_dumb_opaque_id("Group", word),
@@ -86,7 +85,7 @@ def get_cards_challenge(word: Word, _):
     ]
 
 
-def get_options_challenge(phrase, _):
+def get_options_challenge(phrase, course: Course):
     return [
         {
             "type": "options",
@@ -96,6 +95,7 @@ def get_options_challenge(phrase, _):
             "meaningInSourceLanguage": remove_control_characters_for_display(
                 phrase.in_source_language[0]
             ),
+            "audio": voice(course, phrase.in_target_language[0]),
             "id": get_dumb_opaque_id("Options", phrase, "options"),
             "priority": 0,
             "group": get_dumb_opaque_id("Group", phrase),
@@ -163,14 +163,25 @@ def create_chips_challenge_generator(reverse):
         if not is_long_enough_to_have_chips(phrase):
             return []
 
+        chips = get_chips_from_phrase(get_input_texts, phrase, course)
+        words = _define_words_in_sentence(course, get_phrase_text(phrase), reverse)
+        if reverse:
+            # Der Satz oben ist Esperanto: einzelne Woerter antippbar
+            for item in words:
+                item["audio"] = voice_word(course, item["word"])
+
         return [
             {
                 "type": "chips",
                 "translatesToSourceLanguage": reverse,
-                "phrase": _define_words_in_sentence(
-                    course, get_phrase_text(phrase), reverse
+                "phrase": words,
+                "chips": chips,
+                # Esperanto-Bausteine werden beim Antippen vorgelesen
+                "chipAudio": (
+                    {} if reverse else {chip: voice_word(course, chip) for chip in chips}
                 ),
-                "chips": get_chips_from_phrase(get_input_texts, phrase, course),
+                # Der ganze Esperanto-Satz, vorgelesen nach dem Pruefen
+                "audio": voice(course, phrase.in_target_language[0]),
                 "solutions": get_solutions_from_phrase(get_input_texts, phrase),
                 "formattedSolution": remove_control_characters_for_display(
                     get_input_text(phrase)

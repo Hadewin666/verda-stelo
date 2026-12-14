@@ -116,7 +116,7 @@
       {#if !spellingSuggestion}
         <ChallengePanel
           message="Richtig! 🎉"
-          messageDetail="{`Meaning: "${challenge.meaning}"`}"
+          messageDetail="{`Bedeutung: „${challenge.meaning}“`}"
           buttonText="Weiter"
           correct
           buttonAction="{finishChallenge}"
@@ -127,7 +127,7 @@
         <ChallengePanel
           message="Fast richtig – kleiner Tippfehler!"
           messageDetail="{spellingSuggestion ||
-            `Meaning: "${challenge.meaning}"`}"
+            `Bedeutung: „${challenge.meaning}“`}"
           buttonText="Weiter"
           typo
           buttonAction="{finishChallenge}"

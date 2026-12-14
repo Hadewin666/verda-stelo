@@ -1,9 +1,9 @@
-# --- Bauen: Kurs exportieren, Audio erzeugen, Web-App bauen -------------------
+# --- Bauen: Kurs exportieren, Sprachdateien uebernehmen, Web-App bauen --------
 FROM node:22-bookworm-slim AS build
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
-      python3 python3-venv python3-dev build-essential espeak-ng lame \
+      python3 python3-venv python3-dev build-essential \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /build
@@ -24,6 +24,8 @@ ENV PATH="/venv/bin:${PATH}"
 # Quellcode und Kurs
 COPY app/ ./
 COPY kurs/ ./courses/esperanto-de/
+# Fehlen nach einer Kursaenderung noch Sprachdateien, trotzdem bauen
+ENV SPRACHE_FEHLT=warnen
 RUN ./scripts/build.sh
 
 # --- Ausliefern: schlanker nginx ---------------------------------------------

@@ -12,6 +12,7 @@ Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no
 • Multiple choice
 • Typing, with special character keys and the x-system (cx → ĉ)
 • Listening with Esperanto speech output
+• Tap words and sentences to hear them
 • Building sentences from word tiles, in both directions
 
 <b>Keep going</b>
@@ -19,6 +20,7 @@ Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no
 • Daily task: due reviews first, then the next lesson
 • Spaced repetition
 • Optional daily reminder, only if today's goal isn't reached yet
+• Sound can be switched off, and so can the special character bar
 
 <b>Free and private</b>
 • All content is inside the app and it works completely offline

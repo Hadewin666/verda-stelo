@@ -10,6 +10,7 @@ Verda Stelo („Grüner Stern“) bringt dir Esperanto bei: in kurzen täglichen
 • Multiple Choice
 • Wörter eintippen, mit Sonderzeichen-Tasten und x-System (cx → ĉ)
 • Hörverständnis mit Esperanto-Sprachausgabe
+• Antippen liest Wörter und Sätze vor
 • Sätze aus Wortbausteinen bauen, in beide Richtungen
 
 <b>Dranbleiben leicht gemacht</b>
@@ -17,6 +18,7 @@ Verda Stelo („Grüner Stern“) bringt dir Esperanto bei: in kurzen täglichen
 • Tagesaufgabe: zuerst fällige Wiederholungen, dann die nächste Lektion
 • Wiederholung in wachsenden Abständen
 • Optionale tägliche Erinnerung, nur wenn das Tagesziel noch fehlt
+• Ton lässt sich abschalten, die Sonderzeichen-Leiste auch
 
 <b>Frei und privat</b>
 • Alle Inhalte stecken in der App, sie funktioniert komplett offline

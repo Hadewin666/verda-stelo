@@ -1,0 +1,4 @@
+• New, much more natural voice (RHVoice "Spomenka")
+• Tap to hear picture cards, sentences, word tiles and Esperanto words
+• The solution is read out after checking
+• Settings (⚙️): sound off (no listening exercises) and hide the special character bar for Esperanto keyboards

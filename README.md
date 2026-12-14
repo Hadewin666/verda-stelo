@@ -5,6 +5,8 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 
 * **Kurs „Esperanto für Deutschsprachige“**: 4 Module, 16 Lektionen, 137 Wörter, 122 Sätze, Grammatik-Erklärungen auf Deutsch
 * **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
+* **Zuhören**: Bildkarten, Sätze und Wortbausteine werden beim Antippen vorgelesen, nach dem Prüfen auch die Lösung
+* **Einstellungen**: Ton aus (dann ohne Höraufgaben), Sonderzeichen-Leiste aus für eigene Esperanto-Tastaturen
 * **Dranbleiben**: Tagesziel, Serie 🔥, Tagesaufgabe, Wiederholung in wachsenden Abständen, tägliche Erinnerung (Android-App)
 * **Frei**: kein Konto, kein Tracking, keine Werbung. Software AGPL-3.0, Kurs CC BY-SA 4.0
 
@@ -37,10 +39,10 @@ Dockerfile, docker-compose.yml, nginx/, homeassistant/   Selbst hosten als Web-A
 
 ## Android-App bauen
 
-Voraussetzungen: Node.js ≥ 18, Python 3 mit venv, `espeak-ng`, `lame`, JDK 17, Android SDK.
+Voraussetzungen: Node.js ≥ 18, Python 3 mit venv, JDK 17, Android SDK.
 
 ```bash
-./scripts/build-android-assets.sh   # Kurs exportieren, Sprachausgabe erzeugen, Web-App bauen
+./scripts/build-android-assets.sh   # Kurs exportieren, Sprachdateien übernehmen, Web-App bauen
 cd android && gradle assembleDebug  # oder das Projekt "android" in Android Studio öffnen
 ```
 
@@ -64,6 +66,14 @@ cd kurs-werkzeug && pip install pyyaml && python3 build_course.py ../kurs
 
 Das Werkzeug prüft, ob jedes Wort aus den Sätzen im Mini-Wörterbuch steht. Jede Lektion hat eine feste `id`, an der der Lernfortschritt hängt. Neue Lektionen bekommen deshalb immer eine neue Nummer.
 
+### Sprachausgabe
+
+Die Sprachdateien liegen fertig in `kurs/sprache/` (eine MP3 pro Wort oder Satz, Übersicht in `sprache.tsv`). Zum Bauen der App wird deshalb keine Sprachsynthese gebraucht.
+
+* Nach einer Kursänderung erzeugt der GitHub-Workflow **Sprachausgabe** die fehlenden Dateien mit RHVoice und committet sie. Danach `git pull`, **bevor** du eine neue Version taggst.
+* Lokal geht es auch, mit den Paketen `rhvoice`, `rhvoice-esperanto` und `ffmpeg`: `app/scripts/sprache.py erzeugen <voice.json> kurs/sprache kurs/aufnahmen`.
+* **Eigene Aufnahmen** in `kurs/aufnahmen/` ersetzen die Computerstimme. Wie die Dateien heißen müssen, steht in [kurs/aufnahmen/LIESMICH.md](kurs/aufnahmen/LIESMICH.md).
+
 Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der Esperanto-Community ist sehr willkommen! 💚
 
 ## Lizenzen und Dank
@@ -71,7 +81,7 @@ Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der 
 * Software: **AGPL-3.0-or-later**. Basiert auf [LibreLingo](https://github.com/kantord/LibreLingo) von Dániel Kántor und Mitwirkenden.
 * Kursinhalte (`kurs/`): **CC BY-SA 4.0**
 * Maskottchen: [@almostdesigner](https://github.com/almostdesigner), CC BY-SA 4.0
-* Sprachausgabe: erzeugt mit [eSpeak NG](https://github.com/espeak-ng/espeak-ng)
+* Sprachausgabe: erzeugt mit [RHVoice](https://github.com/RHVoice/RHVoice), Esperanto-Stimme [„Spomenka“](https://github.com/RHVoice/Spomenka-epo) (Sprecherin Spomenka Štimec), GPL-3.0
 * Soundeffekte: eigens erzeugt, CC0
 
 ## Entstehung

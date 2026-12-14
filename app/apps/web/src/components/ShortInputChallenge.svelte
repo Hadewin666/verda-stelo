@@ -8,6 +8,7 @@
   import Column from "lluis/Column.svelte"
   import Columns from "lluis/Columns.svelte"
   import Picture from "./Picture.svelte"
+  import { speak, AFTER_CHECK } from "../media/sound"
   import evaluateAnswer from "@librelingo/answer-corrector/src/index"
 
   export let challenge
@@ -39,6 +40,7 @@
 
       registerResult(correct)
       submitted = true
+      speak(challenge.audio, AFTER_CHECK)
   }
 
   $: finishChallenge = () => {

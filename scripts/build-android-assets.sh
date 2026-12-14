@@ -1,7 +1,8 @@
 #!/bin/sh
 # Baut die Web-App (Kurs, Sprachausgabe, Oberflaeche) und kopiert sie in die
 # Android-App nach android/app/src/main/assets/www.
-# Benoetigt: Node.js (>= 18), Python 3 mit venv, espeak-ng, lame oder ffmpeg
+# Benoetigt: Node.js (>= 18) und Python 3 mit venv.
+# Die Sprachdateien liegen fertig in kurs/sprache (siehe app/scripts/sprache.py).
 set -eu
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 APP="$ROOT/app"

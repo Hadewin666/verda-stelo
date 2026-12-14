@@ -11,6 +11,7 @@ from slugify import slugify
 from librelingo_json_export.settings import DEFAULT_SETTINGS
 from .course import _get_course_data
 from .skills import _get_skill_data
+from . import voice
 
 logger = logging.getLogger("librelingo_json_export")
 
@@ -105,5 +106,10 @@ def export_course(export_path: str, course: Course, settings=DEFAULT_SETTINGS):
     export_course("./apps/web/src/courses/french-from-english", course)
     ```
     """
+    voice.reset()
     _export_course_data(export_path, course, settings)
     _export_course_skills(export_path, course, settings)
+    # Alle vorlesbaren Texte (ID -> Text) fuer scripts/sprache.py
+    _save_as_json_file(
+        voice.collected(), Path(export_path) / "voice.json", settings
+    )

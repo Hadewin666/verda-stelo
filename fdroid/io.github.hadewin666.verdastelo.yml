@@ -13,18 +13,18 @@ RepoType: git
 Repo: https://github.com/Hadewin666/verda-stelo.git
 
 Builds:
-  - versionName: 0.1.0-beta
-    versionCode: 1
-    commit: v0.1.0-beta
+  - versionName: 0.2.0-beta
+    versionCode: 2
+    commit: v0.2.0-beta
     subdir: android/app
     sudo:
       - apt-get update
-      - apt-get install -y nodejs npm python3-venv espeak-ng lame
+      - apt-get install -y nodejs npm python3-venv
     gradle:
       - yes
     build: cd ../.. && ./scripts/build-android-assets.sh
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 0.1.0-beta
-CurrentVersionCode: 1
+CurrentVersion: 0.2.0-beta
+CurrentVersionCode: 2

@@ -4,6 +4,7 @@
   import OptionDeck from "./OptionDeck.svelte"
   import ChallengePanel from "../ChallengePanel.svelte"
   import { prepareChallenge } from "../../logic"
+  import { speak, AFTER_CHECK } from "../../media/sound"
 
   export let currentChallenge
   export let alternativeChallenges
@@ -32,6 +33,7 @@
       if (selectedOption === null || submitted || !options[selectedOption]) return
       registerResult(options[selectedOption].correct)
       submitted = true
+      if (!options[selectedOption].correct) speak(currentChallenge.audio, AFTER_CHECK)
   }
 
   onMount(() => {

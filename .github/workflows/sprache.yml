@@ -1,0 +1,57 @@
+name: Sprachausgabe
+
+# Erzeugt fehlende Sprachdateien (kurs/sprache) mit RHVoice, sobald sich der
+# Kurs oder eine eigene Aufnahme aendert, und committet sie ins Repository.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "kurs/**"
+      - "!kurs/sprache/**"
+      - "app/src/**"
+      - "app/scripts/sprache.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sprachausgabe
+  cancel-in-progress: false
+
+jobs:
+  sprache:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: RHVoice und ffmpeg installieren
+        run: |
+          sudo add-apt-repository -y multiverse
+          sudo apt-get update
+          sudo apt-get install -y rhvoice rhvoice-esperanto ffmpeg
+
+      - name: Kurs exportieren
+        run: |
+          pip install --prefer-binary -r app/requirements.txt
+          PYTHONPATH=app/src python -m librelingo_json_export.cli kurs "$RUNNER_TEMP/kurs"
+
+      - name: Sprachdateien erzeugen
+        run: python app/scripts/sprache.py erzeugen "$RUNNER_TEMP/kurs/voice.json" kurs/sprache kurs/aufnahmen
+
+      - name: Aenderungen committen
+        run: |
+          git add -A kurs/sprache
+          if git diff --cached --quiet; then
+            echo "Keine neuen Sprachdateien"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sprachausgabe aktualisiert"
+          git pull --rebase
+          git push

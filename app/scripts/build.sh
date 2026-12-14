@@ -1,5 +1,5 @@
 #!/bin/sh
-# Baut die komplette Web-App: Kurs exportieren -> Sprachausgabe -> statische Seite
+# Baut die komplette Web-App: Kurs exportieren -> Sprachdateien -> statische Seite
 set -eu
 cd "$(dirname "$0")/.."
 
@@ -8,8 +8,9 @@ echo "==> Kurs '$COURSE' nach JSON exportieren"
 rm -rf "apps/web/src/courses/$COURSE"
 PYTHONPATH=src python3 -m librelingo_json_export.cli "courses/$COURSE" "apps/web/src/courses/$COURSE"
 
-echo "==> Sprachausgabe erzeugen (espeak-ng)"
-python3 scripts/generate_audio.py "apps/web/src/courses/$COURSE" apps/web/static/voice
+echo "==> Sprachdateien uebernehmen (liegen fertig im Kurs unter sprache/)"
+python3 scripts/sprache.py kopieren "apps/web/src/courses/$COURSE/voice.json" \
+    "courses/$COURSE/sprache" apps/web/static/voice
 
 echo "==> Web-App bauen"
 cd apps/web

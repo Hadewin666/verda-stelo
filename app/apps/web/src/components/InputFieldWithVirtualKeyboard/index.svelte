@@ -1,5 +1,6 @@
 <script lang="ts">
   import VirtualKeyboard from "./VirtualKeyboard.svelte"
+  import { prefs } from "../../prefs"
   export let value
   export let specialCharacters
   export let languageCode
@@ -55,7 +56,9 @@
   type="text"
   class="input"
   autofocus
-  placeholder="Deine Antwort … (cx = ĉ, sx = ŝ)"
+  placeholder={$prefs.esperantoKeyboard
+    ? "Deine Antwort …"
+    : "Deine Antwort … (cx = ĉ, sx = ŝ)"}
   {disabled}
   spellcheck="false"
   autocapitalize="none"
@@ -65,6 +68,6 @@
   bind:this={inputFieldRef}
 />
 
-{#if !disabled}
+{#if !disabled && !$prefs.esperantoKeyboard}
   <VirtualKeyboard characters={specialCharacters} {handleVirtualKey} />
 {/if}

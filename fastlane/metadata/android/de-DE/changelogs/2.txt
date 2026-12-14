@@ -1,0 +1,4 @@
+• Neue, deutlich natürlichere Stimme (RHVoice „Spomenka“)
+• Antippen liest vor: Bildkarten, Sätze, Wortbausteine und Esperanto-Wörter
+• Nach dem Prüfen wird die Lösung vorgelesen
+• Einstellungen (⚙️): Ton aus – dann ohne Höraufgaben – und Sonderzeichen-Leiste aus für Esperanto-Tastaturen

@@ -2,6 +2,7 @@
   import { onMount } from "svelte"
   import hotkeys from "hotkeys-js"
   import Option from "../components/Option.svelte"
+  import { speak } from "../media/sound"
   export let options
   export let selectedOption
   export let disabled
@@ -16,8 +17,14 @@
 </script>
 
 <ul class="options">
-  {#each options as { formInTargetLanguage, correct, fake }, i}
-    <label for="{i.toString()}" class:fake="{fake && true}">
+  {#each options as { formInTargetLanguage, correct, fake, audio }, i}
+    <!-- Antippen liest den Satz vor (Klick aufs Radio selbst ignorieren, sonst doppelt) -->
+    <!-- svelte-ignore a11y-click-events-have-key-events -->
+    <label
+      for="{i.toString()}"
+      class:fake="{fake && true}"
+      on:click="{(event) => event.target.tagName !== 'INPUT' && speak(audio)}"
+    >
       <input
         type="radio"
         bind:group="{selectedOption}"

@@ -1,11 +1,18 @@
 <script lang="ts">
+  import { speak } from "../media/sound"
   export let phrase
 </script>
 
 <b class="phrase">
-  {#each phrase as { word, definition }}
+  {#each phrase as { word, definition, audio }}
     {#if definition}
-      <span class="has-tooltip-bottom" data-tooltip="{definition}">{word}</span>
+      <!-- svelte-ignore a11y-click-events-have-key-events -->
+      <span
+        class="has-tooltip-bottom"
+        class:speakable="{audio}"
+        data-tooltip="{definition}"
+        on:click="{() => speak(audio)}">{word}</span
+      >
     {:else}<span>{word}</span>{/if}
   {/each}
 </b>
@@ -18,6 +25,10 @@
 
     &.has-tooltip-bottom {
       text-decoration: dotted underline rgba($blue, 0.5);
+    }
+
+    &.speakable {
+      cursor: pointer;
     }
 
     &:first-child {

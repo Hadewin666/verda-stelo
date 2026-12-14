@@ -3,6 +3,7 @@
   import hotkeys from "hotkeys-js"
   import shuffle from "lodash.shuffle"
   import OptionCard from "./OptionCard.svelte"
+  import { speak } from "../../media/sound"
   export let options
   export let selectedOption
   export let disabled
@@ -24,8 +25,11 @@
 </script>
 
 <ul class="options">
-  {#each options as { pictures, formInTargetLanguage, correct, fake }, i}
+  {#each options as { pictures, formInTargetLanguage, correct, fake, audio }, i}
+    <!-- Antippen liest das Wort vor (Klick aufs Radio selbst ignorieren, sonst doppelt) -->
+    <!-- svelte-ignore a11y-click-events-have-key-events -->
     <label
+      on:click="{(event) => event.target.tagName !== 'INPUT' && speak(audio)}"
       for="{i.toString()}"
       class:fake="{fake && true}"
       class:real="{!(fake && true)}"

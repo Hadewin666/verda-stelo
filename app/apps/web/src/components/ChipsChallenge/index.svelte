@@ -7,6 +7,7 @@
   import shuffle from "lodash.shuffle"
   import ChallengePanel from "../ChallengePanel.svelte"
   import Phrase from "../Phrase.svelte"
+  import { speak, AFTER_CHECK } from "../../media/sound"
 
   export let challenge
   export let registerResult
@@ -47,6 +48,10 @@
     chip.used = true
     pool = pool
     answer = [...answer, key]
+    // Esperanto-Bausteine beim Antippen vorlesen
+    if (!challenge.translatesToSourceLanguage && challenge.chipAudio) {
+      speak(challenge.chipAudio[chip.text])
+    }
   }
 
   const unpick = (key: number) => {
@@ -74,6 +79,7 @@
     )
     registerResult(correct)
     submitted = true
+    speak(challenge.audio, AFTER_CHECK)
   }
 
   const finishChallenge = () => {

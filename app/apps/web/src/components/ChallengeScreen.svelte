@@ -13,6 +13,7 @@
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   import db from "../db/db"
   import isBrowser from "../utils/isBrowser"
+  import { prefs } from "../prefs"
 
   export let rawChallenges
   export let languageName
@@ -59,6 +60,13 @@
     | OptionsChallengeType
     | ShortInputChallengeType
     | ChipsChallengeType
+
+  const isListening = (challenge) => challenge.type === "listeningExercise"
+
+  // Ton aus: Hoeraufgaben gar nicht erst einplanen
+  if (!$prefs.sound) {
+    rawChallenges = rawChallenges.filter((challenge) => !isListening(challenge))
+  }
 
   let challenges: Array<ChallengeType> = sortChallengeGroups(
     shuffle(rawChallenges),
@@ -138,6 +146,22 @@
     remainingChallenges = []
     currentChallenge = undefined
   }
+
+  // Ton waehrend der Lektion ausgeschaltet: offene Hoeraufgaben entfernen
+  const dropListening = () => {
+    const open = (challenge) =>
+      isListening(challenge) && !solvedChallenges.includes(challenge)
+    if (!challenges.some(open)) return
+    challenges = challenges.filter((challenge) => !open(challenge))
+    remainingChallenges = remainingChallenges.filter(
+      (challenge) => !isListening(challenge)
+    )
+    if (currentChallenge && isListening(currentChallenge)) {
+      currentChallenge = remainingChallenges.shift()
+    }
+  }
+
+  $: if (!$prefs.sound) dropListening()
 
   $: skipAllVoice = () => {
     let filteredRemainingChallenges = remainingChallenges.filter(
