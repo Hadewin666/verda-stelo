@@ -37,9 +37,14 @@ export const STREAK_MESSAGES = {
 export const HALFWAY = "Duono farita! Die Hälfte ist geschafft."
 export const LAST_ONE = "Lasta tasko! Noch eine Aufgabe."
 
-// Abschluss einer Lektion, je nach Trefferquote
-export const finishFor = (ratio) => {
-  if (ratio >= 0.9) return { pose: "jubeln", text: "Bonege! Fast alles richtig." }
+// Abschluss einer Lektion, je nach Ergebnis
+export const finishFor = ({ correct = 0, incorrect = 0 }) => {
+  if (correct === 0) {
+    return { pose: "sitzen", text: "Diesmal übersprungen – Vulpo wartet auf dich!" }
+  }
+  if (incorrect === 0) return { pose: "jubeln", text: "Perfekte! Alles richtig." }
+  const ratio = correct / (correct + incorrect)
+  if (ratio >= 0.85) return { pose: "stern", text: "Bonege! Fast alles richtig." }
   if (ratio >= 0.6) return { pose: "fahne", text: "Bone farite! Weiter so." }
   return { pose: "liegen", text: "Puh, das war knifflig. Wiederholen hilft!" }
 }

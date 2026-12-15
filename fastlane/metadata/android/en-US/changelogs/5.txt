@@ -1,0 +1,1 @@
+• Fixed: after a lesson without mistakes Vulpo now says "all correct" instead of "almost all correct"

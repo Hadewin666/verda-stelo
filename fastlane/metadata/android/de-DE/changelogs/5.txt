@@ -1,0 +1,1 @@
+• Fehler behoben: Bei einer fehlerfreien Lektion sagt Vulpo jetzt „Alles richtig“ statt „Fast alles richtig“

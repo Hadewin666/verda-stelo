@@ -24,8 +24,7 @@
     await savePractice(db, { id: skillId, ...stats })
   })
 
-  const answered = stats.correct + stats.incorrect
-  const finish = finishFor(answered ? stats.correct / answered : 1)
+  const finish = finishFor(stats)
   const tip = pick(TIPS)
 
   $: streak = getStreak($daily)
