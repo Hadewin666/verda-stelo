@@ -6,12 +6,10 @@
   import hotkeys from "hotkeys-js"
   import { onMount } from "svelte"
   import { goto } from "@sapper/app"
-  import Mascot from "./Mascot.svelte"
+  import Vulpo from "./Vulpo.svelte"
+  import { finishFor, pick, TIPS } from "../vulpo"
   import { daily, getStreak, getToday, recordLesson } from "../daily"
   import Button from "lluis/DeprecatedButton.svelte"
-  import Column from "lluis/Column.svelte"
-  import Columns from "lluis/Columns.svelte"
-  import Title from "lluis/Title.svelte"
 
   export let courseURL
   export let skillId
@@ -26,6 +24,10 @@
     await savePractice(db, { id: skillId, ...stats })
   })
 
+  const answered = stats.correct + stats.incorrect
+  const finish = finishFor(answered ? stats.correct / answered : 1)
+  const tip = pick(TIPS)
+
   $: streak = getStreak($daily)
   $: today = getToday($daily)
   $: goal = $daily.goal
@@ -38,70 +40,110 @@
   })
 </script>
 
-<section class="hero is-fullheight-with-navbar">
-  <div class="hero-body">
-    <div class="container" in:scale>
-      <Columns>
-        <Column size="3/5">
-          <div class="mascot">
-            <Mascot />
-          </div>
-        </Column>
-        <Column size="2/5">
-          <div class="is-centered-mobile">
-            <Title size={2} sizeMobile="3" multiline>Lektion geschafft!</Title>
-            <Title size={2} isSubtitle={true} multiline>
-              {stats.correct}
-              {stats.correct === 1 ? "Aufgabe" : "Aufgaben"} richtig gelöst
-            </Title>
-            <Button size="medium" href={courseURL} style="primary">
-              Zurück zur Übersicht
-            </Button>
-            <div class="goal-status" data-test="goal status">
-              {#if today >= goal}
-                <div class="goal-big">🔥 {streak} {streak === 1 ? "Tag" : "Tage"} in Folge</div>
-                <div>Tagesziel erreicht ({today}/{goal}). Ĝis morgaŭ! 👋</div>
-              {:else}
-                <div class="goal-big">Tagesziel: {today}/{goal}</div>
-                <div>
-                  Noch {goal - today}
-                  {goal - today === 1 ? "Lektion" : "Lektionen"} für heute.
-                </div>
-              {/if}
-            </div>
-          </div>
-        </Column>
-      </Columns>
+<section class="fanfare" in:scale>
+  <div class="vulpo-big"><Vulpo pose={finish.pose} size="11rem" alt="Vulpo" /></div>
+  <h1 class="title-big">Lektion geschafft!</h1>
+  <p class="vulpo-says">{finish.text}</p>
+  <p class="score">
+    {stats.correct}
+    {stats.correct === 1 ? "Aufgabe" : "Aufgaben"} richtig gelöst
+  </p>
+  <Button size="medium" href={courseURL} style="primary">
+    Zurück zur Übersicht
+  </Button>
+
+  <div class="goal-status" data-test="goal status">
+    {#if today >= goal}
+      <div class="goal-big">🔥 {streak} {streak === 1 ? "Tag" : "Tage"} in Folge</div>
+      <div>Tagesziel erreicht ({today}/{goal}). Ĝis morgaŭ! 👋</div>
+    {:else}
+      <div class="goal-big">Tagesziel: {today}/{goal}</div>
+      <div>
+        Noch {goal - today}
+        {goal - today === 1 ? "Lektion" : "Lektionen"} für heute.
+      </div>
+    {/if}
+  </div>
+
+  <div class="tip" data-test="vulpo tip">
+    <Vulpo pose="lesen" size="3.6rem" />
+    <div>
+      <div class="tip-title">Vulpos Tipp</div>
+      <div>{tip}</div>
     </div>
   </div>
 </section>
 
-<style type="text/scss">
-  @import "../variables";
-
+<style>
+  .fanfare {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 3rem;
+    text-align: center;
+  }
+  .vulpo-big {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    animation: jump 0.7s ease-out;
+  }
+  @keyframes jump {
+    0% {
+      transform: translateY(30px) scale(0.8);
+      opacity: 0;
+    }
+    60% {
+      transform: translateY(-8px) scale(1.04);
+      opacity: 1;
+    }
+    100% {
+      transform: none;
+    }
+  }
+  .title-big {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--vs-primary);
+    margin: 0;
+  }
+  .vulpo-says {
+    font-size: 1.1rem;
+    margin: 0.2rem 0 0.2rem;
+    font-weight: 600;
+  }
+  .score {
+    color: var(--vs-text-muted);
+    margin: 0 0 1rem;
+  }
   .goal-status {
-    margin-top: 2em;
+    margin-top: 1.5em;
     padding: 1em 1.2em;
-    border-radius: 12px;
-    background: white;
+    border-radius: 14px;
+    background: var(--vs-surface);
+    box-shadow: var(--vs-shadow);
     font-size: 1.05rem;
   }
-
   .goal-big {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     font-weight: 700;
-    color: #e8590c;
+    color: var(--vs-accent);
   }
-
-  @include until($tablet) {
-    .mascot {
-      width: 45%;
-      margin: auto;
-    }
-
-
-    .is-centered-mobile {
-      text-align: center;
-    }
+  .tip {
+    margin-top: 1em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    padding: 0.8em 1em;
+    border-radius: 14px;
+    background: var(--vs-primary-soft);
+    font-size: 0.95rem;
+  }
+  .tip :global(img) {
+    flex: none;
+  }
+  .tip-title {
+    font-weight: 700;
+    color: var(--vs-primary-strong);
   }
 </style>

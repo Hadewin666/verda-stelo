@@ -193,7 +193,7 @@
   .solution {
     min-height: 3.6em;
     padding: 0.4em 0;
-    border-bottom: 2px solid rgba($blue, 0.15);
+    border-bottom: 2px solid var(--vs-border);
   }
 
   .sub-instructions {
@@ -207,10 +207,10 @@
     line-height: 1.2;
     padding: 0.45em 0.85em;
     border-radius: 10px;
-    border: 2px solid #dcd6cf;
+    border: 2px solid var(--vs-border);
     border-bottom-width: 4px;
-    background: white;
-    color: #325f74;
+    background: var(--vs-surface);
+    color: var(--vs-text);
     cursor: pointer;
     user-select: none;
     -webkit-tap-highlight-color: transparent;
@@ -223,13 +223,13 @@
   }
 
   .chip.in-answer {
-    border-color: #9bb7c4;
+    border-color: var(--vs-primary);
   }
 
   /* Benutzte Woerter behalten ihren Platz, damit nichts verrutscht */
   .chip.used {
-    background: #e4dfd9;
-    border-color: #e4dfd9;
+    background: var(--vs-surface-3);
+    border-color: var(--vs-surface-3);
     color: transparent;
     cursor: default;
   }

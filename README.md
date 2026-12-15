@@ -7,7 +7,8 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 * **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
 * **Abwechslung**: je Lektion bis zu 15 Aufgaben mit vielen verschiedenen Wörtern, dasselbe Wort nie direkt hintereinander, dazu Wiederholungen aus früheren Lektionen
 * **Zuhören**: Bildkarten, Sätze und Wortbausteine werden beim Antippen vorgelesen, nach dem Prüfen auch die Lösung
-* **Einstellungen**: Ton aus (dann ohne Höraufgaben), Sonderzeichen-Leiste aus für eigene Esperanto-Tastaturen
+* **Einstellungen**: Ton aus (dann ohne Höraufgaben), Sonderzeichen-Leiste aus für eigene Esperanto-Tastaturen, Hell- und Dunkelmodus
+* **Vulpo**: das Maskottchen lobt, tröstet, meldet Fortschritte, gibt Tipps und stellt ein Wort des Tages vor
 * **Dranbleiben**: Tagesziel, Serie 🔥, Tagesaufgabe, Wiederholung in wachsenden Abständen, tägliche Erinnerung (Android-App)
 * **Frei**: kein Konto, kein Tracking, keine Werbung. Software AGPL-3.0, Kurs CC BY-SA 4.0
 
@@ -81,7 +82,7 @@ Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der 
 
 * Software: **AGPL-3.0-or-later**. Basiert auf [LibreLingo](https://github.com/kantord/LibreLingo) von Dániel Kántor und Mitwirkenden.
 * Kursinhalte (`kurs/`): **CC BY-SA 4.0**
-* Maskottchen: [@almostdesigner](https://github.com/almostdesigner), CC BY-SA 4.0
+* Maskottchen **Vulpo**: Hadewin666, erstellt mit einem KI-Bildgenerator, CC BY-SA 4.0 (Quellbilder und Werkzeug in [design/vulpo](design/vulpo))
 * Sprachausgabe: erzeugt mit [RHVoice](https://github.com/RHVoice/RHVoice), Esperanto-Stimme [„Spomenka“](https://github.com/RHVoice/Spomenka-epo) (Sprecherin Spomenka Štimec), GPL-3.0
 * Soundeffekte: eigens erzeugt, CC0
 

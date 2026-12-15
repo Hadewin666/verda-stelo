@@ -1,5 +1,7 @@
 import * as sapper from "@sapper/app"
 import "./mystyles.scss"
+// Einstellungen laden und Hell/Dunkel anwenden
+import "./prefs"
 import "./i18n"
 import { library, dom } from "@fortawesome/fontawesome-svg-core"
 import {

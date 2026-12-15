@@ -4,9 +4,12 @@ import android.Manifest;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.view.View;
+import android.view.Window;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -29,6 +32,45 @@ public class MainActivity extends Activity {
 
     private WebView webView;
 
+    // Farben wie in der Web-App (hell / dunkel)
+    private static final int BAR_LIGHT = 0xFF1F7A3F;
+    private static final int BG_LIGHT = 0xFFEEF3EC;
+    private static final int BAR_DARK = 0xFF132019;
+    private static final int BG_DARK = 0xFF0E1511;
+
+    boolean isSystemDark() {
+        int mode = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+        return mode == Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    void applySystemBars(boolean dark) {
+        Window window = getWindow();
+        window.setStatusBarColor(dark ? BAR_DARK : BAR_LIGHT);
+        window.setNavigationBarColor(dark ? BG_DARK : BG_LIGHT);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            View decor = window.getDecorView();
+            int flags = decor.getSystemUiVisibility();
+            // helle Navigationsleiste braucht dunkle Symbole
+            flags = dark
+                    ? flags & ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
+                    : flags | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+            decor.setSystemUiVisibility(flags);
+        }
+        if (webView != null) {
+            webView.setBackgroundColor(dark ? BG_DARK : BG_LIGHT);
+        }
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        // Dunkelmodus des Handys geaendert: die Web-App fragt neu nach (Einstellung "Automatisch")
+        if (webView != null) {
+            webView.evaluateJavascript(
+                    "window.dispatchEvent(new Event('verdastelo-systemtheme'))", null);
+        }
+    }
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -38,8 +80,8 @@ public class MainActivity extends Activity {
         Reminders.schedule(this);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(0xFFEDE8E4);
         setContentView(webView);
+        applySystemBars(isSystemDark());
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);

@@ -11,6 +11,7 @@
   import { locale } from "svelte-i18n"
   import DailyGoal from "../../../components/DailyGoal.svelte"
   import CourseMap from "../../../components/CourseMap.svelte"
+  import WordOfTheDay from "../../../components/WordOfTheDay.svelte"
   import NavBar from "../../../components/NavBar.svelte"
   import type { ModulesType } from "../../../types/ModulesType"
 
@@ -33,6 +34,7 @@
   <DailyGoal {modules} {courseName} />
   <h2 class="kurs-titel">Dein Kurs</h2>
   <CourseMap {modules} {courseName} />
+  <WordOfTheDay {courseName} />
 
   <footer class="fuss">
     <strong>Verda Stelo</strong> · Esperanto für Deutschsprachige ·
@@ -57,16 +59,16 @@
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: #777;
+    color: var(--vs-text-muted);
   }
   .fuss a {
-    color: #325f74;
+    color: var(--vs-primary);
   }
   .fuss {
     max-width: 720px;
     margin: 28px auto 0;
     font-size: 0.75rem;
-    color: #888;
+    color: var(--vs-text-muted);
     text-align: center;
     line-height: 1.5;
   }

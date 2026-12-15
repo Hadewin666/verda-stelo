@@ -1,6 +1,7 @@
 // Einstellungen (Ton, Tastatur), gespeichert im Browser (localStorage)
-import { writable } from "svelte/store"
+import { get, writable } from "svelte/store"
 import isBrowser from "./utils/isBrowser"
+import { applyTheme, watchSystemTheme } from "./theme"
 
 const STORAGE_KEY = "verdastelo-einstellungen"
 
@@ -9,6 +10,8 @@ const DEFAULTS = {
   sound: true,
   // Eigene Esperanto-Tastatur: Sonderzeichen-Leiste ausblenden
   esperantoKeyboard: false,
+  // Darstellung: "auto" (wie das Handy), "light" oder "dark"
+  theme: "auto",
 }
 
 const load = () => {
@@ -29,6 +32,7 @@ export const prefs = writable(load())
 
 prefs.subscribe((state) => {
   if (!isBrowser()) return
+  applyTheme(state.theme)
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
   } catch {
@@ -38,3 +42,5 @@ prefs.subscribe((state) => {
 
 export const setPref = (key, value) =>
   prefs.update((state) => ({ ...state, [key]: value }))
+
+watchSystemTheme(() => get(prefs).theme)

@@ -13,6 +13,8 @@
 
 <li class:active class:inactive>
   <Card
+    backgroundColor="var(--vs-surface)"
+    foregroundColor="var(--vs-text)"
     data-test={active ? "active" : inactive ? "inactive" : "neutral"}
     data-test-correct={correct}
   >
@@ -42,7 +44,7 @@
     transition: opacity 0.15s, border-color 0.2s;
     cursor: pointer;
     transition: transform 0.1s;
-    background: white;
+    background: var(--vs-surface);
     overflow: hidden;
   }
 
@@ -62,11 +64,11 @@
   }
 
   li:hover {
-    border-color: $link-active-border;
+    border-color: var(--vs-primary-soft);
   }
 
   li.active {
-    border-color: $info;
+    border-color: var(--vs-primary);
     box-sizing: content-box;
     transform: scale(1.05);
   }

@@ -23,6 +23,23 @@ final class AppBridge {
                 Reminders.notificationsAllowed(activity));
     }
 
+    /** Ist das Handy gerade im Dunkelmodus? (fuer die Einstellung "Automatisch") */
+    @JavascriptInterface
+    public boolean isSystemDark() {
+        return activity.isSystemDark();
+    }
+
+    /** Die Web-App meldet Hell/Dunkel, damit Status- und Navigationsleiste passen */
+    @JavascriptInterface
+    public void setDarkMode(final boolean dark) {
+        activity.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                activity.applySystemBars(dark);
+            }
+        });
+    }
+
     @JavascriptInterface
     public void setReminder(boolean enabled, int hour, int minute) {
         Reminders.configure(activity, enabled, hour, minute);

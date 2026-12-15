@@ -16,19 +16,21 @@
     border-radius: 6px;
     overflow: hidden;
     border: none;
-    background-color: var(--deprecated-color-white);
+    background-color: var(--vs-surface-3);
     padding: 0;
   }
 
   progress::-webkit-progress-bar {
-    background-color: var(--deprecated-color-white);
+    background-color: var(--vs-surface-3);
   }
 
   progress::-webkit-progress-value {
-    background-color: var(--deprecated-color-blue);
+    background-color: var(--vs-primary);
+    border-radius: 6px;
   }
 
   progress::-moz-progress-bar {
-    background-color: var(--deprecated-color-blue);
+    background-color: var(--vs-primary);
+    border-radius: 6px;
   }
 </style>

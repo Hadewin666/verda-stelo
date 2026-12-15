@@ -62,3 +62,85 @@
   display: block;
   overflow-x: auto;
 }
+
+// ---------------------------------------------------------------------------
+// Verda Stelo: Farben ueber CSS-Variablen aus template.html (Hell/Dunkel)
+// ---------------------------------------------------------------------------
+html {
+  background-color: var(--vs-bg);
+}
+body {
+  color: var(--vs-text);
+}
+a {
+  color: var(--vs-link);
+}
+a:hover {
+  color: var(--vs-primary-strong);
+}
+strong,
+.content strong,
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6,
+.content table th,
+.content table thead th,
+.content table thead td {
+  color: inherit;
+}
+.content {
+  color: var(--vs-text);
+}
+.content table td,
+.content table th {
+  border-color: var(--vs-border);
+}
+.content blockquote {
+  background-color: var(--vs-surface-2);
+  border-left-color: var(--vs-primary);
+}
+.content code,
+.content pre {
+  background-color: var(--vs-surface-2);
+  color: var(--vs-text);
+}
+hr {
+  background-color: var(--vs-border);
+}
+.box {
+  background-color: var(--vs-surface);
+  color: var(--vs-text);
+}
+.input,
+.textarea {
+  background-color: var(--vs-surface);
+  color: var(--vs-text);
+  border-color: var(--vs-border);
+}
+.input:focus,
+.textarea:focus,
+.input:active {
+  border-color: var(--vs-primary);
+  box-shadow: 0 0 0 0.125em var(--vs-primary-soft);
+}
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--vs-text-muted);
+}
+.input[disabled],
+.input[readonly] {
+  background-color: var(--vs-surface-2);
+  color: var(--vs-text-muted);
+}
+.pageloader {
+  background: var(--vs-primary) !important;
+}
+.md-page .box {
+  border: 1px solid var(--vs-border);
+}
+.md-page [data-style] a {
+  text-decoration: none;
+}

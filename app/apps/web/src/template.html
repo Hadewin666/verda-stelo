@@ -3,7 +3,89 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <meta name="theme-color" content="#325f74" />
+    <meta name="theme-color" content="#1f7a3f" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Farben (hell/dunkel) und Darstellung schon vor dem ersten Zeichnen setzen -->
+    <style>
+      :root {
+        color-scheme: light;
+        --vs-bg: #eef3ec;
+        --vs-surface: #ffffff;
+        --vs-surface-2: #f5f8f3;
+        --vs-surface-3: #e4ece1;
+        --vs-text: #1c2a21;
+        --vs-text-muted: #5b6b60;
+        --vs-border: #dae4d6;
+        --vs-primary: #1f7a3f;
+        --vs-primary-strong: #165f30;
+        --vs-on-primary: #ffffff;
+        --vs-primary-soft: #dcefe1;
+        --vs-accent: #ef7d16;
+        --vs-accent-soft: #fdebd6;
+        --vs-success: #2f9d57;
+        --vs-success-soft: #e0f3e6;
+        --vs-danger: #c8463d;
+        --vs-danger-soft: #fbe3e1;
+        --vs-warning: #c9700c;
+        --vs-warning-soft: #fff0da;
+        --vs-nav: #1f7a3f;
+        --vs-on-nav: #ffffff;
+        --vs-link: #1a6d37;
+        --vs-shadow: 0 2px 10px rgba(20, 50, 30, 0.08);
+        --vs-overlay: rgba(10, 25, 15, 0.45);
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --vs-bg: #0e1511;
+        --vs-surface: #17221b;
+        --vs-surface-2: #1c2a21;
+        --vs-surface-3: #26372c;
+        --vs-text: #e3ede5;
+        --vs-text-muted: #9cb1a2;
+        --vs-border: #2c3e32;
+        --vs-primary: #2f9a56;
+        --vs-primary-strong: #3fb36a;
+        --vs-on-primary: #ffffff;
+        --vs-primary-soft: #1d3a27;
+        --vs-accent: #ff9a3c;
+        --vs-accent-soft: #3a2714;
+        --vs-success: #49b873;
+        --vs-success-soft: #17321f;
+        --vs-danger: #ef6b60;
+        --vs-danger-soft: #3b1e1b;
+        --vs-warning: #f0a24a;
+        --vs-warning-soft: #3a2a14;
+        --vs-nav: #132019;
+        --vs-on-nav: #e3ede5;
+        --vs-link: #6fd39a;
+        --vs-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+        --vs-overlay: rgba(0, 0, 0, 0.6);
+      }
+      html,
+      body {
+        background-color: var(--vs-bg);
+        color: var(--vs-text);
+      }
+    </style>
+    <script>
+      ;(function () {
+        var wahl = "auto"
+        try {
+          var e = JSON.parse(localStorage.getItem("verdastelo-einstellungen") || "{}")
+          if (e && typeof e.theme === "string") wahl = e.theme
+        } catch (fehler) {}
+        var dunkel = wahl === "dark"
+        if (wahl !== "dark" && wahl !== "light") {
+          try {
+            dunkel = window.VerdaStelo && window.VerdaStelo.isSystemDark
+              ? window.VerdaStelo.isSystemDark()
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+          } catch (fehler) {}
+        }
+        document.documentElement.setAttribute("data-theme", dunkel ? "dark" : "light")
+      })()
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Verda Stelo" />

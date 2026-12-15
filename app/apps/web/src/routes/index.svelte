@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte"
-  import Mascot from "../components/NewMascot.svelte"
+  import Vulpo from "../components/Vulpo.svelte"
 
   const courseHref = "course/esperanto-de/"
 
@@ -15,9 +15,9 @@
 </svelte:head>
 
 <main class="landing">
-  <div class="mascot"><Mascot shadow={false} glow={true} /></div>
+  <div class="mascot"><Vulpo pose="fahne" size="150px" alt="Vulpo" /></div>
   <h1>Verda Stelo</h1>
-  <p>Esperanto lernen – täglich ein paar Minuten. Saluton! 👋</p>
+  <p>Lernu Esperanton kune! – Esperanto lernen mit Vulpo. Saluton! 👋</p>
   <a class="start" href={courseHref}>Los geht's</a>
 </main>
 
@@ -40,8 +40,8 @@
     font-weight: 700;
   }
   .start {
-    background: #3d9970;
-    color: white;
+    background: var(--vs-success);
+    color: var(--vs-on-primary);
     font-weight: 700;
     padding: 12px 28px;
     border-radius: 10px;

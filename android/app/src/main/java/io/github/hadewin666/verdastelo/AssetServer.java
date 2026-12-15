@@ -33,6 +33,7 @@ final class AssetServer {
         MIME.put("png", "image/png");
         MIME.put("jpg", "image/jpeg");
         MIME.put("jpeg", "image/jpeg");
+        MIME.put("webp", "image/webp");
         MIME.put("ico", "image/x-icon");
         MIME.put("mp3", "audio/mpeg");
         MIME.put("woff", "font/woff");

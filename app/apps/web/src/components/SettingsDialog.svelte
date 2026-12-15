@@ -10,6 +10,11 @@
   let bridge = null
   let reminder = null
   const REMINDER_HOURS = Array.from({ length: 17 }, (_, i) => i + 6)
+  const THEMES = [
+    ["auto", "Automatisch"],
+    ["light", "Hell"],
+    ["dark", "Dunkel"],
+  ]
 
   const loadReminder = () => {
     if (!bridge) return
@@ -109,6 +114,25 @@
       </div>
     {/if}
 
+    <div class="option column">
+      <span class="text">
+        <span class="title">🌓 Darstellung</span>
+      </span>
+      <div class="goals" role="radiogroup" aria-label="Darstellung">
+        {#each THEMES as [value, label]}
+          <button
+            type="button"
+            role="radio"
+            class="wide"
+            aria-checked={$prefs.theme === value}
+            class:selected={$prefs.theme === value}
+            data-test="theme option"
+            on:click={() => setPref("theme", value)}>{label}</button
+          >
+        {/each}
+      </div>
+    </div>
+
     <label class="option">
       <span class="text">
         <span class="title">🔊 Ton</span>
@@ -152,15 +176,15 @@
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background: rgba(0, 0, 0, 0.45);
+    background: var(--vs-overlay);
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 16px;
   }
   .dialog {
-    background: white;
-    color: #222;
+    background: var(--vs-surface);
+    color: var(--vs-text);
     border-radius: 14px;
     padding: 20px 18px 16px;
     width: 100%;
@@ -180,7 +204,7 @@
     justify-content: space-between;
     gap: 14px;
     padding: 12px 0;
-    border-top: 1px solid #ece7df;
+    border-top: 1px solid var(--vs-surface-3);
     cursor: pointer;
   }
   .text {
@@ -208,30 +232,34 @@
     flex: 1;
     height: 40px;
     border-radius: 10px;
-    border: 2px solid #325f74;
-    background: white;
-    color: #325f74;
+    border: 2px solid var(--vs-primary);
+    background: var(--vs-surface);
+    color: var(--vs-primary);
     font-weight: 700;
     font-size: 1rem;
     cursor: pointer;
   }
+  .goals button.wide {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
   .goals button.selected {
-    background: #325f74;
-    color: white;
+    background: var(--vs-primary);
+    color: var(--vs-on-primary);
   }
   select {
     font: inherit;
     padding: 8px 10px;
     border-radius: 10px;
-    border: 1px solid #ccc;
-    background: white;
+    border: 1px solid var(--vs-border);
+    background: var(--vs-surface);
   }
   .title {
     font-weight: 600;
   }
   .hint {
     font-size: 0.85rem;
-    color: #666;
+    color: var(--vs-text-muted);
   }
   .switch {
     appearance: none;
@@ -240,7 +268,7 @@
     width: 50px;
     height: 28px;
     border-radius: 14px;
-    background: #ccc;
+    background: var(--vs-surface-3);
     position: relative;
     cursor: pointer;
     transition: background 0.2s;
@@ -254,18 +282,18 @@
     width: 22px;
     height: 22px;
     border-radius: 50%;
-    background: white;
+    background: #fff;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
     transition: transform 0.2s;
   }
   .switch:checked {
-    background: #3d9970;
+    background: var(--vs-success);
   }
   .switch:checked::after {
     transform: translateX(22px);
   }
   .switch:focus-visible {
-    outline: 2px solid #325f74;
+    outline: 2px solid var(--vs-primary);
     outline-offset: 2px;
   }
   .done {
@@ -275,8 +303,8 @@
     padding: 10px;
     border: none;
     border-radius: 10px;
-    background: #325f74;
-    color: white;
+    background: var(--vs-primary);
+    color: var(--vs-on-primary);
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;

@@ -3,6 +3,7 @@
   import live from "../db/live"
   import getSkillStats from "../db/skill/getSkillStats"
   import { daily, getStreak, getToday, getWeek } from "../daily"
+  import Vulpo from "./Vulpo.svelte"
 
   export let modules = []
   export let courseName
@@ -15,6 +16,8 @@
   $: done = today >= goal
   $: week = getWeek($daily)
   $: percent = Math.min(100, Math.round((today / goal) * 100))
+  // Vulpo schlaeft, bis heute geuebt wurde, und jubelt beim erreichten Ziel
+  $: vulpoPose = done ? "jubeln" : today > 0 ? "daumen" : "schlafen"
 
   const allSkills = () =>
     modules.flatMap(({ title: moduleTitle, skills }) =>
@@ -119,6 +122,9 @@
         <div class="bar-fill" class:done style={`width: ${percent}%`} />
       </div>
     </div>
+    <div class="vulpo-corner" title="Vulpo">
+      <Vulpo pose={vulpoPose} size="3.4rem" />
+    </div>
   </div>
 
   <div class="week" aria-label="Letzte 7 Tage">
@@ -151,10 +157,10 @@
 
 <style>
   .daily {
-    background: white;
+    background: var(--vs-surface);
     border-radius: 14px;
     padding: 14px 16px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    box-shadow: var(--vs-shadow);
     max-width: 720px;
     margin: 0 auto;
   }
@@ -182,10 +188,15 @@
     font-size: 1.5rem;
     font-weight: 700;
     line-height: 1.1;
-    color: #e8590c;
+    color: var(--vs-accent);
   }
   .today {
     flex: 1;
+    min-width: 0;
+  }
+  .vulpo-corner {
+    flex: none;
+    margin: -6px -4px -6px 0;
   }
   .today-label {
     font-weight: 600;
@@ -195,17 +206,17 @@
   .bar {
     height: 10px;
     border-radius: 5px;
-    background: #ece7df;
+    background: var(--vs-surface-3);
     overflow: hidden;
   }
   .bar-fill {
     height: 100%;
-    background: #3d9970;
+    background: var(--vs-success);
     border-radius: 7px;
     transition: width 0.4s ease;
   }
   .bar-fill.done {
-    background: linear-gradient(90deg, #3d9970, #2ecc71);
+    background: linear-gradient(90deg, var(--vs-success), var(--vs-primary-strong));
   }
   .week {
     display: flex;
@@ -223,28 +234,28 @@
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background: #ece7df;
+    background: var(--vs-surface-3);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 0.8rem;
     font-weight: 700;
-    color: #666;
+    color: var(--vs-text-muted);
   }
   .day.partial .dot {
-    background: #ffe8cc;
-    color: #b35c00;
+    background: var(--vs-accent-soft);
+    color: var(--vs-accent);
   }
   .day.reached .dot {
-    background: #3d9970;
-    color: white;
+    background: var(--vs-success);
+    color: var(--vs-on-primary);
   }
   .day.today .dot {
-    box-shadow: 0 0 0 2px #325f74;
+    box-shadow: 0 0 0 2px var(--vs-primary);
   }
   .day-label {
     font-size: 0.75rem;
-    color: #666;
+    color: var(--vs-text-muted);
   }
   .task {
     display: flex;
@@ -253,19 +264,19 @@
     gap: 12px;
     border-radius: 12px;
     padding: 10px 14px;
-    background: #325f74;
-    color: white;
+    background: var(--vs-primary);
+    color: var(--vs-on-primary);
     text-decoration: none;
   }
   .task:hover {
     filter: brightness(1.08);
-    color: white;
+    color: var(--vs-on-primary);
   }
   .task-review {
-    background: #c0392b;
+    background: var(--vs-danger);
   }
   .task-new {
-    background: #3d9970;
+    background: var(--vs-success);
   }
   .task-kicker {
     font-size: 0.75rem;

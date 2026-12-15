@@ -13,6 +13,8 @@ Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no
 • Typing, with special character keys and the x-system (cx → ĉ)
 • Listening with Esperanto speech output
 • Tap words and sentences to hear them
+• Vulpo, the Esperanto fox, praises, comforts and presents a word of the day
+• Light and dark mode
 • Building sentences from word tiles, in both directions
 
 <b>Keep going</b>

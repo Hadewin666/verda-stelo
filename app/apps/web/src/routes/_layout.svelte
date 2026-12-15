@@ -11,15 +11,16 @@
 
   const defaultTheme = {
     // Colors
-    white: "#fff",
-    "color-primary": "#864dcb",
-    "color-dark": "red",
-    "color-accent": "hsl(36, 80%, 50%)",
-    "deprecatedp-color-blue": "#325f74", // deprecated
+    // Farben kommen aus template.html (--vs-*), damit Hell/Dunkel wirkt
+    white: "var(--vs-surface)",
+    "color-primary": "var(--vs-primary)",
+    "color-dark": "var(--vs-danger)",
+    "color-accent": "var(--vs-accent)",
+    "deprecatedp-color-blue": "var(--vs-primary)", // deprecated
 
     // Text colors
-    "text-color-default": "#000",
-    "text-color-inverted": "#fff",
+    "text-color-default": "var(--vs-text)",
+    "text-color-inverted": "var(--vs-on-primary)",
 
     // Font sizes
     "font-size-normal": "calc(var(--spacing-base) * 4)", // 14/16
@@ -55,7 +56,7 @@
     "button-border-color-secondary": "var(--button-color-primary)",
 
     // NavBar specific styles
-    "new-navbar-background": "rgba(255, 255, 255, .85)",
+    "new-navbar-background": "var(--vs-surface)",
     "navbar-height": "96px",
 
     // DEPRECATED variables
@@ -64,32 +65,32 @@
     "deprecated-spacing-medium": "12px",
     "deprecated-spacing-large":
       "calc(var(--deprecated-spacing-small) + var(--deprecated-spacing-medium))",
-    "deprecated-color-blue": "#325f74",
-    "deprecated-color-white": "#faf4f0",
+    "deprecated-color-blue": "var(--vs-primary)",
+    "deprecated-color-white": "var(--vs-on-nav)",
     "animation-short": ".1s",
-    "deprecated-button-primary-background-color": "#325f74",
-    "deprecated-button-primary-text-color": "#fff",
+    "deprecated-button-primary-background-color": "var(--vs-primary)",
+    "deprecated-button-primary-text-color": "var(--vs-on-primary)",
     "deprecated-button-primary-border": "transparent",
-    "deprecated-button-secondary-background-color": "#f5f5f5",
-    "deprecated-button-secondary-text-color": "#111",
-    "deprecated-button-secondary-border": "#b5b5b5",
-    "deprecated-button-key-background-color": "#f5f5f5",
-    "deprecated-button-key-text-color": "#111",
-    "deprecated-button-key-border": "#b5b5b5",
+    "deprecated-button-secondary-background-color": "var(--vs-surface)",
+    "deprecated-button-secondary-text-color": "var(--vs-text)",
+    "deprecated-button-secondary-border": "var(--vs-border)",
+    "deprecated-button-key-background-color": "var(--vs-surface)",
+    "deprecated-button-key-text-color": "var(--vs-text)",
+    "deprecated-button-key-border": "var(--vs-border)",
     "deprecated-button-radius-small":
       "calc(var(--deprecated-spacing-small) / 2)",
-    "deprecated-navbar-background": "var(--deprecated-color-blue)", // deprecated
-    "deprecated-navbar-text-color": "var(--deprecated-color-white)",
+    "deprecated-navbar-background": "var(--vs-nav)", // deprecated
+    "deprecated-navbar-text-color": "var(--vs-on-nav)",
     "deprecated-navbar-highlight-color": " rgba(255, 255, 255, .1)",
     "deprecated-navbar-height": "52px",
     "deprecated-navbar-padding-vertical": "var(--deprecated-spacing-small)",
     "deprecated-navbar-padding-horizontal": "var(--deprecated-spacing-medium)",
     "deprecated-navbar-logo-height":
       "calc(var(--deprecated-navbar-height) - 2 * var(--deprecated-spacing-small))",
-    "deprecated-panel-background": "white",
-    "deprecated-panel-background-success": "#84b83f",
-    "deprecated-panel-background-failure": "#ab2149",
-    "deprecated-panel-background-info": "#fcb141",
+    "deprecated-panel-background": "var(--vs-surface)",
+    "deprecated-panel-background-success": "var(--vs-success-soft)",
+    "deprecated-panel-background-failure": "var(--vs-danger-soft)",
+    "deprecated-panel-background-info": "var(--vs-warning-soft)",
   }
   let theme
   theme = Object.entries(defaultTheme)
@@ -125,7 +126,7 @@
 </svelte:head>
 
 {#if isBrowser() !== true}
-  <div class="pageloader is-active"><span class="title">LibreLingo</span></div>
+  <div class="pageloader is-active"><span class="title">Verda Stelo</span></div>
 {/if}
 
 <main style={theme}>

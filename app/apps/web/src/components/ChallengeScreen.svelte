@@ -7,7 +7,7 @@
   import ChipsChallenge from "./ChipsChallenge/index.svelte"
   import FanfareScreen from "./FanfareScreen.svelte"
   import ProgressBar from "./ProgressBar.svelte"
-  import { fade, scale } from "svelte/transition"
+  import { fade, fly, scale } from "svelte/transition"
   // TODO: deal with this ignore comment
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   import db from "../db/db"
@@ -15,6 +15,8 @@
   import { prefs } from "../prefs"
   import { planLesson } from "../lessonPlan"
   import { getSeen, markSeen } from "../utils/lessonHistory"
+  import Vulpo from "./Vulpo.svelte"
+  import { STREAK_MESSAGES, HALFWAY, LAST_ONE } from "../vulpo"
 
   export let rawChallenges
   export let languageName
@@ -126,24 +128,59 @@
     currentChallenge &&
     rawChallenges.filter(({ id }) => id !== currentChallenge.id)
 
-  $: registerResult = (isCorrect: boolean) => {
+  // Vulpo meldet sich zwischendurch (Serie, Halbzeit, letzte Aufgabe)
+  let toast = null
+  let toastTimer = null
+  let inARow = 0
+  let saidHalfway = false
+  let saidLast = false
+  const showToast = (pose, text) => {
+    clearTimeout(toastTimer)
+    toast = { pose, text, key: Date.now() }
+    toastTimer = setTimeout(() => (toast = null), 2600)
+  }
+
+  const registerResult = (isCorrect: boolean) => {
+    // Meldung ausblenden, sobald Vulpo in der Rueckmeldung spricht
+    clearTimeout(toastTimer)
+    toast = null
     if (isCorrect) {
       stats.correct++
       sound.correct.play()
       solvedChallenges.push(currentChallenge)
+      inARow++
+      if (STREAK_MESSAGES[inARow]) pendingToast = { pose: "stern", text: STREAK_MESSAGES[inARow] }
     } else {
       stats.incorrect++
       sound.wrong.play()
       remainingChallenges.push(currentChallenge)
+      inARow = 0
     }
   }
+  let pendingToast = null
 
   $: progress = (solvedChallenges.length + stats.skipped) / challenges.length
 
-  $: resolveChallenge = () => {
+  const resolveChallenge = () => {
     if (remainingChallenges) {
       currentChallenge = remainingChallenges.shift()
     }
+    // Meldungen erst beim Weitergehen zeigen, nicht ueber der Rueckmeldung
+    if (!currentChallenge) {
+      pendingToast = null
+      return
+    }
+    const done = solvedChallenges.length + stats.skipped
+    if (pendingToast) {
+      showToast(pendingToast.pose, pendingToast.text)
+    } else if (remainingChallenges.length === 0 && !saidLast && challenges.length > 4) {
+      saidLast = true
+      showToast("fahne", LAST_ONE)
+    } else if (!saidHalfway && done >= challenges.length / 2) {
+      saidHalfway = true
+      showToast("fliegen", HALFWAY)
+    }
+    pendingToast = null
   }
 
   $: skipChallenge = () => {
@@ -204,6 +241,14 @@
   <div class="container" in:scale>
     <section class="section">
       <ProgressBar value={progress} />
+      {#if toast}
+        {#key toast.key}
+          <div class="vulpo-toast" role="status" in:fly={{ x: -40, duration: 300 }} out:fade={{ duration: 300 }}>
+            <Vulpo pose={toast.pose} size="2.8rem" />
+            <span>{toast.text}</span>
+          </div>
+        {/key}
+      {/if}
       {#each challenges as challenge, i (challenge.id)}
         {#if challenge.id === currentChallenge.id}
           <div
@@ -288,13 +333,36 @@
   .challenge {
     padding: 1.25em 0 10rem;
   }
+  .section {
+    position: relative;
+  }
+  /* unten links ueber der Leiste, damit die Aufgabe frei bleibt */
+  .vulpo-toast {
+    position: fixed;
+    z-index: 30;
+    left: 12px;
+    bottom: 92px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: max-content;
+    max-width: calc(100% - 2em);
+    padding: 6px 16px 6px 8px;
+    border-radius: 999px;
+    background: var(--vs-surface);
+    color: var(--vs-text);
+    box-shadow: var(--vs-shadow), 0 0 0 2px var(--vs-primary-soft);
+    font-weight: 600;
+    font-size: 0.95rem;
+    pointer-events: none;
+  }
   .review-badge {
     display: inline-block;
     margin: 0 0 0.6em;
     padding: 2px 10px;
     border-radius: 99px;
-    background: #fff1d6;
-    color: #8a5a00;
+    background: var(--vs-warning-soft);
+    color: var(--vs-warning);
     font-size: 0.8rem;
     font-weight: 600;
   }

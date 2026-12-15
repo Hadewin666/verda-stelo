@@ -217,3 +217,44 @@ export const get_skill_introduction = async ({
     `Could not find skill with name "${skillName}" in course "${courseName}".`
   )
 }
+
+// Woerter mit Bild fuer "Wort des Tages" (aus den Bildkarten aller Lektionen)
+export type WordType = {
+  eo: string
+  de: string
+  picture: string
+  audio: string | null
+  skill: string
+}
+
+export const get_word_list = (courseName: string): WordType[] => {
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    const courseData = require(`../courses/${courseName}/courseData.json`)
+    const seen = new Set()
+    const words = []
+    courseData.modules.forEach(({ skills }) =>
+      skills.forEach(({ practiceHref, title }) => {
+        // eslint-disable-next-line @typescript-eslint/no-var-requires
+        const data = require(`../courses/${courseName}/challenges/${practiceHref}.json`)
+        data.challenges
+          .filter(({ type, pictures }) => type === "cards" && pictures && pictures.length)
+          .forEach((challenge) => {
+            const eo = challenge.formInTargetLanguage
+            if (seen.has(eo)) return
+            seen.add(eo)
+            words.push({
+              eo,
+              de: challenge.meaningInSourceLanguage,
+              picture: challenge.pictures[0],
+              audio: challenge.audio || null,
+              skill: title,
+            })
+          })
+      })
+    )
+    return words
+  } catch {
+    return []
+  }
+}

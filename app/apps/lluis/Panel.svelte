@@ -17,24 +17,30 @@
     bottom: 0;
     right: 0;
     padding: var(--deprecated-spacing-medium);
+    border-top: 1px solid var(--vs-border);
+    color: var(--vs-text);
+    z-index: 20;
 
     &[data-background="default"] {
-      background: var(--deprecated-panel-background);
+      background: var(--vs-surface);
     }
 
     &[data-background="success"] {
-      background: var(--deprecated-panel-background-success);
-      color: var(--deprecated-panel-background);
+      background: var(--vs-success-soft);
+      border-top-color: var(--vs-success);
+      color: var(--vs-success);
     }
 
     &[data-background="failure"] {
-      background: var(--deprecated-panel-background-failure);
-      color: var(--deprecated-panel-background);
+      background: var(--vs-danger-soft);
+      border-top-color: var(--vs-danger);
+      color: var(--vs-danger);
     }
 
     &[data-background="info"] {
-      background: var(--deprecated-panel-background-info);
-      color: var(--deprecated-panel-background);
+      background: var(--vs-warning-soft);
+      border-top-color: var(--vs-warning);
+      color: var(--vs-warning);
     }
 
     .content {

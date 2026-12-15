@@ -165,9 +165,9 @@
     gap: 10px;
   }
   .module {
-    background: white;
+    background: var(--vs-surface);
     border-radius: 14px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: var(--vs-shadow);
     overflow: hidden;
   }
   .module-head {
@@ -181,7 +181,7 @@
     font: inherit;
     text-align: left;
     cursor: pointer;
-    color: #325f74;
+    color: var(--vs-primary);
   }
   .module-title {
     flex: 1;
@@ -190,12 +190,12 @@
   }
   .module-count {
     font-size: 0.85rem;
-    color: #777;
+    color: var(--vs-text-muted);
   }
   .chevron {
     font-size: 1.4rem;
     line-height: 1;
-    color: #999;
+    color: var(--vs-text-muted);
     transition: transform 0.2s;
   }
   .open .chevron {
@@ -212,7 +212,7 @@
   .skill {
     display: flex;
     align-items: center;
-    border-top: 1px solid #f0ebe3;
+    border-top: 1px solid var(--vs-border);
   }
   .skill-main {
     flex: 1;
@@ -227,7 +227,7 @@
   }
   .skill-main:active,
   .skill-main:hover {
-    background: #f6f2ec;
+    background: var(--vs-surface-2);
     color: inherit;
   }
   .icon {
@@ -242,19 +242,19 @@
     width: 20px;
     height: 20px;
     border-radius: 50%;
-    color: white;
+    color: var(--vs-on-primary);
     font-size: 0.7rem;
     font-weight: 700;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 2px solid white;
+    border: 2px solid var(--vs-surface);
   }
   .badge.done {
-    background: #3d9970;
+    background: var(--vs-success);
   }
   .badge.due {
-    background: #e67e22;
+    background: var(--vs-warning);
   }
   .text {
     flex: 1;
@@ -262,40 +262,40 @@
   }
   .title {
     font-weight: 650;
-    color: #222;
+    color: var(--vs-text);
     line-height: 1.25;
   }
   .sub {
     font-size: 0.8rem;
-    color: #777;
+    color: var(--vs-text-muted);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
   .sub.ok {
-    color: #2e7d57;
+    color: var(--vs-success);
   }
   .sub.warn {
-    color: #c0620f;
+    color: var(--vs-warning);
     font-weight: 600;
   }
   .mini-bar {
     height: 6px;
     border-radius: 3px;
-    background: #ece7df;
+    background: var(--vs-surface-3);
     overflow: hidden;
     margin: 4px 0 2px;
     max-width: 180px;
   }
   .mini-bar div {
     height: 100%;
-    background: #325f74;
+    background: var(--vs-primary);
     border-radius: 3px;
   }
   .go {
     flex: none;
     font-size: 1.4rem;
-    color: #bbb;
+    color: var(--vs-text-muted);
   }
   .intro {
     flex: none;
@@ -311,9 +311,9 @@
   }
   .intro:hover,
   .intro:active {
-    background: #f6f2ec;
+    background: var(--vs-surface-2);
   }
   .done .title {
-    color: #555;
+    color: var(--vs-text-muted);
   }
 </style>

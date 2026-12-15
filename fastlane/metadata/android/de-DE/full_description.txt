@@ -11,6 +11,8 @@ Verda Stelo („Grüner Stern“) bringt dir Esperanto bei: in kurzen täglichen
 • Wörter eintippen, mit Sonderzeichen-Tasten und x-System (cx → ĉ)
 • Hörverständnis mit Esperanto-Sprachausgabe
 • Antippen liest Wörter und Sätze vor
+• Vulpo, der Esperanto-Fuchs, lobt, tröstet und stellt ein Wort des Tages vor
+• Hell- und Dunkelmodus
 • Sätze aus Wortbausteinen bauen, in beide Richtungen
 
 <b>Dranbleiben leicht gemacht</b>

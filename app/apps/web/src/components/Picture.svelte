@@ -19,7 +19,7 @@
     width: 100%;
     aspect-ratio: 1 / 1;
     line-height: 1;
-    background: #f7f4ef;
+    background: var(--vs-surface-2);
     border-radius: 8px;
     user-select: none;
   }
