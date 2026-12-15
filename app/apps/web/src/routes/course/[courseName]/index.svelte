@@ -9,13 +9,9 @@
 
 <script lang="ts">
   import { locale } from "svelte-i18n"
-  import SkillCard from "../../../components/SkillCard/index.svelte"
   import DailyGoal from "../../../components/DailyGoal.svelte"
+  import CourseMap from "../../../components/CourseMap.svelte"
   import NavBar from "../../../components/NavBar.svelte"
-  import Column from "lluis/Column.svelte"
-  import Columns from "lluis/Columns.svelte"
-  import Content from "lluis/Content.svelte"
-  import Footer from "lluis/DeprecatedFooter.svelte"
   import type { ModulesType } from "../../../types/ModulesType"
 
   export let courseName = null
@@ -33,49 +29,45 @@
 
 <NavBar />
 
-<section class="section daily-section">
-  <div class="container">
-    <DailyGoal {modules} {courseName} />
-  </div>
-</section>
+<main class="start">
+  <DailyGoal {modules} {courseName} />
+  <h2 class="kurs-titel">Dein Kurs</h2>
+  <CourseMap {modules} {courseName} />
 
-{#each modules as { title, skills }}
-  <section class="section">
-    <div class="container">
-      <h2 class="is-size-2">{title}</h2>
-      <Columns multiline>
-        {#each skills as skill}
-          <Column sizeDesktop="1/3" sizeTablet="1/2">
-            <SkillCard
-              {...{ ...skill }}
-              practiceHref={`/course/${courseName}/skill/${skill.practiceHref}`}
-            />
-          </Column>
-        {/each}
-      </Columns>
-    </div>
-  </section>
-{/each}
-
-<Footer>
-  <Content>
-    <p>
-      <strong>Verda Stelo</strong> · Esperanto für Deutschsprachige ·
-      <a href="https://github.com/Hadewin666/verda-stelo">Quellcode</a>
-      (AGPL-3.0) · Kurs: CC BY-SA 4.0 · basiert auf
-      <a href="https://github.com/kantord/LibreLingo">LibreLingo</a>
-      von Dániel Kántor und Mitwirkenden.
-    </p>
-  </Content>
-</Footer>
+  <footer class="fuss">
+    <strong>Verda Stelo</strong> · Esperanto für Deutschsprachige ·
+    <a href="https://github.com/Hadewin666/verda-stelo">Quellcode</a>
+    (AGPL-3.0) · Kurs: CC BY-SA 4.0 · basiert auf
+    <a href="https://github.com/kantord/LibreLingo">LibreLingo</a>
+    von Dániel Kántor und Mitwirkenden.
+  </footer>
+</main>
 
 <style type="text/scss">
-  @import "../../../variables";
-  .container {
-    padding-right: 20px;
-    padding-left: 20px;
+  .start {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 14px 14px 24px;
   }
-  .daily-section {
-    padding-bottom: 0;
+  .kurs-titel {
+    max-width: 720px;
+    margin: 20px auto 8px;
+    padding: 0 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #777;
+  }
+  .fuss a {
+    color: #325f74;
+  }
+  .fuss {
+    max-width: 720px;
+    margin: 28px auto 0;
+    font-size: 0.75rem;
+    color: #888;
+    text-align: center;
+    line-height: 1.5;
   }
 </style>

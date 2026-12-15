@@ -29,7 +29,6 @@
 <script lang="ts">
   import ChallengeScreen from "../../../../../components/ChallengeScreen.svelte"
   import NavBar from "../../../../../components/NavBar.svelte"
-  import { sortChallengeGroups } from "./_logic"
   import isBrowser from "../../../../../utils/isBrowser"
 
   export let preview = null
@@ -43,11 +42,11 @@
   export let courseURL: string
   export let skillId: string
   export let challengesPerLevel: number
+  export let reviewChallenges = []
 
-  let expectedNumberOfChallenges = Math.max(
-    4,
-    Math.round(challengesPerLevel * 1.2)
-  )
+  // Eine Lektion: bis zu 15 Aufgaben (inkl. Wiederholungen)
+  const lessonSize = (perLevel) => Math.min(15, Math.max(8, Math.round(perLevel)))
+  let expectedNumberOfChallenges = lessonSize(challengesPerLevel)
 
   // Fetching preview data
   if (preview !== null) {
@@ -72,10 +71,7 @@
       skillId = skillData.skillId
       challengesPerLevel = skillData.challengesPerLevel
       courseURL = skillData.courseURL
-      expectedNumberOfChallenges = Math.max(
-        4,
-        Math.round(challengesPerLevel * 1.2)
-      )
+      expectedNumberOfChallenges = lessonSize(challengesPerLevel)
       loading = false
     })
   }
@@ -92,10 +88,10 @@
     {expectedNumberOfChallenges}
     {skillId}
     {rawChallenges}
+    {reviewChallenges}
     {languageName}
     {languageCode}
     {specialCharacters}
-    {sortChallengeGroups}
     {courseURL}
   />
 {/if}

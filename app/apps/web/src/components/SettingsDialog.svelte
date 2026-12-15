@@ -1,16 +1,52 @@
 <script lang="ts">
   import { createEventDispatcher, onMount } from "svelte"
   import { prefs, setPref } from "../prefs"
+  import { daily, setGoal, GOAL_OPTIONS } from "../daily"
 
   const dispatch = createEventDispatcher()
   const close = () => dispatch("close")
 
+  // Nur in der Android-App vorhanden: Bruecke zur taeglichen Erinnerung
+  let bridge = null
+  let reminder = null
+  const REMINDER_HOURS = Array.from({ length: 17 }, (_, i) => i + 6)
+
+  const loadReminder = () => {
+    if (!bridge) return
+    try {
+      reminder = JSON.parse(bridge.getReminder())
+    } catch {
+      reminder = null
+    }
+  }
+
+  const saveReminder = (enabled, hour) => {
+    if (!bridge) return
+    try {
+      bridge.setReminder(Boolean(enabled), Number(hour), 0)
+    } catch {
+      // ignorieren
+    }
+    loadReminder()
+    // Die Berechtigungsabfrage laeuft asynchron, danach neu einlesen
+    setTimeout(loadReminder, 1500)
+  }
+
   onMount(() => {
+    bridge = window.VerdaStelo || null
+    loadReminder()
     const onKey = (event) => {
       if (event.key === "Escape") close()
     }
+    const onVisible = () => {
+      if (document.visibilityState === "visible") loadReminder()
+    }
     window.addEventListener("keydown", onKey)
-    return () => window.removeEventListener("keydown", onKey)
+    document.addEventListener("visibilitychange", onVisible)
+    return () => {
+      window.removeEventListener("keydown", onKey)
+      document.removeEventListener("visibilitychange", onVisible)
+    }
   })
 </script>
 
@@ -18,6 +54,60 @@
 <div class="backdrop" on:click|self={close} data-test="settings">
   <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
     <h2 id="settings-title">Einstellungen</h2>
+
+    <div class="option column">
+      <span class="text">
+        <span class="title">🎯 Tagesziel</span>
+        <span class="hint">Lektionen pro Tag</span>
+      </span>
+      <div class="goals" role="radiogroup" aria-label="Tagesziel">
+        {#each GOAL_OPTIONS as option}
+          <button
+            type="button"
+            role="radio"
+            aria-checked={option === $daily.goal}
+            class:selected={option === $daily.goal}
+            data-test="goal option"
+            on:click={() => setGoal(option)}>{option}</button
+          >
+        {/each}
+      </div>
+    </div>
+
+    {#if reminder}
+      <div class="option column" data-test="reminder">
+        <label class="row">
+          <span class="text">
+            <span class="title">🔔 Tägliche Erinnerung</span>
+            <span class="hint">
+              {#if reminder.enabled && reminder.allowed === false}
+                Benachrichtigungen sind blockiert. Bitte in den
+                Android-Einstellungen für Verda Stelo erlauben.
+              {:else}
+                Nur wenn dein Tagesziel bis dahin noch nicht erreicht ist.
+              {/if}
+            </span>
+          </span>
+          <input
+            type="checkbox"
+            class="switch"
+            checked={reminder.enabled}
+            on:change={(event) => saveReminder(event.target.checked, reminder.hour)}
+          />
+        </label>
+        {#if reminder.enabled}
+          <select
+            value={reminder.hour}
+            aria-label="Uhrzeit der Erinnerung"
+            on:change={(event) => saveReminder(true, event.target.value)}
+          >
+            {#each REMINDER_HOURS as hour}
+              <option value={hour}>um {hour}:00 Uhr</option>
+            {/each}
+          </select>
+        {/if}
+      </div>
+    {/if}
 
     <label class="option">
       <span class="text">
@@ -75,6 +165,8 @@
     padding: 20px 18px 16px;
     width: 100%;
     max-width: 440px;
+    max-height: calc(100vh - 32px);
+    overflow-y: auto;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
   }
   h2 {
@@ -95,6 +187,44 @@
     display: flex;
     flex-direction: column;
     gap: 2px;
+  }
+  .option.column {
+    flex-direction: column;
+    align-items: stretch;
+    cursor: default;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    cursor: pointer;
+  }
+  .goals {
+    display: flex;
+    gap: 8px;
+  }
+  .goals button {
+    flex: 1;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #325f74;
+    background: white;
+    color: #325f74;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .goals button.selected {
+    background: #325f74;
+    color: white;
+  }
+  select {
+    font: inherit;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: white;
   }
   .title {
     font-weight: 600;

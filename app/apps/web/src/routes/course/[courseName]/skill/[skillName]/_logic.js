@@ -65,3 +65,4 @@ export const sortChallengeGroups = (challenges, expectedNumberOfChallenges) => {
 
   return sortedResults
 }
+

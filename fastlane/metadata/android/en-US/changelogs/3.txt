@@ -1,0 +1,4 @@
+• More variety: more different words per lesson, the same word never twice in a row, plus review from earlier lessons
+• New compact start page: collapsible modules, less scrolling
+• Daily goal and reminder moved to settings (⚙️)
+• Typing exercises: small picture next to the question, everything stays visible with the keyboard open

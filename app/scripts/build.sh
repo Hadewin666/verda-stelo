@@ -18,4 +18,23 @@ NODE_OPTIONS=--openssl-legacy-provider npx sapper export
 # Schriftarten werden auch unter /static/files angefragt
 mkdir -p __sapper__/export/static
 cp -r __sapper__/export/files __sapper__/export/static/files
+
+echo "==> Pruefen, ob jede Lektion als Seite exportiert wurde"
+python3 - "$COURSE" <<'PRUEFUNG'
+import json, sys
+from pathlib import Path
+kurs = sys.argv[1]
+daten = json.loads(Path(f"src/courses/{kurs}/courseData.json").read_text(encoding="utf-8"))
+fehlt = [
+    skill["practiceHref"]
+    for modul in daten["modules"]
+    for skill in modul["skills"]
+    for seite in ("", "introduction/")
+    if not Path(f"__sapper__/export/course/{kurs}/skill/{skill['practiceHref']}/{seite}index.html").exists()
+    and (seite == "" or skill.get("introduction"))
+]
+if fehlt:
+    sys.exit("Diese Lektionsseiten fehlen im Export: " + ", ".join(sorted(set(fehlt))))
+print("Alle Lektionsseiten vorhanden")
+PRUEFUNG
 echo "==> Fertig: apps/web/__sapper__/export"

@@ -91,6 +91,28 @@ export const get_course = async ({
   return formatCourseData(rawCourseData, { courseName })
 }
 
+// Aufgaben aus allen Lektionen vor dieser (fuer Wiederholungen in der Lektion)
+const REVIEW_TYPES = ["shortInput", "chips", "listeningExercise"]
+
+const getReviewChallenges = (courseName: string, skillName: string) => {
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    const courseData = require(`../courses/${courseName}/courseData.json`)
+    const order = courseData.modules.flatMap(({ skills }) =>
+      skills.map(({ practiceHref }) => practiceHref)
+    )
+    const index = order.indexOf(skillName)
+    if (index <= 0) return []
+    return order.slice(0, index).flatMap((name) => {
+      // eslint-disable-next-line @typescript-eslint/no-var-requires
+      const data = require(`../courses/${courseName}/challenges/${name}.json`)
+      return data.challenges.filter(({ type }) => REVIEW_TYPES.includes(type))
+    })
+  } catch {
+    return []
+  }
+}
+
 const formatSkilldata = async (
   skillData,
   { courseName, skillName, gistId }
@@ -111,6 +133,7 @@ const formatSkilldata = async (
     skillName,
     skillId,
     challengesPerLevel,
+    reviewChallenges: gistId ? [] : getReviewChallenges(courseName, skillName),
     courseURL: `/course/${courseName}`,
   }
 }

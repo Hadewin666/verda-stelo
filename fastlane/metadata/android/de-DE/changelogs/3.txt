@@ -1,0 +1,4 @@
+• Mehr Abwechslung: mehr verschiedene Wörter pro Lektion, dasselbe Wort nie direkt hintereinander, dazu Wiederholungen aus früheren Lektionen
+• Neue, kompakte Startseite: Module zum Auf- und Zuklappen, weniger Scrollen
+• Tagesziel und Erinnerung jetzt in den Einstellungen (⚙️)
+• Eintipp-Aufgaben: kleines Bild neben der Frage, alles bleibt bei offener Tastatur sichtbar

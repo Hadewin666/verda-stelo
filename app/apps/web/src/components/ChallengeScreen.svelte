@@ -7,19 +7,20 @@
   import ChipsChallenge from "./ChipsChallenge/index.svelte"
   import FanfareScreen from "./FanfareScreen.svelte"
   import ProgressBar from "./ProgressBar.svelte"
-  import shuffle from "lodash.shuffle"
   import { fade, scale } from "svelte/transition"
   // TODO: deal with this ignore comment
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   import db from "../db/db"
   import isBrowser from "../utils/isBrowser"
   import { prefs } from "../prefs"
+  import { planLesson } from "../lessonPlan"
+  import { getSeen, markSeen } from "../utils/lessonHistory"
 
   export let rawChallenges
   export let languageName
   export let languageCode
   export let specialCharacters
-  export let sortChallengeGroups
+  export let reviewChallenges = []
   export let courseURL
   export let skillId
   export let expectedNumberOfChallenges
@@ -63,14 +64,28 @@
 
   const isListening = (challenge) => challenge.type === "listeningExercise"
 
+  let review = reviewChallenges || []
+
   // Ton aus: Hoeraufgaben gar nicht erst einplanen
   if (!$prefs.sound) {
     rawChallenges = rawChallenges.filter((challenge) => !isListening(challenge))
+    review = review.filter((challenge) => !isListening(challenge))
   }
 
-  let challenges: Array<ChallengeType> = sortChallengeGroups(
-    shuffle(rawChallenges),
-    expectedNumberOfChallenges
+  // Mehr verschiedene Woerter, je hoechstens zwei Aufgaben, nie direkt
+  // hintereinander; dazu ein paar Wiederholungen aus frueheren Lektionen
+  let challenges: Array<ChallengeType> = planLesson({
+    challenges: rawChallenges,
+    review,
+    size: expectedNumberOfChallenges,
+    seen: getSeen(skillId),
+  })
+  const ownGroups = new Set(rawChallenges.map((challenge) => challenge.group))
+  markSeen(
+    skillId,
+    [...new Set(challenges.map((challenge) => challenge.group))].filter(
+      (group) => ownGroups.has(group)
+    )
   )
   let remainingChallenges = testChallenge
     ? [
@@ -196,6 +211,9 @@
             in:fade|local={{ duration: 300, delay: 350 }}
             out:fade|local={{ duration: 300 }}
           >
+            {#if !ownGroups.has(challenge.group)}
+              <div class="review-badge">🔁 Wiederholung</div>
+            {/if}
             {#if challenge.type === "cards"}
               <DeckChallenge
                 {skipChallenge}
@@ -263,15 +281,21 @@
 {/if}
 
 <style type="text/scss">
-  /* Platz fuer die feste Leiste unten, damit nichts verdeckt wird */
-  .challenge {
-    padding-bottom: 10rem;
-  }
-
   .section {
-    padding: 1.5em;
+    padding: 1em 1.25em;
   }
+  /* oben wenig Abstand, unten Platz fuer die feste Leiste */
   .challenge {
-    padding: 2em 0;
+    padding: 1.25em 0 10rem;
+  }
+  .review-badge {
+    display: inline-block;
+    margin: 0 0 0.6em;
+    padding: 2px 10px;
+    border-radius: 99px;
+    background: #fff1d6;
+    color: #8a5a00;
+    font-size: 0.8rem;
+    font-weight: 600;
   }
 </style>

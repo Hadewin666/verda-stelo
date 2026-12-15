@@ -5,6 +5,7 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 
 * **Kurs „Esperanto für Deutschsprachige“**: 4 Module, 16 Lektionen, 137 Wörter, 122 Sätze, Grammatik-Erklärungen auf Deutsch
 * **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
+* **Abwechslung**: je Lektion bis zu 15 Aufgaben mit vielen verschiedenen Wörtern, dasselbe Wort nie direkt hintereinander, dazu Wiederholungen aus früheren Lektionen
 * **Zuhören**: Bildkarten, Sätze und Wortbausteine werden beim Antippen vorgelesen, nach dem Prüfen auch die Lösung
 * **Einstellungen**: Ton aus (dann ohne Höraufgaben), Sonderzeichen-Leiste aus für eigene Esperanto-Tastaturen
 * **Dranbleiben**: Tagesziel, Serie 🔥, Tagesaufgabe, Wiederholung in wachsenden Abständen, tägliche Erinnerung (Android-App)

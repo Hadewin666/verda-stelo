@@ -5,8 +5,6 @@
   import ChallengePanel from "./ChallengePanel.svelte"
   import Phrase from "./Phrase.svelte"
   import InputFieldWithVirtualKeyboard from "./InputFieldWithVirtualKeyboard/index.svelte"
-  import Column from "lluis/Column.svelte"
-  import Columns from "lluis/Columns.svelte"
   import Picture from "./Picture.svelte"
   import { speak, AFTER_CHECK } from "../media/sound"
   import evaluateAnswer from "@librelingo/answer-corrector/src/index"
@@ -62,31 +60,28 @@
 </script>
 
 <form on:submit|preventDefault="{submitChallenge}">
-  <div class="section">
-    <p class="is-size-1 is-size-2-tablet is-size-4-mobile has-text-centered">
+  <!-- Kompakt: Bild klein neben der Frage, damit mit offener Tastatur alles sichtbar bleibt -->
+  <div class="aufgabe">
+    {#if picture}
+      <div class="bild" data-test="short text input illustrations">
+        <Picture src={picture} size="3rem" />
+      </div>
+    {/if}
+    <p class="frage">
       Wie heißt
       <Phrase phrase="{challenge.phrase}" />
       auf
       {languageName}?
     </p>
   </div>
-  <Columns>
-    <Column>
-      <InputFieldWithVirtualKeyboard
-        specialCharacters="{specialCharacters}"
-        languageCode="{languageCode}"
-        disabled="{submitted}"
-        bind:value="{answer}"
-      />
-    </Column>
-    <Column>
-      {#if picture}
-        <div class="card picture-card" data-test="short text input illustrations">
-          <Picture src={picture} size="6rem" />
-        </div>
-      {/if}
-    </Column>
-  </Columns>
+  <div class="eingabe">
+    <InputFieldWithVirtualKeyboard
+      specialCharacters="{specialCharacters}"
+      languageCode="{languageCode}"
+      disabled="{submitted}"
+      bind:value="{answer}"
+    />
+  </div>
 
   {#if answer && !submitted}
     <ChallengePanel
@@ -142,8 +137,31 @@
 </form>
 
 <style type="text/scss">
-  .card {
-    max-width: 16em;
-    margin: auto;
+  .aufgabe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 0.25rem 0 1rem;
+  }
+  .bild {
+    flex: none;
+    width: 4.8rem;
+  }
+  .frage {
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+  .eingabe {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  @media (min-width: 769px) {
+    .frage {
+      font-size: 2rem;
+    }
+    .bild {
+      width: 6rem;
+    }
   }
 </style>
