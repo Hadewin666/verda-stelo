@@ -90,10 +90,10 @@ Mini-dictionary:
   - lakton: Milch (Akkusativ)
   - fromaĝon: Käse (Akkusativ)
   - pomon: Apfel (Akkusativ)
-  - ŝatas:
-    - mag
-    - mögen
   - fiŝon: Fisch (Akkusativ)
+  - kun: mit
+  - fromaĝo: Käse
+  - mian: meinen, meine (Akkusativ)
   Deutsch:
   - Brot: pano
   - Wasser: akvo
@@ -115,3 +115,33 @@ Mini-dictionary:
   - Isst: manĝas
   - einen: (entfällt in Esperanto)
   - mag: ŝatas
+Gespräch:
+  Titel: Beim Frühstück
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Bonan matenon! Ĉu vi trinkas kafon?
+    Deutsch: Guten Morgen! Trinkst du Kaffee?
+  - Wer: Lina
+    Esperanto: Ne, dankon. Mi trinkas teon.
+    Deutsch: Nein, danke. Ich trinke Tee.
+    Falsche Antworten:
+    - Jes, ĝi estas ĉevalo.
+    - Bonan nokton!
+  - Wer: Tomaso
+    Esperanto: Kaj ĉu vi manĝas panon kun fromaĝo?
+    Deutsch: Und isst du Brot mit Käse?
+  - Wer: Lina
+    Esperanto: Jes, mi ŝatas fromaĝon!
+    Deutsch: Ja, ich mag Käse!
+    Falsche Antworten:
+    - Mi estas knabino.
+    - La birdo kaj la fiŝo
+  - Wer: Tomaso
+    Esperanto: Bone. Kaj la kato trinkas lakton.
+    Deutsch: Gut. Und die Katze trinkt Milch.
+  - Wer: Lina
+    Esperanto: Kaj la hundo manĝas mian panon!
+    Deutsch: Und der Hund frisst mein Brot!

@@ -42,6 +42,8 @@ const sound = {
 let currentVoice = null
 let pendingVoice = null
 
+let sequence = null
+
 export const stopVoice = () => {
   clearTimeout(pendingVoice)
   pendingVoice = null
@@ -49,6 +51,44 @@ export const stopVoice = () => {
     currentVoice.unload()
     currentVoice = null
   }
+  // Laufendes Gespraech abbrechen
+  if (sequence) {
+    const { onLine } = sequence
+    sequence = null
+    onLine(-1)
+  }
+}
+
+// Mehrere Sprachdateien nacheinander (Wechselgespraech).
+// onLine(i) vor jeder Zeile, onLine(-1) am Ende oder beim Abbruch.
+export const playSequence = (ids, onLine = () => {}, pause = 450) => {
+  stopVoice()
+  if (!soundEnabled() || !ids.length) return
+  const own = { onLine }
+  sequence = own
+  const step = (i) => {
+    if (sequence !== own) return
+    if (i >= ids.length) {
+      sequence = null
+      onLine(-1)
+      return
+    }
+    onLine(i)
+    const next = () => {
+      if (sequence !== own) return
+      pendingVoice = setTimeout(() => step(i + 1), pause)
+    }
+    if (!ids[i]) return next()
+    disableHowlerForCypress()
+    currentVoice = new Howl({
+      src: [`voice/${ids[i]}.mp3`],
+      onend: next,
+      onloaderror: next,
+      onplayerror: next,
+    })
+    currentVoice.play()
+  }
+  step(0)
 }
 
 // Spielt eine Sprachdatei; eine neue unterbricht die vorige.

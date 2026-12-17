@@ -8,6 +8,7 @@
   import ChallengePanel from "../ChallengePanel.svelte"
   import Phrase from "../Phrase.svelte"
   import { speak, AFTER_CHECK } from "../../media/sound"
+  import { isQuizMode } from "../../quizContext"
 
   export let challenge
   export let registerResult
@@ -16,6 +17,8 @@
   export let skipAllChallenges
 
   type Chip = { key: number; text: string; used: boolean }
+  // Im Quiz werden die Bausteine nicht vorgelesen
+  const quiz = isQuizMode()
 
   let submitted = false
   let correct = null
@@ -49,7 +52,7 @@
     pool = pool
     answer = [...answer, key]
     // Esperanto-Bausteine beim Antippen vorlesen
-    if (!challenge.translatesToSourceLanguage && challenge.chipAudio) {
+    if (!quiz && !challenge.translatesToSourceLanguage && challenge.chipAudio) {
       speak(challenge.chipAudio[chip.text])
     }
   }

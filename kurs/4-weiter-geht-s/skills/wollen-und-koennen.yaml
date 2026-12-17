@@ -73,7 +73,6 @@ Phrases:
   - Ich möchte einen Brief schreiben.
 Mini-dictionary:
   Esperanto:
-  - volas: will
   - lerni: lernen
   - povas:
     - kann
@@ -83,10 +82,17 @@ Mini-dictionary:
   - komprenas: verstehe
   - dormi: schlafen
   - legi: lesen
-  - libron: Buch (Akkusativ)
   - ŝatus: würde gern, möchte
   - skribi: schreiben
   - leteron: Brief (Akkusativ)
+  - helpi: helfen
+  - min: mich
+  - kompreneble: natürlich
+  - Esperanto: Esperanto
+  - ĝin: es, ihn (Akkusativ)
+  - ĉiujn: alle (Akkusativ)
+  - vortojn: Wörter (Akkusativ)
+  - gravas: ist wichtig (ne gravas = macht nichts)
   Deutsch:
   - wollen: voli
   - können:
@@ -107,3 +113,33 @@ Mini-dictionary:
   - würde: '(Bedingungsform: Endung -us)'
   - gern: (würde gern = -us)
   - Brief: letero
+Gespräch:
+  Titel: Ein Brief auf Esperanto
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Ĉu vi povas helpi min?
+    Deutsch: Kannst du mir helfen?
+  - Wer: Tomaso
+    Esperanto: Jes, kompreneble. Kion vi volas?
+    Deutsch: Ja, natürlich. Was willst du?
+    Falsche Antworten:
+    - Ŝi volas dormi.
+    - Ne, ĝi estas fiŝo.
+  - Wer: Lina
+    Esperanto: Mi volas skribi leteron en Esperanto.
+    Deutsch: Ich will einen Brief auf Esperanto schreiben.
+  - Wer: Tomaso
+    Esperanto: Bone! Mi povas legi ĝin.
+    Deutsch: Gut! Ich kann ihn lesen.
+  - Wer: Lina
+    Esperanto: Sed mi ne komprenas ĉiujn vortojn.
+    Deutsch: Aber ich verstehe nicht alle Wörter.
+  - Wer: Tomaso
+    Esperanto: Ne gravas. Ni povas lerni kune!
+    Deutsch: Macht nichts. Wir können zusammen lernen!
+    Falsche Antworten:
+    - Ŝi volas dormi.
+    - La kato estas nigra.

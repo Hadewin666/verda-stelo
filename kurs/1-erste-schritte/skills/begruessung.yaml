@@ -119,6 +119,10 @@ Mini-dictionary:
   - Mi: ich
   - bone: gut (Adverb)
   - nokton: Nacht (Akkusativ)
+  - Lina: Lina (Name)
+  - Tomaso: Tomaso (Name)
+  - Kaj: und
+  - Ankaŭ: auch
   Deutsch:
   - Hallo: saluton
   - danke: dankon
@@ -146,3 +150,33 @@ Mini-dictionary:
   - gut:
     - bona
     - bone
+Gespräch:
+  Titel: Saluton!
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Saluton, Lina!
+    Deutsch: Hallo, Lina!
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Kiel vi fartas?
+    Deutsch: Hallo, Tomaso! Wie geht es dir?
+  - Wer: Tomaso
+    Esperanto: Mi fartas bone, dankon. Kaj vi?
+    Deutsch: Mir geht es gut, danke. Und dir?
+    Falsche Antworten:
+    - Ne, dankon.
+    - Bonan nokton!
+  - Wer: Lina
+    Esperanto: Ankaŭ bone, dankon.
+    Deutsch: Auch gut, danke.
+  - Wer: Tomaso
+    Esperanto: Ĝis revido, Lina!
+    Deutsch: Auf Wiedersehen, Lina!
+  - Wer: Lina
+    Esperanto: Ĝis! Bonan tagon!
+    Deutsch: Tschüss! Einen schönen Tag!
+    Falsche Antworten:
+    - Jes, dankon.
+    - Kiel vi fartas?

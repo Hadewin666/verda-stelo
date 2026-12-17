@@ -9,6 +9,7 @@
   import { wordOfTheDay, dayNumber } from "../vulpo"
   import { speak } from "../media/sound"
   import isBrowser from "../utils/isBrowser"
+  import { wotdRequest } from "../wotd"
 
   export let courseName
   export let idleSeconds = 20
@@ -52,10 +53,23 @@
   onMount(() => {
     if (!isBrowser()) return
     word = wordOfTheDay(get_word_list(courseName))
+    // Tipp auf den Stern/Schriftzug oben links: jederzeit wieder zeigen
+    let first = true
+    const unsubscribe = wotdRequest.subscribe(() => {
+      if (first) {
+        first = false
+        return
+      }
+      if (!word) return
+      clearTimeout(timer)
+      open = true
+      markSeen()
+    })
     const events = ["pointerdown", "keydown", "scroll", "touchstart"]
     events.forEach((name) => window.addEventListener(name, restart, { passive: true }))
     restart()
     return () => {
+      unsubscribe()
       clearTimeout(timer)
       events.forEach((name) => window.removeEventListener(name, restart))
     }

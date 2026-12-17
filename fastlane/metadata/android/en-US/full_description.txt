@@ -3,9 +3,9 @@ Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no
 <b>Please note:</b> the course and the interface are currently in <b>German</b> (Esperanto for German speakers).
 
 <b>The course</b>
-• 4 modules, 16 lessons, more than 130 words and 120 sentences
-• A grammar explanation for every lesson
-• From "Saluton!" to word building with mal-, -in-, -ej- and more
+• 6 modules, 24 lessons, more than 210 words and 180 sentences
+• A grammar explanation and a dialogue to listen to for every lesson
+• From "Saluton!" to parties, restaurants, flirting, flights, trains and hotels
 
 <b>Varied exercises</b>
 • Picture cards
@@ -16,11 +16,16 @@ Verda Stelo ("green star") teaches you Esperanto in short daily lessons, with no
 • Vulpo, the Esperanto fox, praises, comforts and presents a word of the day
 • Light and dark mode
 • Building sentences from word tiles, in both directions
+• "What does Lina say?": pick the right reply in a dialogue
+• Lesson quiz without hints, with up to three stars
+• Mini games: hangman, word salad, memory and a 60-second race
 
 <b>Keep going</b>
 • Daily goal and streak 🔥
 • Daily task: due reviews first, then the next lesson
 • Spaced repetition
+• A dictionary that fills up lesson by lesson
+• Learning statistics with accuracy and your hardest words
 • Optional daily reminder, only if today's goal isn't reached yet
 • Sound can be switched off, and so can the special character bar
 

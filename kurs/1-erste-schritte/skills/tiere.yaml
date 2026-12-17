@@ -74,7 +74,6 @@ Phrases:
 Mini-dictionary:
   Esperanto:
   - hundo: Hund
-  - kaj: und
   - kato: Katze
   - Ĝi: es
   - birdo: Vogel
@@ -82,6 +81,18 @@ Mini-dictionary:
   - ĉevalo: Pferd
   - bovino: Kuh
   - muso: Maus
+  - Kio: was
+  - tio: das
+  - Ho: oh
+  - malgranda: klein
+  - tie: dort
+  - amikoj: Freunde
+  - tre: sehr
+  - ŝatas:
+    - mag
+    - mögen
+  - muson: Maus (Akkusativ)
+  - matenon: Morgen (Akkusativ)
   Deutsch:
   - Hund: hundo
   - Katze: kato
@@ -95,3 +106,33 @@ Mini-dictionary:
   - Meine:
     - mia
     - miaj
+Gespräch:
+  Titel: Was ist das?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kio estas tio? Ĉu ĝi estas kato?
+    Deutsch: Was ist das? Ist das eine Katze?
+  - Wer: Tomaso
+    Esperanto: Ne, ĝi estas muso!
+    Deutsch: Nein, das ist eine Maus!
+    Falsche Antworten:
+    - Jes, mi estas viro.
+    - Saluton, amiko!
+  - Wer: Lina
+    Esperanto: Ho, la muso estas malgranda.
+    Deutsch: Oh, die Maus ist klein.
+  - Wer: Tomaso
+    Esperanto: Kaj tie estas mia hundo kaj mia kato.
+    Deutsch: Und dort sind mein Hund und meine Katze.
+  - Wer: Lina
+    Esperanto: Ĉu la hundo kaj la kato estas amikoj?
+    Deutsch: Sind der Hund und die Katze Freunde?
+  - Wer: Tomaso
+    Esperanto: Jes! Kaj la kato tre ŝatas la muson.
+    Deutsch: Ja! Und die Katze mag die Maus sehr.
+    Falsche Antworten:
+    - Ne, dankon.
+    - Bonan matenon!

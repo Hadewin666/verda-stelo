@@ -72,7 +72,6 @@ Mini-dictionary:
   - manĝis: aß, hat gegessen
   - Morgaŭ: morgen
   - trinkos: wird trinken
-  - Hodiaŭ: heute
   - tago: Tag
   - kafo: Kaffee
   - estis: war
@@ -85,6 +84,14 @@ Mini-dictionary:
   - Esperanton: Esperanto (Akkusativ)
   - ofte: oft
   - havis: hatte
+  - Kion: was (Akkusativ)
+  - faris: machte, hat gemacht
+  - lernis: lernte, hat gelernt
+  - legas:
+    - lese
+    - liest
+  - libron: Buch (Akkusativ)
+  - kune: zusammen
   Deutsch:
   - gestern: hieraŭ
   - heute: hodiaŭ
@@ -104,3 +111,33 @@ Mini-dictionary:
   - lerne: lernas
   - Esperanto: Esperanto
   - hatte: havis
+Gespräch:
+  Titel: Gestern, heute, morgen
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Kion vi faris hieraŭ?
+    Deutsch: Was hast du gestern gemacht?
+  - Wer: Lina
+    Esperanto: Hieraŭ mi lernis Esperanton.
+    Deutsch: Gestern habe ich Esperanto gelernt.
+    Falsche Antworten:
+    - Morgaŭ estas bona tago.
+    - Mi havas katon.
+  - Wer: Tomaso
+    Esperanto: Kaj hodiaŭ?
+    Deutsch: Und heute?
+  - Wer: Lina
+    Esperanto: Hodiaŭ mi legas libron.
+    Deutsch: Heute lese ich ein Buch.
+  - Wer: Tomaso
+    Esperanto: Ĉu ni trinkos kafon kune morgaŭ?
+    Deutsch: Trinken wir morgen zusammen Kaffee?
+  - Wer: Lina
+    Esperanto: Jes, bona ideo!
+    Deutsch: Ja, gute Idee!
+    Falsche Antworten:
+    - Hieraŭ mi manĝis fiŝon.
+    - Ne, ĝi estas bovino.

@@ -5,6 +5,7 @@
   import ShortInputChallenge from "./ShortInputChallenge.svelte"
   import ListeningChallenge from "./ListeningChallenge.svelte"
   import ChipsChallenge from "./ChipsChallenge/index.svelte"
+  import DialogueChallenge from "./DialogueChallenge.svelte"
   import FanfareScreen from "./FanfareScreen.svelte"
   import ProgressBar from "./ProgressBar.svelte"
   import { fade, fly, scale } from "svelte/transition"
@@ -17,6 +18,9 @@
   import { getSeen, markSeen } from "../utils/lessonHistory"
   import Vulpo from "./Vulpo.svelte"
   import { STREAK_MESSAGES, HALFWAY, LAST_ONE } from "../vulpo"
+  import { planQuiz } from "../quiz"
+  import { setQuizMode } from "../quizContext"
+  import { recordAnswer } from "../learnStats"
 
   export let rawChallenges
   export let languageName
@@ -26,6 +30,11 @@
   export let courseURL
   export let skillId
   export let expectedNumberOfChallenges
+  // "lesson" oder "quiz" (ohne Hilfen, Fehler werden nicht wiederholt)
+  export let mode = "lesson"
+
+  const quiz = mode === "quiz"
+  setQuizMode(quiz)
 
   const testChallenge =
     isBrowser() &&
@@ -76,19 +85,23 @@
 
   // Mehr verschiedene Woerter, je hoechstens zwei Aufgaben, nie direkt
   // hintereinander; dazu ein paar Wiederholungen aus frueheren Lektionen
-  let challenges: Array<ChallengeType> = planLesson({
-    challenges: rawChallenges,
-    review,
-    size: expectedNumberOfChallenges,
-    seen: getSeen(skillId),
-  })
+  let challenges: Array<ChallengeType> = quiz
+    ? planQuiz(rawChallenges, { sound: $prefs.sound })
+    : planLesson({
+        challenges: rawChallenges,
+        review,
+        size: expectedNumberOfChallenges,
+        seen: getSeen(skillId),
+      })
   const ownGroups = new Set(rawChallenges.map((challenge) => challenge.group))
-  markSeen(
-    skillId,
-    [...new Set(challenges.map((challenge) => challenge.group))].filter(
-      (group) => ownGroups.has(group)
+  if (!quiz) {
+    markSeen(
+      skillId,
+      [...new Set(challenges.map((challenge) => challenge.group))].filter(
+        (group) => ownGroups.has(group)
+      )
     )
-  )
+  }
   let remainingChallenges = testChallenge
     ? [
         ...[...challenges].filter(
@@ -104,6 +117,7 @@
   let solvedChallenges = []
 
   let progress = 0
+  let answered = 0
   let stats = {
     correct: 0,
     incorrect: 0,
@@ -144,6 +158,8 @@
     // Meldung ausblenden, sobald Vulpo in der Rueckmeldung spricht
     clearTimeout(toastTimer)
     toast = null
+    answered++
+    recordAnswer(currentChallenge, isCorrect)
     if (isCorrect) {
       stats.correct++
       sound.correct.play()
@@ -153,13 +169,16 @@
     } else {
       stats.incorrect++
       sound.wrong.play()
-      remainingChallenges.push(currentChallenge)
+      // Im Quiz kommt eine falsch beantwortete Frage nicht noch einmal
+      if (!quiz) remainingChallenges.push(currentChallenge)
       inARow = 0
     }
   }
   let pendingToast = null
 
-  $: progress = (solvedChallenges.length + stats.skipped) / challenges.length
+  $: progress = quiz
+    ? (answered + stats.skipped) / challenges.length
+    : (solvedChallenges.length + stats.skipped) / challenges.length
 
   const resolveChallenge = () => {
     if (remainingChallenges) {
@@ -170,7 +189,7 @@
       pendingToast = null
       return
     }
-    const done = solvedChallenges.length + stats.skipped
+    const done = (quiz ? answered : solvedChallenges.length) + stats.skipped
     if (pendingToast) {
       showToast(pendingToast.pose, pendingToast.text)
     } else if (remainingChallenges.length === 0 && !saidLast && challenges.length > 4) {
@@ -189,7 +208,8 @@
   }
 
   $: skipAllChallenges = async () => {
-    if (solvedChallenges.length == 0) {
+    // Quiz abbrechen: ohne Ergebnis zurueck zur Uebersicht
+    if (quiz || solvedChallenges.length == 0) {
       window.location.replace(courseURL)
       return
     }
@@ -201,8 +221,10 @@
 
   // Ton waehrend der Lektion ausgeschaltet: offene Hoeraufgaben entfernen
   const dropListening = () => {
+    // nur Hoeraufgaben, die noch kommen (nicht schon beantwortete)
     const open = (challenge) =>
-      isListening(challenge) && !solvedChallenges.includes(challenge)
+      isListening(challenge) &&
+      (challenge === currentChallenge || remainingChallenges.includes(challenge))
     if (!challenges.some(open)) return
     challenges = challenges.filter((challenge) => !open(challenge))
     remainingChallenges = remainingChallenges.filter(
@@ -216,6 +238,11 @@
   $: if (!$prefs.sound) dropListening()
 
   $: skipAllVoice = () => {
+    // Im Quiz zaehlen weggelassene Hoeraufgaben nicht als Fehler
+    if (quiz) {
+      dropListening()
+      return
+    }
     let filteredRemainingChallenges = remainingChallenges.filter(
       (challenge) => {
         if (challenge.type === "listeningExercise") {
@@ -256,7 +283,9 @@
             in:fade|local={{ duration: 300, delay: 350 }}
             out:fade|local={{ duration: 300 }}
           >
-            {#if !ownGroups.has(challenge.group)}
+            {#if quiz}
+              <div class="quiz-badge">⭐ Quiz · ohne Hilfen</div>
+            {:else if !ownGroups.has(challenge.group)}
               <div class="review-badge">🔁 Wiederholung</div>
             {/if}
             {#if challenge.type === "cards"}
@@ -303,6 +332,15 @@
                 {skipAllVoice}
               />
             {/if}
+            {#if challenge.type === "dialogue"}
+              <DialogueChallenge
+                {registerResult}
+                {resolveChallenge}
+                {challenge}
+                {skipChallenge}
+                {skipAllChallenges}
+              />
+            {/if}
             {#if challenge.type === "chips"}
               <ChipsChallenge
                 {registerResult}
@@ -321,7 +359,7 @@
 
 {#if !currentChallenge}
   <div class="container">
-    <FanfareScreen {courseURL} {skillId} {stats} />
+    <FanfareScreen {courseURL} {skillId} {stats} {mode} total={challenges.length} />
   </div>
 {/if}
 
@@ -355,6 +393,16 @@
     font-weight: 600;
     font-size: 0.95rem;
     pointer-events: none;
+  }
+  .quiz-badge {
+    display: inline-block;
+    margin: 0 0 0.6em;
+    padding: 2px 10px;
+    border-radius: 99px;
+    background: var(--vs-accent-soft);
+    color: var(--vs-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
   }
   .review-badge {
     display: inline-block;

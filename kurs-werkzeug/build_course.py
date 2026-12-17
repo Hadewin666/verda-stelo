@@ -13,6 +13,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).parent))
 from course_data import DE, EO, MODULES  # noqa: E402
 from intros import INTROS  # noqa: E402
+from gespraeche import GESPRAECHE  # noqa: E402
 
 TOKEN_STRIP = re.compile(r"^[^\w']+|[^\w']+$")
 
@@ -88,6 +89,16 @@ def main(target):
             for p in skill["phrases"]:
                 need_eo += tokens(p["eo"])
                 need_de += tokens(p["de"])
+            gespraech = GESPRAECHE.get(skill["file"])
+            if gespraech:
+                for z in gespraech["zeilen"]:
+                    if z["wer"] not in gespraech["personen"]:
+                        sys.exit(f"Gespräch {skill['file']}: unbekannte Person {z['wer']}")
+                    if z["falsch"] and len(z["falsch"]) != 2:
+                        sys.exit(f"Gespräch {skill['file']}: genau zwei falsche Antworten nötig ({z['eo']})")
+                    need_eo += tokens(z["eo"])
+                    for f in z["falsch"]:
+                        need_eo += tokens(f)
             mini_eo, mini_de = [], []
             for t in need_eo:
                 k = t.lower()
@@ -139,16 +150,32 @@ def main(target):
             skill_doc["New words"] = words_yaml
             skill_doc["Phrases"] = phrases_yaml
             skill_doc["Mini-dictionary"] = {"Esperanto": mini_eo, "Deutsch": mini_de}
+            if gespraech:
+                # Verda Stelo: Wechselgespraech (vom Export in die App uebernommen)
+                skill_doc["Gespräch"] = {
+                    "Titel": gespraech["titel"],
+                    "Personen": dict(gespraech["personen"]),
+                    "Zeilen": [
+                        {"Wer": z["wer"], "Esperanto": z["eo"], "Deutsch": z["de"],
+                         **({"Falsche Antworten": z["falsch"]} if z["falsch"] else {})}
+                        for z in gespraech["zeilen"]
+                    ],
+                }
             dump(skill_doc, mdir / "skills" / (skill["file"] + ".yaml"))
 
             intro = INTROS.get(skill["file"])
             if intro:
                 (mdir / "skills" / (skill["file"] + ".md")).write_text(intro.strip() + "\n", encoding="utf-8")
             stats.append((module["name"], skill["name"], len(skill["words"]), len(skill["phrases"])))
+            if not gespraech:
+                print("Hinweis: kein Gespräch für", skill["file"])
 
     for s in stats:
         print("%-16s %-24s Wörter=%2d Sätze=%2d" % s)
     print("Lektionen:", len(stats), " Wörter:", sum(s[2] for s in stats), " Sätze:", sum(s[3] for s in stats))
+    unbenutzt = set(GESPRAECHE) - {s["file"] for m in MODULES for s in m["skills"]}
+    if unbenutzt:
+        sys.exit("Gespräche ohne Lektion: " + ", ".join(sorted(unbenutzt)))
     if missing:
         print("\nFEHLENDE WÖRTERBUCH-EINTRÄGE:")
         for m in missing:

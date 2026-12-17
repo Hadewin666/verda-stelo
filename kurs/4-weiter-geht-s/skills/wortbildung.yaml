@@ -76,11 +76,14 @@ Mini-dictionary:
   - instruisto: Lehrer
   - hundeto: Hündchen
   - varmega: heiß
-  - frato: Bruder
   - kuiristo: Koch
   - lernantoj: Schüler (Mehrzahl)
   - malbona: schlecht
   - malvarmega: eiskalt
+  - lernanto: Schüler
+  - instruistino: Lehrerin
+  - kuiras: kocht
+  - ĉiam: immer
   Deutsch:
   - schlecht: malbona
   - Hündchen: hundeto
@@ -93,3 +96,33 @@ Mini-dictionary:
   - heiß: varmega
   - eiskalt: malvarmega
   - nicht: ne
+Gespräch:
+  Titel: Lehrer und Koch
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Ĉu vi estas instruisto?
+    Deutsch: Bist du Lehrer?
+  - Wer: Tomaso
+    Esperanto: Ne, mi estas lernanto. Mia patrino estas instruistino.
+    Deutsch: Nein, ich bin Schüler. Meine Mutter ist Lehrerin.
+    Falsche Antworten:
+    - La hundeto estas tre malgranda.
+    - Dankon, ĝis revido!
+  - Wer: Lina
+    Esperanto: Kaj via patro?
+    Deutsch: Und dein Vater?
+  - Wer: Tomaso
+    Esperanto: Li estas kuiristo en granda restoracio.
+    Deutsch: Er ist Koch in einem großen Restaurant.
+  - Wer: Lina
+    Esperanto: Ĉu li kuiras bone?
+    Deutsch: Kocht er gut?
+  - Wer: Tomaso
+    Esperanto: Jes, sed lia kafo ĉiam estas varmega!
+    Deutsch: Ja, aber sein Kaffee ist immer kochend heiß!
+    Falsche Antworten:
+    - Ne, mi estas lernanto.
+    - La akvo estas malvarmega.

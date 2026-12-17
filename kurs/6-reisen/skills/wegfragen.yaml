@@ -1,0 +1,183 @@
+Skill:
+  Name: Nach dem Weg fragen
+  Id: 24
+  Thumbnails:
+  - ➡️
+  - ⬅️
+  - ⬆️
+New words:
+- Word: dekstre
+  Translation: rechts
+  Images:
+  - ➡️
+  - ➡️
+  - ➡️
+- Word: maldekstre
+  Translation: links
+  Images:
+  - ⬅️
+  - ⬅️
+  - ⬅️
+- Word: rekte
+  Translation: geradeaus
+  Also accepted:
+  - direkt
+  Images:
+  - ⬆️
+  - ⬆️
+  - ⬆️
+- Word: ponto
+  Translation: Brücke
+  Images:
+  - 🌉
+  - 🌉
+  - 🌉
+- Word: semaforo
+  Translation: Ampel
+  Images:
+  - 🚦
+  - 🚦
+  - 🚦
+- Word: placo
+  Translation: Platz
+  Images:
+  - ⛲
+  - ⛲
+  - ⛲
+- Word: proksime
+  Translation: in der Nähe
+  Also accepted:
+  - nah
+  - nahe
+  Images:
+  - 👣
+  - 👣
+  - 👣
+- Word: malproksime
+  Translation: weit weg
+  Also accepted:
+  - weit
+  - fern
+  Images:
+  - 🔭
+  - 🔭
+  - 🔭
+- Word: trovi
+  Translation: finden
+  Images:
+  - 🔍
+  - 🔍
+  - 🔍
+- Word: mapo
+  Translation: Karte
+  Also accepted:
+  - Stadtplan
+  - Landkarte
+  Images:
+  - 🗺️
+  - 🗺️
+  - 🗺️
+Phrases:
+- Phrase: Pardonu, kie estas la stacidomo?
+  Translation: Entschuldigung, wo ist der Bahnhof?
+  Alternative translations:
+  - Entschuldigen Sie, wo ist der Bahnhof?
+- Phrase: Iru rekte.
+  Translation: Geh geradeaus.
+  Alternative translations:
+  - Gehen Sie geradeaus.
+  - Geht geradeaus.
+- Phrase: Ĉe la semaforo turnu maldekstren.
+  Translation: Bieg an der Ampel links ab.
+  Alternative translations:
+  - Biegen Sie an der Ampel links ab.
+  - An der Ampel links abbiegen.
+- Phrase: La hotelo estas proksime.
+  Translation: Das Hotel ist in der Nähe.
+  Alternative translations:
+  - Das Hotel ist nah.
+  - Das Hotel ist nahe.
+- Phrase: Ĉu estas malproksime?
+  Translation: Ist es weit?
+  Alternative translations:
+  - Ist es weit weg?
+- Phrase: Mi ne trovas la ponton.
+  Translation: Ich finde die Brücke nicht.
+- Phrase: La vendejo estas dekstre de la placo.
+  Translation: Der Laden ist rechts vom Platz.
+  Alternative translations:
+  - Das Geschäft ist rechts vom Platz.
+- Phrase: Mi perdiĝis.
+  Translation: Ich habe mich verlaufen.
+  Alternative translations:
+  - Ich habe mich verirrt.
+Mini-dictionary:
+  Esperanto:
+  - Iru:
+    - geh!
+    - gehen wir
+  - semaforo: Ampel
+  - turnu: bieg ab! (turni = drehen)
+  - maldekstren: nach links
+  - hotelo: Hotel
+  - proksime: in der Nähe
+  - malproksime: weit weg
+  - trovas: finde, findet
+  - ponton: Brücke (Akkusativ)
+  - placo: Platz
+  - perdiĝis: habe mich verlaufen
+  - poste: danach, dann
+  - dekstren: nach rechts
+  - trans: über, hinüber
+  - minutojn: Minuten (Akkusativ)
+  - piede: zu Fuß
+  - Koran: herzlichen (koran dankon = vielen Dank)
+  Deutsch:
+  - rechts: dekstre
+  - links: maldekstre
+  - geradeaus: rekte
+  - Brücke: ponto
+  - Ampel: semaforo
+  - Nähe: proksimeco (in der Nähe = proksime)
+  - weit: malproksime
+  - weg: for
+  - finden: trovi
+  - Karte: mapo
+  - Entschuldigung: pardonu
+  - Geh: iru
+  - Bieg: turnu
+  - finde: trovas
+  - verlaufen: perdiĝi
+Gespräch:
+  Titel: Wo ist der Bahnhof?
+  Personen:
+    Tomaso: 2
+    Lina: 1
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Pardonu, kie estas la stacidomo?
+    Deutsch: Entschuldigung, wo ist der Bahnhof?
+  - Wer: Lina
+    Esperanto: Iru rekte ĝis la semaforo.
+    Deutsch: Geh geradeaus bis zur Ampel.
+  - Wer: Tomaso
+    Esperanto: Kaj poste?
+    Deutsch: Und dann?
+  - Wer: Lina
+    Esperanto: Poste turnu dekstren kaj iru trans la ponton.
+    Deutsch: Dann bieg rechts ab und geh über die Brücke.
+  - Wer: Tomaso
+    Esperanto: Ĉu estas malproksime?
+    Deutsch: Ist es weit?
+    Falsche Antworten:
+    - Mi rezervis ĉambron.
+    - La muziko estas bona.
+  - Wer: Lina
+    Esperanto: Ne, nur kvin minutojn piede.
+    Deutsch: Nein, nur fünf Minuten zu Fuß.
+  - Wer: Tomaso
+    Esperanto: Koran dankon!
+    Deutsch: Vielen Dank!
+    Falsche Antworten:
+    - Mi perdis mian valizon.
+    - Iru rekte.

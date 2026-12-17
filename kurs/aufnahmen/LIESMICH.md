@@ -42,6 +42,10 @@ Bindestriche statt Leer- und Satzzeichen:
 | Ĉu vi manĝas fromaĝon? | `cxu-vi-mangxas-fromagxon.mp3` |
 | ŝi | `sxi.mp3` |
 
+In den Gesprächen gibt es eine **zweite Stimme** (die Männerrollen, z. B. Tomaso).
+Aufnahmen dafür bekommen `--2` am Ende: „Saluton, Lina!“ von Tomaso →
+`saluton-lina--2.mp3`. Das Studio zeigt solche Texte mit „zweite Stimme (Mann)“ an.
+
 Erlaubt sind `.mp3`, `.wav`, `.ogg`, `.webm`, `.m4a`, `.flac` und `.opus`.
 Stille am Anfang und Ende wird automatisch abgeschnitten, die Lautstärke
 angeglichen. Alle Texte mit ihrem Dateinamen stehen in `kurs/sprache/sprache.tsv`

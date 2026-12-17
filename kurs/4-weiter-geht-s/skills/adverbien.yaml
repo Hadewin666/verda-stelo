@@ -78,15 +78,15 @@ Mini-dictionary:
     - rennt
     - läuft
   - rapide: schnell (Adverb)
-  - hejme: zu Hause
-  - kune: zusammen
   - Bonvolu: bitte
   - paroli: sprechen
   - malrapide: langsam
-  - ankaŭ: auch
   - neniam: nie
   - malvarme: 'kalt (Adverb: Estas malvarme = Es ist kalt)'
-  - ĉiam: immer
+  - Pardonu:
+    - Entschuldigung
+    - entschuldige
+  - parolos: werde sprechen
   Deutsch:
   - schnell: rapide
   - langsam: malrapide
@@ -99,3 +99,33 @@ Mini-dictionary:
   - sprichst: parolas
   - rennt: kuras
   - sprich: parolu (Befehlsform)
+Gespräch:
+  Titel: Langsam, bitte!
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Vi parolas tre rapide!
+    Deutsch: Du sprichst sehr schnell!
+  - Wer: Lina
+    Esperanto: Pardonu! Mi parolos malrapide.
+    Deutsch: Entschuldigung! Ich werde langsam sprechen.
+    Falsche Antworten:
+    - Mi estas hejme.
+    - La hundo estas granda.
+  - Wer: Tomaso
+    Esperanto: Dankon. Ĉu vi ofte parolas Esperanton?
+    Deutsch: Danke. Sprichst du oft Esperanto?
+  - Wer: Lina
+    Esperanto: Jes, ĉiam kun mia familio.
+    Deutsch: Ja, immer mit meiner Familie.
+  - Wer: Tomaso
+    Esperanto: Ĉu hejme?
+    Deutsch: Zu Hause?
+  - Wer: Lina
+    Esperanto: Jes, ni ĉiam manĝas kune kaj parolas Esperanton.
+    Deutsch: Ja, wir essen immer zusammen und sprechen Esperanto.
+    Falsche Antworten:
+    - Li neniam trinkas kafon.
+    - Bonan matenon!

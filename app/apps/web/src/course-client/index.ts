@@ -258,3 +258,51 @@ export const get_word_list = (courseName: string): WordType[] => {
     return []
   }
 }
+
+// Alle Woerter und Saetze je Lektion (Woerterbuch, Minispiele, Statistik)
+export type LessonWordsType = {
+  id: string
+  practiceHref: string
+  title: string
+  module: string
+  words: {
+    eo: string
+    de: string
+    alsoDe: string[]
+    picture: string | null
+    audio: string | null
+  }[]
+  phrases: { eo: string; de: string; audio: string | null }[]
+}
+
+export const get_wordlist = (courseName: string): LessonWordsType[] => {
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-var-requires
+    return require(`../courses/${courseName}/wortliste.json`)
+  } catch {
+    return []
+  }
+}
+
+// Wechselgespraech einer Lektion
+export const get_dialogue = async ({
+  courseName,
+  skillName,
+}: {
+  courseName: string
+  skillName: string
+}) => {
+  const { modules } = await get_course({ courseName })
+  const skill = modules
+    .flatMap((module) => module.skills)
+    .find((s) => s.practiceHref === skillName)
+  // eslint-disable-next-line @typescript-eslint/no-var-requires
+  const data = require(`../courses/${courseName}/challenges/${skillName}.json`)
+  return {
+    courseName,
+    skillName,
+    skillTitle: skill ? skill.title : skillName,
+    hasIntroduction: Boolean(skill && skill.introduction),
+    dialogue: data.dialogue || null,
+  }
+}

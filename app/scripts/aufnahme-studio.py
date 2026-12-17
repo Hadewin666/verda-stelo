@@ -57,7 +57,7 @@ TYP_FUER_ENDUNG = {
     ".m4a": "audio/mp4", ".wav": "audio/wav", ".mp3": "audio/mpeg",
     ".flac": "audio/flac",
 }
-SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*(?:--[0-9])?$")
 AUDIO_ID = re.compile(r"^[0-9a-f]{64}$")
 
 TOKEN = secrets.token_urlsafe(12)
@@ -71,13 +71,15 @@ def texte():
     eintraege, nach_slug = [], {}
     for zeile in lese_manifest(SPRACHE):
         text = zeile.get("text", "")
-        slug = dateiname(text)
+        stimme = int(zeile.get("stimme") or 1)
+        slug = dateiname(text, stimme)
         if not slug:
             continue
         if slug not in nach_slug:
             eintrag = {
                 "slug": slug,
                 "text": text,
+                "stimme": stimme,
                 "nr": int(zeile.get("nr") or 0),
                 "lektion": zeile.get("lektion") or "Ohne Lektion",
                 "ids": [],

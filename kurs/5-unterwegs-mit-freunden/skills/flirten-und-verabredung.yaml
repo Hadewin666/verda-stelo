@@ -1,0 +1,188 @@
+Skill:
+  Name: Flirten und Verabredung
+  Id: 19
+  Thumbnails:
+  - 📅
+  - ❤️
+  - 💋
+New words:
+- Word: rendevuo
+  Translation: Verabredung
+  Also accepted:
+  - Date
+  - Treffen
+  Images:
+  - 📅
+  - 📅
+  - 📅
+- Word: ami
+  Translation: lieben
+  Images:
+  - ❤️
+  - ❤️
+  - ❤️
+- Word: kisi
+  Translation: küssen
+  Images:
+  - 💋
+  - 💋
+  - 💋
+- Word: brakumi
+  Translation: umarmen
+  Images:
+  - 🤗
+  - 🤗
+  - 🤗
+- Word: okulo
+  Translation: Auge
+  Images:
+  - 👁️
+  - 👁️
+  - 👁️
+- Word: rideto
+  Translation: Lächeln
+  Images:
+  - 😊
+  - 😊
+  - 😊
+- Word: ĉarma
+  Translation: charmant
+  Also accepted:
+  - bezaubernd
+  - süß
+  Images:
+  - 😍
+  - 😍
+  - 😍
+- Word: renkonti
+  Translation: treffen
+  Also accepted:
+  - begegnen
+  Images:
+  - 📍
+  - 📍
+  - 📍
+- Word: telefono
+  Translation: Telefon
+  Also accepted:
+  - Handy
+  Images:
+  - 📱
+  - 📱
+  - 📱
+- Word: koro
+  Translation: Herz
+  Images:
+  - 💓
+  - 💓
+  - 💓
+Phrases:
+- Phrase: Ĉu vi havas tempon hodiaŭ vespere?
+  Translation: Hast du heute Abend Zeit?
+  Alternative translations:
+  - Haben Sie heute Abend Zeit?
+- Phrase: Vi havas belajn okulojn.
+  Translation: Du hast schöne Augen.
+- Phrase: Mi volas renkonti vin denove.
+  Translation: Ich will dich wieder treffen.
+  Alternative translations:
+  - Ich möchte dich wieder treffen.
+  - Ich will dich wiedersehen.
+  - Ich möchte dich wiedersehen.
+- Phrase: Mi amas vin.
+  Translation: Ich liebe dich.
+- Phrase: Ĉu mi rajtas kisi vin?
+  Translation: Darf ich dich küssen?
+- Phrase: Via rideto estas ĉarma.
+  Translation: Dein Lächeln ist bezaubernd.
+  Alternative translations:
+  - Dein Lächeln ist charmant.
+  - Dein Lächeln ist süß.
+- Phrase: Kio estas via telefonnumero?
+  Translation: Was ist deine Telefonnummer?
+  Alternative translations:
+  - Wie ist deine Telefonnummer?
+  - Wie lautet deine Telefonnummer?
+- Phrase: Ni havas rendevuon morgaŭ.
+  Translation: Wir haben morgen ein Date.
+  Alternative translations:
+  - Wir haben morgen eine Verabredung.
+  - Wir sind morgen verabredet.
+Mini-dictionary:
+  Esperanto:
+  - tempon: Zeit (Akkusativ)
+  - vespere: abends
+  - belajn: schöne (Akkusativ Mehrzahl)
+  - okulojn: Augen (Akkusativ)
+  - renkonti: treffen
+  - denove: wieder
+  - amas:
+    - liebe
+    - liebt
+  - rajtas: darf
+  - kisi: küssen
+  - rideto: Lächeln
+  - ĉarma: charmant
+  - telefonnumero: Telefonnummer
+  - rendevuon: Verabredung, Date (Akkusativ)
+  - ĉi: hier- (ĉi tie = hier, ĉi tien = hierher)
+  - tien: dorthin
+  - muzikon: Musik (Akkusativ)
+  - belan: schön (Akkusativ)
+  - rideton: Lächeln (Akkusativ)
+  - renkontiĝos: werden uns treffen
+  - Bonege: super, prima
+  Deutsch:
+  - Verabredung: rendevuo
+  - lieben: ami
+  - küssen: kisi
+  - umarmen: brakumi
+  - Auge: okulo
+  - Lächeln: rideto
+  - charmant: ĉarma
+  - treffen: renkonti
+  - Telefon: telefono
+  - Herz: koro
+  - Zeit: tempo
+  - Augen: okuloj
+  - wieder: denove
+  - liebe: amas
+  - Darf: rajtas
+  - Dein: via
+  - bezaubernd: ĉarma
+  - deine: via
+  - Telefonnummer: telefonnumero
+  - Date: rendevuo
+Gespräch:
+  Titel: Ein Date
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Pardonu, ĉu vi ofte venas ĉi tien?
+    Deutsch: Entschuldigung, kommst du oft hierher?
+  - Wer: Lina
+    Esperanto: Jes, mi ŝatas la muzikon ĉi tie.
+    Deutsch: Ja, ich mag die Musik hier.
+  - Wer: Tomaso
+    Esperanto: Vi havas belan rideton.
+    Deutsch: Du hast ein schönes Lächeln.
+  - Wer: Lina
+    Esperanto: Dankon, vi estas ĉarma.
+    Deutsch: Danke, du bist charmant.
+    Falsche Antworten:
+    - La kalkulon, mi petas.
+    - Hodiaŭ estas malvarme.
+  - Wer: Tomaso
+    Esperanto: Ĉu ni renkontiĝos morgaŭ vespere?
+    Deutsch: Treffen wir uns morgen Abend?
+  - Wer: Lina
+    Esperanto: Jes, kun plezuro! Jen mia telefonnumero.
+    Deutsch: Ja, gern! Hier ist meine Telefonnummer.
+    Falsche Antworten:
+    - Ni pagas kune.
+    - Mia hundo estas granda.
+  - Wer: Tomaso
+    Esperanto: Bonege! Ĝis morgaŭ!
+    Deutsch: Super! Bis morgen!

@@ -24,6 +24,10 @@ buchstaben, x-System statt Hutzeichen, Bindestriche statt Leer- und Satzzeichen.
 Beispiel: "Ĉu vi manĝas fromaĝon?" -> cxu-vi-mangxas-fromagxon.mp3 (auch .wav,
 .ogg, .webm, .m4a, .flac, .opus). "liste" zeigt die Namen an. Bequemer geht es
 mit dem Aufnahme-Studio (aufnahme-studio.py).
+
+Zweite Stimme: In den Wechselgespraechen sprechen zwei Personen. Die zweite
+Stimme ist Spomenka etwas tiefer (klingt maennlicher). Eigene Aufnahmen dafuer
+bekommen "--2" am Ende, z. B. saluton-lina--2.mp3.
 """
 import hashlib
 import json
@@ -39,6 +43,8 @@ from pathlib import Path
 STIMME = "spomenka"
 TEMPO = 85  # Prozent, etwas langsamer als normal
 QUELLE_TTS = f"rhvoice:{STIMME}:{TEMPO}"
+# Tonhoehe in Prozent je Stimme (1 = normal, 2 = tiefer fuer die zweite Person)
+TONHOEHE = {1: 100, 2: 65}
 
 AUFNAHME_ENDUNGEN = (".mp3", ".wav", ".ogg", ".webm", ".m4a", ".flac", ".opus")
 MANIFEST = "sprache.tsv"
@@ -50,10 +56,15 @@ MP3 = ["-map_metadata", "-1", "-fflags", "+bitexact", "-flags:a", "+bitexact",
 X_SYSTEM = str.maketrans({"ĉ": "cx", "ĝ": "gx", "ĥ": "hx", "ĵ": "jx", "ŝ": "sx", "ŭ": "ux"})
 
 
-def dateiname(text):
-    "Name fuer eine eigene Aufnahme, z. B. 'Ĉu vi?' -> 'cxu-vi'"
+def dateiname(text, stimme=1):
+    "Name fuer eine eigene Aufnahme, z. B. 'Ĉu vi?' -> 'cxu-vi' (zweite Stimme: 'cxu-vi--2')"
     slug = text.lower().translate(X_SYSTEM)
-    return re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
+    slug = re.sub(r"[^a-z0-9]+", "-", slug).strip("-")
+    return slug if stimme == 1 else f"{slug}--{stimme}"
+
+
+def quelle_tts(stimme=1):
+    return QUELLE_TTS if stimme == 1 else f"{QUELLE_TTS}:t{TONHOEHE[stimme]}"
 
 
 def lade_eintraege(voice_json):
@@ -87,13 +98,15 @@ def lade_manifest(ordner):
 
 def schreibe_manifest(ordner, eintraege, quellen):
     "Uebersicht in Kurs-Reihenfolge: Lektion fuer Lektion"
-    zeilen = ["id\tquelle\tnr\tlektion\ttext"]
+    zeilen = ["id\tquelle\tnr\tlektion\ttext\tstimme"]
     reihe = sorted(
         eintraege.items(),
         key=lambda kv: (kv[1].get("nr", 0), kv[1].get("pos", 0), kv[1]["text"].lower()),
     )
     for key, e in reihe:
-        zeilen.append(f"{key}\t{quellen[key]}\t{e.get('nr', 0)}\t{e.get('lektion', '')}\t{e['text']}")
+        zeilen.append(
+            f"{key}\t{quellen[key]}\t{e.get('nr', 0)}\t{e.get('lektion', '')}\t{e['text']}\t{e.get('stimme', 1)}"
+        )
     (Path(ordner) / MANIFEST).write_text("\n".join(zeilen) + "\n", encoding="utf-8")
 
 
@@ -106,22 +119,23 @@ def finde_aufnahmen(ordner):
     return gefunden
 
 
-def quelle_fuer(text, aufnahmen):
-    datei = aufnahmen.get(dateiname(text))
+def quelle_fuer(text, aufnahmen, stimme=1):
+    datei = aufnahmen.get(dateiname(text, stimme))
     if datei:
         pruefsumme = hashlib.sha1(datei.read_bytes()).hexdigest()[:10]
         return f"aufnahme:{datei.name}:{pruefsumme}", datei
-    return QUELLE_TTS, None
+    return quelle_tts(stimme), None
 
 
 def ffmpeg(*args):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *args], check=True)
 
 
-def sprich(text, ziel, tmp):
+def sprich(text, ziel, tmp, stimme=1):
     wav = Path(tmp) / "tts.wav"
     subprocess.run(
-        ["RHVoice-test", "-p", STIMME, "-r", str(TEMPO), "-q", "max", "-o", str(wav)],
+        ["RHVoice-test", "-p", STIMME, "-r", str(TEMPO), "-t", str(TONHOEHE[stimme]),
+         "-q", "max", "-o", str(wav)],
         input=text.encode("utf-8"), check=True, stdout=subprocess.DEVNULL,
     )
     # kurze Stille am Anfang, damit Android den Anfang nicht verschluckt
@@ -142,6 +156,7 @@ def uebernimm_aufnahme(datei, ziel):
 def erzeugen(voice_json, ordner, aufnahmen_ordner=None):
     eintraege = lade_eintraege(voice_json)
     texte = {key: e["text"] for key, e in eintraege.items()}
+    stimmen = {key: e.get("stimme", 1) for key, e in eintraege.items()}
     ordner = Path(ordner)
     ordner.mkdir(parents=True, exist_ok=True)
     alt = lade_manifest(ordner)
@@ -151,7 +166,7 @@ def erzeugen(voice_json, ordner, aufnahmen_ordner=None):
     quellen, neu = {}, 0
     with tempfile.TemporaryDirectory() as tmp:
         for key, text in texte.items():
-            quelle, datei = quelle_fuer(text, aufnahmen)
+            quelle, datei = quelle_fuer(text, aufnahmen, stimmen[key])
             quellen[key] = quelle
             ziel = ordner / f"{key}.mp3"
             if ziel.exists() and alt.get(key) == quelle:
@@ -161,7 +176,7 @@ def erzeugen(voice_json, ordner, aufnahmen_ordner=None):
             else:
                 if not shutil.which("RHVoice-test"):
                     sys.exit("RHVoice fehlt (Pakete rhvoice und rhvoice-esperanto)")
-                sprich(text, ziel, tmp)
+                sprich(text, ziel, tmp, stimmen[key])
             neu += 1
     weg = 0
     for datei in ordner.glob("*.mp3"):
@@ -197,11 +212,12 @@ def kopieren(voice_json, ordner, ziel):
 
 
 def liste(voice_json, aufnahmen_ordner=None):
-    texte = lade_texte(voice_json)
+    eintraege = lade_eintraege(voice_json)
     aufnahmen = finde_aufnahmen(aufnahmen_ordner)
     namen = {}
-    for text in texte.values():
-        namen.setdefault(dateiname(text), text)
+    for e in eintraege.values():
+        stimme = e.get("stimme", 1)
+        namen.setdefault(dateiname(e["text"], stimme), e["text"] + (" (zweite Stimme)" if stimme != 1 else ""))
     offen = 0
     for name, text in sorted(namen.items()):
         da = name in aufnahmen

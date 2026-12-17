@@ -1,0 +1,173 @@
+Skill:
+  Name: Restaurant und Café
+  Id: 18
+  Thumbnails:
+  - 🤵
+  - 📜
+  - 🍽️
+New words:
+- Word: kelnero
+  Translation: Kellner
+  Images:
+  - 🤵
+  - 🤵
+  - 🤵
+- Word: menuo
+  Translation: Speisekarte
+  Also accepted:
+  - Menü
+  - Karte
+  Images:
+  - 📜
+  - 📜
+  - 📜
+- Word: tablo
+  Translation: Tisch
+  Images:
+  - 🍽️
+  - 🍽️
+  - 🍽️
+- Word: kuko
+  Translation: Kuchen
+  Images:
+  - 🍰
+  - 🍰
+  - 🍰
+- Word: supo
+  Translation: Suppe
+  Images:
+  - 🍲
+  - 🍲
+  - 🍲
+- Word: salato
+  Translation: Salat
+  Images:
+  - 🥗
+  - 🥗
+  - 🥗
+- Word: glaciaĵo
+  Translation: Eis
+  Also accepted:
+  - Speiseeis
+  - Eiscreme
+  Images:
+  - 🍨
+  - 🍨
+  - 🍨
+- Word: kalkulo
+  Translation: Rechnung
+  Images:
+  - 🧾
+  - 🧾
+  - 🧾
+- Word: pagi
+  Translation: bezahlen
+  Also accepted:
+  - zahlen
+  Images:
+  - 💶
+  - 💶
+  - 💶
+- Word: mendi
+  Translation: bestellen
+  Images:
+  - 📝
+  - 📝
+  - 📝
+Phrases:
+- Phrase: La menuon, mi petas.
+  Translation: Die Speisekarte, bitte.
+  Alternative translations:
+  - Die Karte, bitte.
+- Phrase: Mi ŝatus mendi supon.
+  Translation: Ich würde gern eine Suppe bestellen.
+  Alternative translations:
+  - Ich möchte eine Suppe bestellen.
+  - Ich würde gerne eine Suppe bestellen.
+- Phrase: Ĉu la tablo estas libera?
+  Translation: Ist der Tisch frei?
+- Phrase: La kuko estas bongusta!
+  Translation: Der Kuchen ist lecker!
+  Alternative translations:
+  - Der Kuchen schmeckt gut!
+- Phrase: Unu kafon kaj du teojn, mi petas.
+  Translation: Einen Kaffee und zwei Tee, bitte.
+  Alternative translations:
+  - Einen Kaffee und zwei Tees, bitte.
+- Phrase: La kalkulon, mi petas.
+  Translation: Die Rechnung, bitte.
+- Phrase: Ĉu mi povas pagi?
+  Translation: Kann ich bezahlen?
+  Alternative translations:
+  - Kann ich zahlen?
+- Phrase: La infanoj volas glaciaĵon.
+  Translation: Die Kinder wollen Eis.
+  Alternative translations:
+  - Die Kinder möchten Eis.
+Mini-dictionary:
+  Esperanto:
+  - menuon: Speisekarte (Akkusativ)
+  - mendi: bestellen
+  - supon: Suppe (Akkusativ)
+  - tablo: Tisch
+  - libera: frei
+  - kuko: Kuchen
+  - bongusta: lecker
+  - teojn: Tees (Akkusativ)
+  - pagi: bezahlen
+  - glaciaĵon: Eis (Akkusativ)
+  - vesperon: Abend (Akkusativ)
+  - menuo: Speisekarte
+  - salaton: Salat (Akkusativ)
+  - trinki: trinken
+  - pagas: bezahlen, bezahlt
+  - apetiton: Appetit (Akkusativ)
+  - supo: Suppe
+  - eŭroj: Euro (Mehrzahl)
+  Deutsch:
+  - Kellner: kelnero
+  - Speisekarte: menuo
+  - Tisch: tablo
+  - Kuchen: kuko
+  - Suppe: supo
+  - Salat: salato
+  - Eis: glaciaĵo
+  - Rechnung: kalkulo
+  - bezahlen: pagi
+  - bestellen: mendi
+  - frei: libera
+  - lecker: bongusta
+  - Kann: povas
+Gespräch:
+  Titel: Im Restaurant
+  Personen:
+    Kelnero: 2
+    Lina: 1
+  Zeilen:
+  - Wer: Kelnero
+    Esperanto: Bonan vesperon! Jen la menuo.
+    Deutsch: Guten Abend! Hier ist die Speisekarte.
+  - Wer: Lina
+    Esperanto: Dankon. Mi ŝatus mendi supon kaj salaton.
+    Deutsch: Danke. Ich würde gern eine Suppe und einen Salat bestellen.
+    Falsche Antworten:
+    - La kalkulon, mi petas.
+    - Ni amuziĝas!
+  - Wer: Kelnero
+    Esperanto: Kaj por trinki?
+    Deutsch: Und zu trinken?
+  - Wer: Lina
+    Esperanto: Akvon, mi petas.
+    Deutsch: Wasser, bitte.
+    Falsche Antworten:
+    - Ni pagas kune.
+    - Feliĉan naskiĝtagon!
+  - Wer: Kelnero
+    Esperanto: Bonan apetiton!
+    Deutsch: Guten Appetit!
+  - Wer: Lina
+    Esperanto: La supo estas bongusta! La kalkulon, mi petas.
+    Deutsch: Die Suppe ist lecker! Die Rechnung, bitte.
+  - Wer: Kelnero
+    Esperanto: Dek kvin eŭroj, mi petas.
+    Deutsch: Fünfzehn Euro, bitte.

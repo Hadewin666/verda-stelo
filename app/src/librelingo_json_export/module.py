@@ -3,8 +3,10 @@
 from librelingo_utils import calculate_number_of_levels, get_opaque_id
 from slugify import slugify
 
+from .verdastelo import has_dialogue
 
-def _get_module_summary(module):
+
+def _get_module_summary(module, course=None):
     """
     Get a module summary for the course meta data
     """
@@ -39,6 +41,11 @@ def _get_module_summary(module):
                 "id": get_opaque_id(skill, "Skill"),
                 "title": skill.name,
                 "levels": get_levels(skill.words, skill.phrases),
+                **(
+                    {"dialogue": True}
+                    if course is not None and has_dialogue(course, skill)
+                    else {}
+                ),
             }
             for skill in module.skills
         ],

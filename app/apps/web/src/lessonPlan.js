@@ -84,9 +84,14 @@ export const planLesson = ({
   perItem = 2,
 }) => {
   const groups = byGroup(challenges)
-  const groupIds = shuffle([...groups.keys()]).sort(
-    (a, b) => (seen[a] || 0) - (seen[b] || 0)
-  )
+  const isDialogue = (group) => groups.get(group)[0].type === "dialogue"
+  const bySeen = (a, b) => (seen[a] || 0) - (seen[b] || 0)
+  // Gespraechsaufgaben: genau eine pro Lektion (die am seltensten dran war)
+  const dialogueIds = shuffle([...groups.keys()].filter(isDialogue)).sort(bySeen)
+  const groupIds = [
+    ...dialogueIds.slice(0, 1),
+    ...shuffle([...groups.keys()].filter((g) => !isDialogue(g))).sort(bySeen),
+  ]
   const ownIds = new Set(challenges.map((challenge) => challenge.id))
   const reviewGroups = [...byGroup(
     review.filter(

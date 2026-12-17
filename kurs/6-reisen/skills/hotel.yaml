@@ -1,0 +1,172 @@
+Skill:
+  Name: Hotel
+  Id: 23
+  Thumbnails:
+  - 🏨
+  - 🛏️
+  - 🛌
+New words:
+- Word: hotelo
+  Translation: Hotel
+  Images:
+  - 🏨
+  - 🏨
+  - 🏨
+- Word: ĉambro
+  Translation: Zimmer
+  Images:
+  - 🛏️
+  - 🛏️
+  - 🛏️
+- Word: lito
+  Translation: Bett
+  Images:
+  - 🛌
+  - 🛌
+  - 🛌
+- Word: ŝlosilo
+  Translation: Schlüssel
+  Images:
+  - 🔑
+  - 🔑
+  - 🔑
+- Word: nokto
+  Translation: Nacht
+  Images:
+  - 🌃
+  - 🌃
+  - 🌃
+- Word: matenmanĝo
+  Translation: Frühstück
+  Images:
+  - 🥐
+  - 🥐
+  - 🥐
+- Word: duŝo
+  Translation: Dusche
+  Images:
+  - 🚿
+  - 🚿
+  - 🚿
+- Word: rezervi
+  Translation: reservieren
+  Also accepted:
+  - buchen
+  Images:
+  - 📒
+  - 📒
+  - 📒
+- Word: lifto
+  Translation: Aufzug
+  Also accepted:
+  - Fahrstuhl
+  - Lift
+  Images:
+  - 🛗
+  - 🛗
+  - 🛗
+- Word: akceptejo
+  Translation: Rezeption
+  Also accepted:
+  - Empfang
+  Images:
+  - 🛎️
+  - 🛎️
+  - 🛎️
+Phrases:
+- Phrase: Mi rezervis ĉambron.
+  Translation: Ich habe ein Zimmer reserviert.
+  Alternative translations:
+  - Ich habe ein Zimmer gebucht.
+- Phrase: Ĉu vi havas liberan ĉambron?
+  Translation: Haben Sie ein freies Zimmer?
+  Alternative translations:
+  - Hast du ein freies Zimmer?
+  - Habt ihr ein freies Zimmer?
+- Phrase: Por du noktoj, mi petas.
+  Translation: Für zwei Nächte, bitte.
+- Phrase: Kiam estas la matenmanĝo?
+  Translation: Wann gibt es Frühstück?
+  Alternative translations:
+  - Wann ist das Frühstück?
+- Phrase: La ŝlosilo ne funkcias.
+  Translation: Der Schlüssel funktioniert nicht.
+  Alternative translations:
+  - Der Schlüssel geht nicht.
+- Phrase: La duŝo estas malvarma.
+  Translation: Die Dusche ist kalt.
+- Phrase: Kie estas la lifto?
+  Translation: Wo ist der Aufzug?
+  Alternative translations:
+  - Wo ist der Fahrstuhl?
+  - Wo ist der Lift?
+- Phrase: La lito estas granda kaj pura.
+  Translation: Das Bett ist groß und sauber.
+Mini-dictionary:
+  Esperanto:
+  - rezervis: reservierte, habe reserviert
+  - ĉambron: Zimmer (Akkusativ)
+  - liberan: frei (Akkusativ)
+  - noktoj: Nächte
+  - matenmanĝo: Frühstück
+  - ŝlosilo: Schlüssel
+  - funkcias: funktioniert
+  - duŝo: Dusche
+  - lifto: Aufzug
+  - lito: Bett
+  - pura: sauber
+  - ĉambro: Zimmer
+  - sepa: siebte (la sepa = sieben Uhr)
+  - deka: zehnte (la deka = zehn Uhr)
+  - dekstre: rechts
+  - restadon: Aufenthalt (Akkusativ)
+  Deutsch:
+  - Hotel: hotelo
+  - Zimmer: ĉambro
+  - Bett: lito
+  - Schlüssel: ŝlosilo
+  - Frühstück: matenmanĝo
+  - Dusche: duŝo
+  - reservieren: rezervi
+  - Aufzug: lifto
+  - Rezeption: akceptejo
+  - reserviert: rezervis
+  - freies: libera
+  - Für: por
+  - Nächte: noktoj
+  - gibt: estas
+  - funktioniert: funkcias
+  - sauber: pura
+Gespräch:
+  Titel: An der Rezeption
+  Personen:
+    Akceptistino: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Akceptistino
+    Esperanto: Bonan vesperon! Kiel mi povas helpi vin?
+    Deutsch: Guten Abend! Wie kann ich Ihnen helfen?
+  - Wer: Tomaso
+    Esperanto: Bonan vesperon! Mi rezervis ĉambron por du noktoj.
+    Deutsch: Guten Abend! Ich habe ein Zimmer für zwei Nächte reserviert.
+    Falsche Antworten:
+    - La kalkulon, mi petas.
+    - Ĉu vi volas danci?
+  - Wer: Akceptistino
+    Esperanto: Jes, jen via ŝlosilo. La ĉambro estas numero dudek.
+    Deutsch: Ja, hier ist Ihr Schlüssel. Das Zimmer hat die Nummer zwanzig.
+  - Wer: Tomaso
+    Esperanto: Dankon. Kiam estas la matenmanĝo?
+    Deutsch: Danke. Wann gibt es Frühstück?
+  - Wer: Akceptistino
+    Esperanto: De la sepa ĝis la deka.
+    Deutsch: Von sieben bis zehn Uhr.
+  - Wer: Tomaso
+    Esperanto: Kaj kie estas la lifto?
+    Deutsch: Und wo ist der Aufzug?
+    Falsche Antworten:
+    - Feliĉan naskiĝtagon!
+    - Mi ludas futbalon.
+  - Wer: Akceptistino
+    Esperanto: Tie, dekstre. Bonan restadon!
+    Deutsch: Dort rechts. Einen schönen Aufenthalt!

@@ -1,0 +1,178 @@
+Skill:
+  Name: Party
+  Id: 17
+  Thumbnails:
+  - 🎉
+  - 🎵
+  - 💃
+New words:
+- Word: festo
+  Translation: Party
+  Also accepted:
+  - Fest
+  - Feier
+  Images:
+  - 🎉
+  - 🎉
+  - 🎉
+- Word: muziko
+  Translation: Musik
+  Images:
+  - 🎵
+  - 🎵
+  - 🎵
+- Word: danci
+  Translation: tanzen
+  Images:
+  - 💃
+  - 💃
+  - 💃
+- Word: kanti
+  Translation: singen
+  Images:
+  - 🎤
+  - 🎤
+  - 🎤
+- Word: biero
+  Translation: Bier
+  Images:
+  - 🍺
+  - 🍺
+  - 🍺
+- Word: vino
+  Translation: Wein
+  Images:
+  - 🍷
+  - 🍷
+  - 🍷
+- Word: gasto
+  Translation: Gast
+  Images:
+  - 🙋
+  - 🙋
+  - 🙋
+- Word: inviti
+  Translation: einladen
+  Images:
+  - ✉️
+  - ✉️
+  - ✉️
+- Word: amuziĝi
+  Translation: Spaß haben
+  Also accepted:
+  - sich amüsieren
+  Images:
+  - 🥳
+  - 🥳
+  - 🥳
+- Word: naskiĝtago
+  Translation: Geburtstag
+  Images:
+  - 🎂
+  - 🎂
+  - 🎂
+Phrases:
+- Phrase: Mi invitas vin al mia festo.
+  Translation: Ich lade dich zu meiner Party ein.
+  Alternative translations:
+  - Ich lade Sie zu meiner Party ein.
+  - Ich lade euch zu meiner Party ein.
+  - Ich lade dich zu meinem Fest ein.
+- Phrase: Ĉu vi volas danci?
+  Translation: Willst du tanzen?
+  Alternative translations:
+  - Möchtest du tanzen?
+  - Wollen Sie tanzen?
+- Phrase: La muziko estas tre bona!
+  Translation: Die Musik ist sehr gut!
+- Phrase: Hodiaŭ estas mia naskiĝtago.
+  Translation: Heute ist mein Geburtstag.
+  Alternative translations:
+  - Heute habe ich Geburtstag.
+- Phrase: Ni kantas kaj dancas.
+  Translation: Wir singen und tanzen.
+- Phrase: Ĉu vi trinkas bieron aŭ vinon?
+  Translation: Trinkst du Bier oder Wein?
+  Alternative translations:
+  - Trinken Sie Bier oder Wein?
+- Phrase: Feliĉan naskiĝtagon!
+  Translation: Alles Gute zum Geburtstag!
+  Alternative translations:
+  - Herzlichen Glückwunsch zum Geburtstag!
+  - Fröhlichen Geburtstag!
+- Phrase: La gastoj amuziĝas.
+  Translation: Die Gäste haben Spaß.
+  Alternative translations:
+  - Die Gäste amüsieren sich.
+Mini-dictionary:
+  Esperanto:
+  - invitas:
+    - lade ein
+    - lädt ein
+  - festo: Party, Fest
+  - danci: tanzen
+  - muziko: Musik
+  - naskiĝtago: Geburtstag
+  - kantas: singen, singt
+  - dancas: tanzen, tanzt
+  - bieron: Bier (Akkusativ)
+  - vinon: Wein (Akkusativ)
+  - Feliĉan: glücklichen (Akkusativ)
+  - naskiĝtagon: Geburtstag (Akkusativ)
+  - gastoj: Gäste
+  - amuziĝas: haben Spaß, amüsieren sich
+  - Bonvenon: willkommen
+  - por: für
+  - invito: Einladung
+  - kalkulon: Rechnung (Akkusativ)
+  - petas: bitte (mi petas = ich bitte)
+  - plezuro: Vergnügen (kun plezuro = gern)
+  Deutsch:
+  - Party: festo
+  - Musik: muziko
+  - tanzen: danci
+  - singen: kanti
+  - Bier: biero
+  - Wein: vino
+  - Gast: gasto
+  - einladen: inviti
+  - Spaß: amuzo
+  - Geburtstag: naskiĝtago
+  - lade: invitas
+  - meiner: mia
+  - Willst: volas
+  - Alles: ĉio
+  - Gäste: gastoj
+Gespräch:
+  Titel: Linas Geburtstag
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Bonvenon al mia festo!
+    Deutsch: Hallo, Tomaso! Willkommen auf meiner Party!
+  - Wer: Tomaso
+    Esperanto: Dankon por la invito! Feliĉan naskiĝtagon!
+    Deutsch: Danke für die Einladung! Alles Gute zum Geburtstag!
+    Falsche Antworten:
+    - La kalkulon, mi petas.
+    - Ne, dankon.
+  - Wer: Lina
+    Esperanto: Ĉu vi volas bieron aŭ vinon?
+    Deutsch: Willst du Bier oder Wein?
+  - Wer: Tomaso
+    Esperanto: Bieron, dankon.
+    Deutsch: Ein Bier, danke.
+  - Wer: Lina
+    Esperanto: La muziko estas bona. Ĉu vi volas danci?
+    Deutsch: Die Musik ist gut. Willst du tanzen?
+  - Wer: Tomaso
+    Esperanto: Jes, kun plezuro!
+    Deutsch: Ja, gern!
+    Falsche Antworten:
+    - Hodiaŭ estas mia naskiĝtago.
+    - Mi trinkas akvon.
+  - Wer: Lina
+    Esperanto: Ni amuziĝas!
+    Deutsch: Wir haben Spaß!

@@ -12,6 +12,7 @@ from librelingo_json_export.settings import DEFAULT_SETTINGS
 from .course import _get_course_data
 from .skills import _get_skill_data
 from . import voice
+from .verdastelo import wordlist
 
 logger = logging.getLogger("librelingo_json_export")
 
@@ -112,6 +113,10 @@ def export_course(export_path: str, course: Course, settings=DEFAULT_SETTINGS):
     voice.reset()
     _export_course_data(export_path, course, settings)
     _export_course_skills(export_path, course, settings)
+    # Woerter und Saetze je Lektion fuer Woerterbuch und Minispiele
+    _save_as_json_file(
+        wordlist(course), Path(export_path) / "wortliste.json", settings
+    )
     # Alle vorlesbaren Texte (ID -> Text) fuer scripts/sprache.py
     _save_as_json_file(
         voice.collected(), Path(export_path) / "voice.json", settings

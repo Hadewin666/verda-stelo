@@ -80,7 +80,6 @@ Phrases:
 Mini-dictionary:
   Esperanto:
   - nomo: Name
-  - loĝas: wohne, wohnt
   - Germanio: Deutschland
   - El: aus
   - lando: Land
@@ -91,9 +90,9 @@ Mini-dictionary:
   - ĝojas: freue mich (ĝoji = sich freuen)
   - koni: kennen
   - vin: dich, Sie (Akkusativ)
-  - Esperanto: Esperanto
   - facila: leicht, einfach
   - lingvo: Sprache
+  - Francio: Frankreich
   Deutsch:
   - Name: nomo
   - Land: lando
@@ -113,3 +112,36 @@ Mini-dictionary:
   - dich: vin
   - kennenzulernen: koni
   - leichte: facila
+Gespräch:
+  Titel: Kennenlernen
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Saluton! Mia nomo estas Tomaso.
+    Deutsch: Hallo! Mein Name ist Tomaso.
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Mi nomiĝas Lina. El kiu lando vi venas?
+    Deutsch: Hallo, Tomaso! Ich heiße Lina. Aus welchem Land kommst du?
+  - Wer: Tomaso
+    Esperanto: Mi venas el Germanio. Kaj vi?
+    Deutsch: Ich komme aus Deutschland. Und du?
+    Falsche Antworten:
+    - Mi laboras hejme.
+    - Kiel vi fartas?
+  - Wer: Lina
+    Esperanto: Mi venas el Francio, sed mi loĝas en Germanio.
+    Deutsch: Ich komme aus Frankreich, aber ich wohne in Deutschland.
+  - Wer: Tomaso
+    Esperanto: Kie vi laboras?
+    Deutsch: Wo arbeitest du?
+  - Wer: Lina
+    Esperanto: Mi laboras en lernejo. Mi estas instruistino.
+    Deutsch: Ich arbeite in einer Schule. Ich bin Lehrerin.
+    Falsche Antworten:
+    - Mi venas el Germanio.
+    - Ok kaj du estas dek.
+  - Wer: Tomaso
+    Esperanto: Mi ĝojas koni vin!
+    Deutsch: Freut mich, dich kennenzulernen!

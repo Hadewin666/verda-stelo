@@ -96,6 +96,14 @@ Mini-dictionary:
     - der
     - die
     - das
+  - via:
+    - dein
+    - deine
+    - Ihr
+  - amikino: Freundin
+  - Eva: Eva (Name)
+  - frato: Bruder
+  - nia: unser, unsere
   Deutsch:
   - ich: mi
   - du: vi
@@ -120,3 +128,33 @@ Mini-dictionary:
   - eine: (entfällt in Esperanto)
   - Bist: estas
   - Der: la
+Gespräch:
+  Titel: Wer bist du?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Saluton! Mi estas Tomaso.
+    Deutsch: Hallo! Ich bin Tomaso.
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Mi estas Lina.
+    Deutsch: Hallo, Tomaso! Ich bin Lina.
+    Falsche Antworten:
+    - Li estas knabo.
+    - Ne, dankon.
+  - Wer: Tomaso
+    Esperanto: Ĉu ŝi estas via amikino?
+    Deutsch: Ist sie deine Freundin?
+  - Wer: Lina
+    Esperanto: Jes, ŝi estas mia amikino Eva.
+    Deutsch: Ja, sie ist meine Freundin Eva.
+    Falsche Antworten:
+    - Jes, mi estas viro.
+    - Bonan nokton!
+  - Wer: Tomaso
+    Esperanto: Kaj la knabo? Ĉu li estas via frato?
+    Deutsch: Und der Junge? Ist er dein Bruder?
+  - Wer: Lina
+    Esperanto: Ne, li estas nia amiko.
+    Deutsch: Nein, er ist unser Freund.

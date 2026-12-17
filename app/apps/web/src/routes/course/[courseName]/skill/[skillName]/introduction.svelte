@@ -69,6 +69,11 @@
         >Zurück zur Übersicht</Button
       >
       <Button
+        style="secondary"
+        href={`course/${courseName}/skill/${practiceHref}/gespraech`}
+        >💬 Gespräch</Button
+      >
+      <Button
         style="primary"
         href={`course/${courseName}/skill/${practiceHref}`}
         >Jetzt üben</Button

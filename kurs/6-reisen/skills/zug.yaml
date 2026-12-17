@@ -1,0 +1,184 @@
+Skill:
+  Name: Zug
+  Id: 22
+  Thumbnails:
+  - 🚆
+  - 🚉
+  - 🕒
+New words:
+- Word: trajno
+  Translation: Zug
+  Images:
+  - 🚆
+  - 🚆
+  - 🚆
+- Word: kajo
+  Translation: Bahnsteig
+  Also accepted:
+  - Gleis
+  Images:
+  - 🚉
+  - 🚉
+  - 🚉
+- Word: horaro
+  Translation: Fahrplan
+  Images:
+  - 🕒
+  - 🕒
+  - 🕒
+- Word: veturi
+  Translation: fahren
+  Images:
+  - 🛤️
+  - 🛤️
+  - 🛤️
+- Word: aĉeti
+  Translation: kaufen
+  Images:
+  - 🛒
+  - 🛒
+  - 🛒
+- Word: vagono
+  Translation: Wagen
+  Also accepted:
+  - Waggon
+  Images:
+  - 🚃
+  - 🚃
+  - 🚃
+- Word: ŝanĝi
+  Translation: wechseln
+  Also accepted:
+  - ändern
+  - umsteigen
+  Images:
+  - 🔄
+  - 🔄
+  - 🔄
+- Word: foriri
+  Translation: abfahren
+  Also accepted:
+  - weggehen
+  Images:
+  - 🏃
+  - 🏃
+  - 🏃
+- Word: revenbileto
+  Translation: Rückfahrkarte
+  Images:
+  - 🎟️
+  - 🎟️
+  - 🎟️
+- Word: sekva
+  Translation: nächste
+  Also accepted:
+  - nächster
+  - folgende
+  Images:
+  - ⏭️
+  - ⏭️
+  - ⏭️
+Phrases:
+- Phrase: Mi volas aĉeti bileton al Berlino.
+  Translation: Ich will eine Fahrkarte nach Berlin kaufen.
+  Alternative translations:
+  - Ich möchte eine Fahrkarte nach Berlin kaufen.
+  - Ich will ein Ticket nach Berlin kaufen.
+  - Ich möchte ein Ticket nach Berlin kaufen.
+- Phrase: De kiu kajo foriras la trajno?
+  Translation: Von welchem Gleis fährt der Zug ab?
+  Alternative translations:
+  - Von welchem Bahnsteig fährt der Zug ab?
+- Phrase: La trajno malfruas.
+  Translation: Der Zug hat Verspätung.
+  Alternative translations:
+  - Der Zug ist verspätet.
+- Phrase: Ĉu mi devas ŝanĝi trajnon?
+  Translation: Muss ich umsteigen?
+- Phrase: Unu revenbileton, mi petas.
+  Translation: Eine Rückfahrkarte, bitte.
+- Phrase: Ĉu tiu loko estas libera?
+  Translation: Ist dieser Platz frei?
+  Alternative translations:
+  - Ist der Platz frei?
+- Phrase: La trajno veturas rapide.
+  Translation: Der Zug fährt schnell.
+- Phrase: Kiam foriras la sekva trajno?
+  Translation: Wann fährt der nächste Zug ab?
+  Alternative translations:
+  - Wann fährt der nächste Zug?
+Mini-dictionary:
+  Esperanto:
+  - aĉeti: kaufen
+  - bileton: Ticket, Fahrkarte (Akkusativ)
+  - kajo: Bahnsteig, Gleis
+  - foriras: fährt ab
+  - trajno: Zug
+  - malfruas: hat Verspätung
+  - ŝanĝi: wechseln
+  - trajnon: Zug (Akkusativ)
+  - revenbileton: Rückfahrkarte (Akkusativ)
+  - tiu: dieser, diese, dieses
+  - loko: Platz, Ort
+  - veturas: fährt
+  - sekva: nächste
+  - Hamburgo: Hamburg
+  - simplan: einfach (Akkusativ)
+  - Tridek: dreißig
+  - rekte: geradeaus, direkt
+  Deutsch:
+  - Zug: trajno
+  - Bahnsteig: kajo
+  - Fahrplan: horaro
+  - fahren: veturi
+  - kaufen: aĉeti
+  - Wagen: vagono
+  - wechseln: ŝanĝi
+  - abfahren: foriri
+  - Rückfahrkarte: revenbileto
+  - nächste: sekva
+  - Fahrkarte: bileto
+  - Berlin: Berlino
+  - Von: de
+  - Gleis: kajo
+  - fährt: veturas
+  - ab: for
+  - Verspätung: malfruo
+  - umsteigen: ŝanĝi trajnon
+  - dieser: tiu
+  - Platz:
+    - loko
+    - placo
+Gespräch:
+  Titel: Am Fahrkartenschalter
+  Personen:
+    Lina: 1
+    Kasisto: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Unu bileton al Hamburgo, mi petas.
+    Deutsch: Eine Fahrkarte nach Hamburg, bitte.
+  - Wer: Kasisto
+    Esperanto: Ĉu simplan bileton aŭ revenbileton?
+    Deutsch: Eine einfache Fahrkarte oder eine Rückfahrkarte?
+  - Wer: Lina
+    Esperanto: Revenbileton, mi petas.
+    Deutsch: Eine Rückfahrkarte, bitte.
+    Falsche Antworten:
+    - La trajno veturas rapide.
+    - Bonan apetiton!
+  - Wer: Kasisto
+    Esperanto: Tridek eŭroj. La trajno foriras de kajo kvin.
+    Deutsch: Dreißig Euro. Der Zug fährt von Gleis fünf ab.
+  - Wer: Lina
+    Esperanto: Ĉu mi devas ŝanĝi trajnon?
+    Deutsch: Muss ich umsteigen?
+    Falsche Antworten:
+    - Mi ŝatas danci.
+    - La kuko estas bongusta!
+  - Wer: Kasisto
+    Esperanto: Ne, la trajno veturas rekte.
+    Deutsch: Nein, der Zug fährt direkt.
+  - Wer: Lina
+    Esperanto: Dankon!
+    Deutsch: Danke!

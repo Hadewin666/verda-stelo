@@ -437,3 +437,190 @@ Viele Ländernamen enden auf **-io**: *German**io***, *Franc**io***, *Ital**io**
 
 **Bonan ŝancon!** (Viel Glück!)
 """
+
+INTROS["party"] = """
+# Party 🎉
+
+Zeit zum Feiern! Hier lernst du, wie man einlädt, anstößt und tanzt.
+
+## Glückwünsche stehen im Akkusativ
+
+Wie bei *bonan tagon* steckt ein „Ich wünsche dir …“ dahinter, deshalb das **-n**:
+
+* *Feliĉan naskiĝtagon!* = Alles Gute zum Geburtstag!
+* *Bonan amuziĝon!* = Viel Spaß!
+* *Bonan apetiton!* = Guten Appetit!
+
+## -iĝ-: etwas passiert mit einem selbst
+
+* *amuzi* = unterhalten → *amuz**iĝ**i* = sich amüsieren, Spaß haben
+* *naski* = gebären → *nask**iĝ**i* = geboren werden → *naskiĝtago* = Geburtstag
+
+## al = zu, nach
+
+*Mi invitas vin **al** mia festo.* = Ich lade dich **zu** meiner Party ein.
+
+## Nützlich
+
+* *Kun plezuro!* = Gern! (wörtlich: mit Vergnügen)
+* *Je via sano!* = Prost! (auf deine Gesundheit)
+"""
+
+INTROS["restaurant-und-cafe"] = """
+# Restaurant und Café 🍽️
+
+## Höflich bestellen
+
+* *…, mi petas.* = …, bitte. (wörtlich: ich bitte)
+* *Mi ŝatus …* = Ich hätte gern … / Ich würde gern …
+
+Was man bestellt, steht im **Akkusativ**, denn eigentlich heißt es „Ich bitte um **einen** Kaffee“:
+
+* *Kafo**n**, mi petas.* = Einen Kaffee, bitte.
+* *La kalkulo**n**, mi petas.* = Die Rechnung, bitte.
+
+## Mehrzahl im Akkusativ: -ojn
+
+*unu kafo**n** kaj du teo**jn*** = einen Kaffee und zwei Tee
+
+## Wortbildung
+
+* *gusto* = Geschmack → *bon**gust**a* = lecker
+* *glacio* = Eis (gefroren) → *glaci**aĵ**o* = Speiseeis (-aĵ- = etwas Konkretes daraus)
+"""
+
+INTROS["flirten-und-verabredung"] = """
+# Flirten und Verabredung 💘
+
+## Mein und dein
+
+* *mia* = mein, *via* = dein / Ihr, *lia* = sein, *ŝia* = ihr
+* *Via rideto estas ĉarma.* = Dein Lächeln ist bezaubernd.
+
+## -et-: die Verkleinerung
+
+* *ridi* = lachen → *rid**et**i* = lächeln → *rideto* = Lächeln
+
+## ami oder ŝati?
+
+* *Mi ŝatas vin.* = Ich mag dich.
+* *Mi amas vin.* = Ich liebe dich.
+
+## Sich treffen
+
+* *renkonti* = jemanden treffen: *Mi volas renkonti vin.*
+* *renkont**iĝ**i* = sich treffen: *Ĉu ni renkontiĝos morgaŭ?* = Treffen wir uns morgen?
+
+## Darf ich?
+
+*Ĉu mi rajtas …?* = Darf ich …? (*rajti* = dürfen)
+"""
+
+INTROS["freizeit"] = """
+# Freizeit ⚽
+
+## Mit wem, womit?
+
+* *kun* = mit (zusammen mit): *kun amikoj* = mit Freunden
+* *per* = mit (als Mittel): *per biciklo* = mit dem Fahrrad
+
+## Zeitangaben
+
+* *dum la semajnfino* = am Wochenende (während des Wochenendes)
+* *ĉiun tagon* = jeden Tag – Zeitangaben ohne Präposition stehen im **Akkusativ**
+
+## kio → kion
+
+Fragt man nach dem Objekt, bekommt auch das Fragewort ein **-n**:
+*Kion vi faras?* = Was machst du?
+"""
+
+INTROS["flug"] = """
+# Flug ✈️
+
+## Vergangenheit auf -is
+
+* *perdi* = verlieren → *Mi perd**is** mian valizon.* = Ich habe meinen Koffer verloren.
+
+## Uhrzeiten
+
+Uhrzeiten sind Ordnungszahlen mit **-a**: *la oka* = acht Uhr (die achte Stunde).
+*je la oka* = um acht Uhr.
+
+## jen = hier ist, da ist
+
+*Jen mia pasporto.* = Hier ist mein Pass.
+
+## tro = zu (sehr)
+
+*Mia valizo estas **tro** peza.* = Mein Koffer ist **zu** schwer.
+
+## Länder auf -io
+
+*Germanio, Italio, Francio, Hispanio* …
+"""
+
+INTROS["zug"] = """
+# Zug 🚆
+
+## Verben aus Wörtern
+
+* *malfrua* = verspätet → *malfrui* = sich verspäten: *La trajno malfruas.* = Der Zug hat Verspätung.
+
+## for- = weg
+
+* *iri* = gehen → ***for**iri* = weggehen, abfahren
+* *veni* = kommen → *reveni* = zurückkommen → *revenbileto* = Rückfahrkarte
+
+## tiu = dieser, jener
+
+*Ĉu tiu loko estas libera?* = Ist dieser Platz frei?
+Die Reihe kennst du schon: *kiu* = welcher, *tiu* = dieser.
+
+## Umsteigen
+
+*ŝanĝi trajnon* = den Zug wechseln, also umsteigen.
+"""
+
+INTROS["hotel"] = """
+# Hotel 🏨
+
+## Adjektive im Akkusativ
+
+Das Adjektiv bekommt wie das Substantiv ein **-n**:
+*Ĉu vi havas libera**n** ĉambro**n**?* = Haben Sie ein freies Zimmer?
+
+## por = für
+
+*por du noktoj* = für zwei Nächte
+
+## Wortbildung
+
+* *mateno* = Morgen + *manĝo* = Essen → *matenmanĝo* = Frühstück
+* *akcepti* = empfangen + *-ej-* (Ort) → *akceptejo* = Rezeption
+
+## Wenn etwas nicht geht
+
+*La ŝlosilo ne funkcias.* = Der Schlüssel funktioniert nicht.
+"""
+
+INTROS["wegfragen"] = """
+# Nach dem Weg fragen 🗺️
+
+## Befehlsform auf -u
+
+* *iri* → ***Iru** rekte!* = Geh geradeaus!
+* *turni* → ***Turnu** dekstren!* = Bieg rechts ab!
+* *pardoni* → ***Pardonu**!* = Entschuldigung!
+
+## Ort oder Richtung?
+
+* *dekstre* = rechts (wo?) – *La hotelo estas dekstre.*
+* *dekstre**n*** = nach rechts (wohin?) – *Turnu dekstren.*
+
+Das **-n** zeigt die Richtung an, genauso bei *maldekstren*, *hejmen* (nach Hause) und *kien?* (wohin?).
+
+## mal- = das Gegenteil
+
+*dekstre* (rechts) → ***mal**dekstre* (links), *proksime* (nah) → ***mal**proksime* (weit weg)
+"""

@@ -88,7 +88,6 @@ Phrases:
   Translation: Dreiundzwanzig
 Mini-dictionary:
   Esperanto:
-  - du: zwei
   - katojn: Katzen (Akkusativ)
   - Tri: drei
   - hundoj: Hunde
@@ -101,6 +100,15 @@ Mini-dictionary:
   - tagoj: Tage
   - birdoj: Vögel
   - Dudek: zwanzig
+  - Kiom: wie viel
+  - da: '(bei Mengenangaben: kiom da = wie viel)'
+  - katoj: Katzen
+  - hundon: Hund (Akkusativ)
+  - Nur: nur
+  - patrino: Mutter
+  - multe: viel
+  - birdojn: Vögel (Akkusativ)
+  - ve: weh (ho ve = oh je)
   Deutsch:
   - eins: unu
   - zwei: du
@@ -118,3 +126,33 @@ Mini-dictionary:
   - Elf: dek unu
   - Vögel: birdoj
   - Dreiundzwanzig: dudek tri
+Gespräch:
+  Titel: Wie viele Katzen?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kiom da katoj vi havas?
+    Deutsch: Wie viele Katzen hast du?
+  - Wer: Tomaso
+    Esperanto: Mi havas du katojn kaj unu hundon.
+    Deutsch: Ich habe zwei Katzen und einen Hund.
+    Falsche Antworten:
+    - Ok kaj du estas dek.
+    - Jes, dankon.
+  - Wer: Lina
+    Esperanto: Nur du? Mia patrino havas kvin katojn!
+    Deutsch: Nur zwei? Meine Mutter hat fünf Katzen!
+  - Wer: Tomaso
+    Esperanto: Kvin? Tio estas multe!
+    Deutsch: Fünf? Das ist viel!
+  - Wer: Lina
+    Esperanto: Kaj sep birdojn.
+    Deutsch: Und sieben Vögel.
+  - Wer: Tomaso
+    Esperanto: Sep birdoj kaj kvin katoj? Ho ve!
+    Deutsch: Sieben Vögel und fünf Katzen? Oh je!
+    Falsche Antworten:
+    - Mi havas kvin librojn.
+    - Bonan tagon!

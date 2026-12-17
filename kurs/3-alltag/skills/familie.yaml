@@ -76,9 +76,7 @@ Phrases:
 Mini-dictionary:
   Esperanto:
   - patro: Vater
-  - patrino: Mutter
   - gepatroj: Eltern
-  - infanojn: Kinder (Akkusativ)
   - fraton: Bruder (Akkusativ)
   - fratinojn: Schwestern (Akkusativ)
   - edzino: Ehefrau
@@ -87,8 +85,17 @@ Mini-dictionary:
   - Lia: sein, seine
   - filino: Tochter
   - katon: Katze (Akkusativ)
-  - Nia: unser, unsere
   - familio: Familie
+  - gefratojn: Geschwister (Akkusativ)
+  - viaj: deine (Mehrzahl)
+  - loĝas: wohne, wohnt
+  - en: in
+  - Berlino: Berlin
+  - ĉe:
+    - bei
+    - an
+  - edzo: Ehemann
+  - hejme: zu Hause
   Deutsch:
   - Vater: patro
   - Mutter: patrino
@@ -107,3 +114,36 @@ Mini-dictionary:
   - Seine: lia
   - Unsere: nia
   - Familie: familio
+Gespräch:
+  Titel: Familie
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Ĉu vi havas gefratojn?
+    Deutsch: Hast du Geschwister?
+  - Wer: Tomaso
+    Esperanto: Jes, mi havas unu fraton kaj du fratinojn.
+    Deutsch: Ja, ich habe einen Bruder und zwei Schwestern.
+    Falsche Antworten:
+    - Mia edzino estas tre bela.
+    - Ne, ĝi estas kato.
+  - Wer: Lina
+    Esperanto: Granda familio! Kaj viaj gepatroj?
+    Deutsch: Große Familie! Und deine Eltern?
+  - Wer: Tomaso
+    Esperanto: Ili loĝas en Berlino.
+    Deutsch: Sie wohnen in Berlin.
+  - Wer: Lina
+    Esperanto: Mia patrino loĝas ĉe mia filino.
+    Deutsch: Meine Mutter wohnt bei meiner Tochter.
+  - Wer: Tomaso
+    Esperanto: Kaj via edzo?
+    Deutsch: Und dein Mann?
+  - Wer: Lina
+    Esperanto: Li estas hejme kun la hundo.
+    Deutsch: Er ist mit dem Hund zu Hause.
+    Falsche Antworten:
+    - Mi havas du fratinojn.
+    - Dankon, ĝis revido!

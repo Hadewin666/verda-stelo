@@ -3,9 +3,12 @@
   import hotkeys from "hotkeys-js"
   import Option from "../components/Option.svelte"
   import { speak } from "../media/sound"
+  import { isQuizMode } from "../quizContext"
   export let options
   export let selectedOption
   export let disabled
+  // Im Quiz liest das Antippen nicht vor
+  const quiz = isQuizMode()
 
   onMount(() => {
       hotkeys.unbind("1,2,3")
@@ -23,7 +26,7 @@
     <label
       for="{i.toString()}"
       class:fake="{fake && true}"
-      on:click="{(event) => event.target.tagName !== 'INPUT' && speak(audio)}"
+      on:click="{(event) => !quiz && event.target.tagName !== 'INPUT' && speak(audio)}"
     >
       <input
         type="radio"

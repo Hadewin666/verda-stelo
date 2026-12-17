@@ -1,0 +1,190 @@
+Skill:
+  Name: Flug
+  Id: 21
+  Thumbnails:
+  - 🛫
+  - ✈️
+  - 🛩️
+New words:
+- Word: flughaveno
+  Translation: Flughafen
+  Images:
+  - 🛫
+  - 🛫
+  - 🛫
+- Word: aviadilo
+  Translation: Flugzeug
+  Images:
+  - ✈️
+  - ✈️
+  - ✈️
+- Word: flugi
+  Translation: fliegen
+  Images:
+  - 🛩️
+  - 🛩️
+  - 🛩️
+- Word: bileto
+  Translation: Ticket
+  Also accepted:
+  - Fahrkarte
+  - Karte
+  - Flugschein
+  Images:
+  - 🎫
+  - 🎫
+  - 🎫
+- Word: pasporto
+  Translation: Reisepass
+  Also accepted:
+  - Pass
+  Images:
+  - 🛂
+  - 🛂
+  - 🛂
+- Word: valizo
+  Translation: Koffer
+  Images:
+  - 🧳
+  - 🧳
+  - 🧳
+- Word: pordego
+  Translation: Gate
+  Also accepted:
+  - Flugsteig
+  - Tor
+  Images:
+  - 🚪
+  - 🚪
+  - 🚪
+- Word: alveni
+  Translation: ankommen
+  Images:
+  - 🛬
+  - 🛬
+  - 🛬
+- Word: sidloko
+  Translation: Sitzplatz
+  Also accepted:
+  - Platz
+  Images:
+  - 💺
+  - 💺
+  - 💺
+- Word: malfrua
+  Translation: verspätet
+  Also accepted:
+  - spät
+  Images:
+  - ⏰
+  - ⏰
+  - ⏰
+Phrases:
+- Phrase: Mia flugo estas malfrua.
+  Translation: Mein Flug ist verspätet.
+  Alternative translations:
+  - Mein Flug hat Verspätung.
+- Phrase: Kie estas la pordego?
+  Translation: Wo ist das Gate?
+  Alternative translations:
+  - Wo ist der Flugsteig?
+- Phrase: Jen mia pasporto kaj mia bileto.
+  Translation: Hier sind mein Pass und mein Ticket.
+  Alternative translations:
+  - Hier ist mein Pass und mein Ticket.
+  - Hier sind mein Reisepass und mein Ticket.
+- Phrase: La aviadilo alvenas je la oka.
+  Translation: Das Flugzeug kommt um acht an.
+  Alternative translations:
+  - Das Flugzeug kommt um acht Uhr an.
+- Phrase: Mia valizo estas tro peza.
+  Translation: Mein Koffer ist zu schwer.
+- Phrase: Ĉu mi povas havi fenestran sidlokon?
+  Translation: Kann ich einen Fensterplatz haben?
+  Alternative translations:
+  - Kann ich einen Platz am Fenster haben?
+- Phrase: Ni flugas al Italio.
+  Translation: Wir fliegen nach Italien.
+- Phrase: Mi perdis mian valizon.
+  Translation: Ich habe meinen Koffer verloren.
+Mini-dictionary:
+  Esperanto:
+  - flugo: Flug
+  - malfrua: verspätet
+  - pordego: Gate, Tor
+  - pasporto: Reisepass
+  - bileto: Ticket, Fahrkarte
+  - aviadilo: Flugzeug
+  - alvenas: kommt an
+  - je: um (Uhrzeit)
+  - oka: achte (je la oka = um acht Uhr)
+  - valizo: Koffer
+  - tro: zu (zu viel)
+  - peza: schwer
+  - havi: haben
+  - fenestran: Fenster- (Akkusativ)
+  - sidlokon: Sitzplatz (Akkusativ)
+  - flugas: fliegen, fliegt
+  - Italio: Italien
+  - perdis: verlor, habe verloren
+  - valizon: Koffer (Akkusativ)
+  - Vian: deinen, Ihren (Akkusativ)
+  - pasporton: Reisepass (Akkusativ)
+  - numero: Nummer
+  - flugon: Flug (Akkusativ)
+  Deutsch:
+  - Flughafen: flughaveno
+  - Flugzeug: aviadilo
+  - fliegen: flugi
+  - Ticket: bileto
+  - Reisepass: pasporto
+  - Koffer: valizo
+  - Gate: pordego
+  - ankommen: alveni
+  - Sitzplatz: sidloko
+  - verspätet: malfrua
+  - Flug: flugo
+  - Hier: jen
+  - Pass: pasporto
+  - kommt: venas
+  - um: je
+  - an: ĉe
+  - schwer: peza
+  - Fensterplatz: fenestra sidloko
+  - nach: al
+  - Italien: Italio
+  - meinen: mian
+  - verloren: perdis
+Gespräch:
+  Titel: Am Flughafen
+  Personen:
+    Oficistino: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Oficistino
+    Esperanto: Bonan matenon! Vian pasporton, mi petas.
+    Deutsch: Guten Morgen! Ihren Pass, bitte.
+  - Wer: Tomaso
+    Esperanto: Jen mia pasporto kaj mia bileto.
+    Deutsch: Hier sind mein Pass und mein Ticket.
+    Falsche Antworten:
+    - Ni amuziĝas!
+    - La kalkulon, mi petas.
+  - Wer: Oficistino
+    Esperanto: Ĉu vi havas valizon?
+    Deutsch: Haben Sie einen Koffer?
+  - Wer: Tomaso
+    Esperanto: Jes, unu valizon.
+    Deutsch: Ja, einen Koffer.
+  - Wer: Oficistino
+    Esperanto: Ĉu vi volas fenestran sidlokon?
+    Deutsch: Möchten Sie einen Fensterplatz?
+  - Wer: Tomaso
+    Esperanto: Jes, mi petas!
+    Deutsch: Ja, bitte!
+    Falsche Antworten:
+    - Mi perdis mian valizon.
+    - Feliĉan naskiĝtagon!
+  - Wer: Oficistino
+    Esperanto: Via pordego estas numero dek du. Bonan flugon!
+    Deutsch: Ihr Gate ist Nummer zwölf. Guten Flug!

@@ -1,0 +1,7 @@
+Module:
+  Name: Reisen
+Skills:
+- flug.yaml
+- zug.yaml
+- hotel.yaml
+- wegfragen.yaml

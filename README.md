@@ -3,12 +3,16 @@
 Eine freie, Duolingo-artige Lern-App für Esperanto, für **Deutschsprachige**.
 Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als **Web-App** auf dem eigenen Server (z. B. Raspberry Pi mit Docker).
 
-* **Kurs „Esperanto für Deutschsprachige“**: 4 Module, 16 Lektionen, 137 Wörter, 122 Sätze, Grammatik-Erklärungen auf Deutsch
+* **Kurs „Esperanto für Deutschsprachige“**: 6 Module, 24 Lektionen, über 210 Wörter und 180 Sätze, Grammatik-Erklärungen auf Deutsch
+* **Gespräche**: zu jeder Lektion ein kurzes Wechselgespräch zum Mitlesen und Anhören (zwei Stimmen), dazu Aufgaben „Was sagt Lina?“
 * **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
+* **Lektions-Quiz**: 10 Fragen ohne Hilfen, 1 bis 3 Sterne als Anreiz, alte Lektionen zu wiederholen
+* **Minispiele**: Galgenmännchen, Wortsalat, Memory und 60-Sekunden-Rennen mit den Wörtern aus deinen Lektionen
+* **Wörterbuch und Statistik**: das Wörterbuch füllt sich Lektion für Lektion, die Statistik zeigt Übungstage, Trefferquote und die schwierigsten Wörter
 * **Abwechslung**: je Lektion bis zu 15 Aufgaben mit vielen verschiedenen Wörtern, dasselbe Wort nie direkt hintereinander, dazu Wiederholungen aus früheren Lektionen
 * **Zuhören**: Bildkarten, Sätze und Wortbausteine werden beim Antippen vorgelesen, nach dem Prüfen auch die Lösung
 * **Einstellungen**: Ton aus (dann ohne Höraufgaben), Sonderzeichen-Leiste aus für eigene Esperanto-Tastaturen, Hell- und Dunkelmodus
-* **Vulpo**: das Maskottchen lobt, tröstet, meldet Fortschritte, gibt Tipps und stellt ein Wort des Tages vor
+* **Vulpo**: das Maskottchen lobt, tröstet, meldet Fortschritte, gibt Tipps und stellt ein Wort des Tages vor (auch per Tipp auf den Stern oben links)
 * **Dranbleiben**: Tagesziel, Serie 🔥, Tagesaufgabe, Wiederholung in wachsenden Abständen, tägliche Erinnerung (Android-App)
 * **Frei**: kein Konto, kein Tracking, keine Werbung. Software AGPL-3.0, Kurs CC BY-SA 4.0
 
@@ -60,13 +64,13 @@ Für die Installation als Handy-App (PWA) wird HTTPS gebraucht, zum Beispiel üb
 
 ## Kurs bearbeiten
 
-Wörter, Sätze und Emojis stehen kompakt in `kurs-werkzeug/course_data.py`, die Grammatik-Texte in `intros.py`:
+Wörter, Sätze und Emojis stehen kompakt in `kurs-werkzeug/course_data.py`, die Grammatik-Texte in `intros.py`, die Wechselgespräche in `gespraeche.py`:
 
 ```bash
 cd kurs-werkzeug && pip install pyyaml && python3 build_course.py ../kurs
 ```
 
-Das Werkzeug prüft, ob jedes Wort aus den Sätzen im Mini-Wörterbuch steht. Jede Lektion hat eine feste `id`, an der der Lernfortschritt hängt. Neue Lektionen bekommen deshalb immer eine neue Nummer.
+Das Werkzeug prüft, ob jedes Wort aus den Sätzen und Gesprächen im Mini-Wörterbuch steht. Jede Lektion hat eine feste `id`, an der der Lernfortschritt hängt. Neue Lektionen bekommen deshalb immer eine neue Nummer.
 
 ### Sprachausgabe
 
@@ -74,6 +78,7 @@ Die Sprachdateien liegen fertig in `kurs/sprache/` (eine MP3 pro Wort oder Satz,
 
 * Nach einer Kursänderung erzeugt der GitHub-Workflow **Sprachausgabe** die fehlenden Dateien mit RHVoice und committet sie. Danach `git pull`, **bevor** du eine neue Version taggst.
 * Lokal geht es auch, mit den Paketen `rhvoice`, `rhvoice-esperanto` und `ffmpeg`: `app/scripts/sprache.py erzeugen <voice.json> kurs/sprache kurs/aufnahmen`.
+* In den Gesprächen spricht eine zweite, tiefere Stimme (Spomenka mit 65 % Tonhöhe) die männlichen Rollen.
 * **Eigene Aufnahmen** in `kurs/aufnahmen/` ersetzen die Computerstimme. Am bequemsten mit dem **Aufnahme-Studio**: `python3 app/scripts/aufnahme-studio.py` startet eine Seite für Handy oder PC, die Text für Text durch den Kurs führt. Details in [kurs/aufnahmen/LIESMICH.md](kurs/aufnahmen/LIESMICH.md).
 
 Korrekturen und neue Lektionen gerne als Issue oder Pull Request, Hilfe aus der Esperanto-Community ist sehr willkommen! 💚

@@ -6,6 +6,7 @@
   import Logo from "lluis/Logo.svelte"
   import { daily, getStreak, getToday } from "../daily"
   import SettingsDialog from "./SettingsDialog.svelte"
+  import { requestWordOfTheDay } from "../wotd"
 
   // Werden von aelteren Seiten noch uebergeben, hier aber nicht mehr gebraucht
   export let hasAuth = false
@@ -19,12 +20,22 @@
 
   let showSettings = false
 
+  // Auf der Kursuebersicht zeigt der Stern oben links das Wort des Tages
+  const onLogoClick = (event) => {
+    const path = ($page && $page.path) || ""
+    if (/^\/course\/[^/]+\/?$/.test(path)) {
+      event.preventDefault()
+      requestWordOfTheDay()
+    }
+  }
+
   $: streak = getStreak($daily)
   $: done = getToday($daily) >= $daily.goal
 </script>
 
 <NavBar>
-  <div slot="left">
+  <!-- svelte-ignore a11y-click-events-have-key-events -->
+  <div slot="left" on:click|capture={onLogoClick} data-test="navbar logo">
     <Logo src="/images/esperanto-logo.svg" alt="Verda Stelo" link={homepageLink} />
   </div>
 

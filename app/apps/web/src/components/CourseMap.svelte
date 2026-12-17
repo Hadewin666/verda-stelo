@@ -5,6 +5,7 @@
   import getSkillStats from "../db/skill/getSkillStats"
   import Picture from "./Picture.svelte"
   import isBrowser from "../utils/isBrowser"
+  import { quizStars } from "../quiz"
 
   export let modules = []
   export let courseName
@@ -52,6 +53,10 @@
 
   const finishedCount = (module, allStats) =>
     module.skills.filter((skill) => ["done", "due"].includes(statusOf(skill, allStats))).length
+
+  const starsOf = (skill, state) => (state[skill.id] && state[skill.id].best) || 0
+  const moduleStars = (module, state) =>
+    module.skills.reduce((sum, skill) => sum + starsOf(skill, state), 0)
 
   // Standard: das Modul mit der naechsten offenen Lektion ist aufgeklappt
   const currentModuleIndex = (allStats) => {
@@ -101,6 +106,9 @@
         on:click={() => toggle(module, index)}
       >
         <span class="module-title">{module.title}</span>
+        {#if moduleStars(module, $quizStars) > 0}
+          <span class="module-stars" title="Quiz-Sterne">★ {moduleStars(module, $quizStars)}</span>
+        {/if}
         <span class="module-count"
           >{finishedCount(module, stats)}/{module.skills.length}</span
         >
@@ -141,14 +149,28 @@
                 </div>
                 <span class="go" aria-hidden="true">›</span>
               </a>
-              {#if skill.introduction}
+              <div class="extras">
+                {#if skill.introduction}
+                  <a class="pill" href={introHref(skill)} aria-label={`Erklärung zu ${skill.title}`}
+                    >📖 Erklärung</a
+                  >
+                {/if}
+                {#if skill.dialogue}
+                  <a class="pill" href={`${practiceHref(skill)}/gespraech`} data-test="dialogue link"
+                    >💬 Gespräch</a
+                  >
+                {/if}
                 <a
-                  class="intro"
-                  href={introHref(skill)}
-                  title="Erklärung lesen"
-                  aria-label={`Erklärung zu ${skill.title}`}>📖</a
+                  class="pill quiz"
+                  href={`${practiceHref(skill)}/quiz`}
+                  data-test="quiz link"
+                  aria-label={`Quiz zu ${skill.title}, ${starsOf(skill, $quizStars)} von 3 Sternen`}
+                  >Quiz <span class="stars"
+                    >{#each [1, 2, 3] as n}<span class:on={n <= starsOf(skill, $quizStars)}>★</span
+                      >{/each}</span
+                  ></a
                 >
-              {/if}
+              </div>
             </li>
           {/each}
       </ul>
@@ -209,13 +231,55 @@
     margin: 0;
     padding: 0 8px 8px;
   }
+  .module-stars {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--vs-star);
+  }
   .skill {
     display: flex;
-    align-items: center;
+    flex-direction: column;
     border-top: 1px solid var(--vs-border);
+    padding-bottom: 8px;
+  }
+  .extras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0 8px 0 10px;
+  }
+  @media (min-width: 480px) {
+    .extras {
+      padding-left: 68px;
+    }
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    border-radius: 99px;
+    background: var(--vs-surface-2);
+    color: var(--vs-text);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .pill:hover,
+  .pill:active {
+    background: var(--vs-primary-soft);
+    color: var(--vs-text);
+  }
+  .pill .stars {
+    letter-spacing: 1px;
+    color: var(--vs-surface-3);
+  }
+  .pill .stars .on {
+    color: var(--vs-star);
   }
   .skill-main {
-    flex: 1;
+    width: 100%;
     min-width: 0;
     display: flex;
     align-items: center;
@@ -296,22 +360,6 @@
     flex: none;
     font-size: 1.4rem;
     color: var(--vs-text-muted);
-  }
-  .intro {
-    flex: none;
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    text-decoration: none;
-    font-size: 1.1rem;
-    margin-right: 2px;
-  }
-  .intro:hover,
-  .intro:active {
-    background: var(--vs-surface-2);
   }
   .done .title {
     color: var(--vs-text-muted);

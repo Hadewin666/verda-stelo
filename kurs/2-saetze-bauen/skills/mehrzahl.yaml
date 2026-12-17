@@ -64,7 +64,6 @@ Mini-dictionary:
   - pomojn: Äpfel (Akkusativ Mehrzahl)
   - Ili: sie (Mehrzahl)
   - miaj: meine (Mehrzahl)
-  - amikoj: Freunde
   - havas:
     - habe
     - hat
@@ -80,6 +79,10 @@ Mini-dictionary:
   - Ni: wir
   - grandajn: groß (Akkusativ Mehrzahl)
   - arbojn: Bäume (Akkusativ)
+  - infanojn: Kinder (Akkusativ)
+  - du: zwei
+  - florojn: Blumen (Akkusativ)
+  - Bonaj: gut (Mehrzahl)
   Deutsch:
   - Buch: libro
   - Blume: floro
@@ -102,3 +105,33 @@ Mini-dictionary:
   - Hunde: hundoj
   - große: granda / grandaj
   - Bäume: arboj
+Gespräch:
+  Titel: Kinder und Bücher
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Ĉu vi havas infanojn?
+    Deutsch: Hast du Kinder?
+  - Wer: Lina
+    Esperanto: Jes, mi havas du infanojn.
+    Deutsch: Ja, ich habe zwei Kinder.
+    Falsche Antworten:
+    - La floroj estas belaj.
+    - Ne, ĝi estas bovino.
+  - Wer: Tomaso
+    Esperanto: Ĉu ili ŝatas librojn?
+    Deutsch: Mögen sie Bücher?
+  - Wer: Lina
+    Esperanto: Jes! Ili havas multajn librojn.
+    Deutsch: Ja! Sie haben viele Bücher.
+    Falsche Antworten:
+    - Ne, mi trinkas teon.
+    - Saluton, amiko!
+  - Wer: Tomaso
+    Esperanto: Miaj infanoj ŝatas arbojn kaj florojn.
+    Deutsch: Meine Kinder mögen Bäume und Blumen.
+  - Wer: Lina
+    Esperanto: Bonaj infanoj!
+    Deutsch: Gute Kinder!

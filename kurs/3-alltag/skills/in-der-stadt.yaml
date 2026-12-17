@@ -77,8 +77,6 @@ Mini-dictionary:
   - al: zu, nach
   - lernejo: Schule
   - vendejo: Laden
-  - en: in
-  - urbo: Stadt
   - stacidomo: Bahnhof
   - restoracio: Restaurant
   - strato: Straße
@@ -88,6 +86,8 @@ Mini-dictionary:
     - kommt
     - kommst
   - de: von
+  - Kien: wohin
+  - Apud: neben
   Deutsch:
   - Stadt: urbo
   - Straße: strato
@@ -109,3 +109,33 @@ Mini-dictionary:
   - lang: longa
   - komme: venas
   - vom: de la
+Gespräch:
+  Titel: In der Stadt
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Kien vi iras?
+    Deutsch: Hallo, Tomaso! Wohin gehst du?
+  - Wer: Tomaso
+    Esperanto: Mi iras al la vendejo. Kaj vi?
+    Deutsch: Ich gehe zum Laden. Und du?
+    Falsche Antworten:
+    - La strato estas longa.
+    - Mi estas knabo.
+  - Wer: Lina
+    Esperanto: Mi venas de la lernejo.
+    Deutsch: Ich komme von der Schule.
+  - Wer: Tomaso
+    Esperanto: Ĉu ni manĝas kune en la restoracio?
+    Deutsch: Essen wir zusammen im Restaurant?
+  - Wer: Lina
+    Esperanto: Jes! Kie ĝi estas?
+    Deutsch: Ja! Wo ist es?
+    Falsche Antworten:
+    - Ne, ĝi estas bovino.
+    - Bonan nokton!
+  - Wer: Tomaso
+    Esperanto: Apud la stacidomo.
+    Deutsch: Neben dem Bahnhof.

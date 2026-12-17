@@ -32,6 +32,17 @@
 
 <main class="start">
   <DailyGoal {modules} {courseName} />
+  <nav class="tiles" aria-label="Mehr üben">
+    <a class="tile" href={`course/${courseName}/spiele`} data-test="tile games">
+      <span class="tile-icon">🎮</span><span>Spiele</span>
+    </a>
+    <a class="tile" href={`course/${courseName}/woerterbuch`} data-test="tile dictionary">
+      <span class="tile-icon">📖</span><span>Wörterbuch</span>
+    </a>
+    <a class="tile" href={`course/${courseName}/statistik`} data-test="tile stats">
+      <span class="tile-icon">📊</span><span>Statistik</span>
+    </a>
+  </nav>
   <h2 class="kurs-titel">Dein Kurs</h2>
   <CourseMap {modules} {courseName} />
   <WordOfTheDay {courseName} />
@@ -50,6 +61,36 @@
     max-width: 760px;
     margin: 0 auto;
     padding: 14px 14px 24px;
+  }
+  .tiles {
+    max-width: 720px;
+    margin: 12px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 10px 6px;
+    border-radius: 14px;
+    background: var(--vs-surface);
+    box-shadow: var(--vs-shadow);
+    color: var(--vs-text);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .tile:hover,
+  .tile:active {
+    background: var(--vs-primary-soft);
+    color: var(--vs-text);
+  }
+  .tile-icon {
+    font-size: 1.6rem;
+    line-height: 1.2;
   }
   .kurs-titel {
     max-width: 720px;

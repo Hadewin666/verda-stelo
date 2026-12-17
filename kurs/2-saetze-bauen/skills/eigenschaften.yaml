@@ -76,17 +76,25 @@ Phrases:
 Mini-dictionary:
   Esperanto:
   - granda: groß
-  - malgranda: klein
   - varman: warm (Akkusativ)
   - akvo: Wasser
   - malvarma: kalt
   - bela: schön
   - malvarman: kalt (Akkusativ)
   - pano: Brot
-  - tre: sehr
   - bona: gut
-  - fromaĝo: Käse
   - malnova: alt (für Dinge)
+  - Rigardu: schau!
+  - Jen:
+    - hier ist
+    - da ist
+    - das ist
+  - nova: neu
+  - sed: aber
+  - volas: will
+  - ideo: Idee
+  - Hodiaŭ: heute
+  - varme: warm (Adverb)
   Deutsch:
   - groß: granda
   - klein: malgranda
@@ -105,3 +113,33 @@ Mini-dictionary:
   - schöne: bela
   - trinke: trinkas
   - kaltes: malvarma / malvarman
+Gespräch:
+  Titel: Die neue Katze
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Rigardu! Jen mia nova kato.
+    Deutsch: Schau! Das ist meine neue Katze.
+  - Wer: Tomaso
+    Esperanto: Ho, ĝi estas tre malgranda!
+    Deutsch: Oh, sie ist sehr klein!
+    Falsche Antworten:
+    - La akvo estas malvarma.
+    - Ne, dankon.
+  - Wer: Lina
+    Esperanto: Jes, sed ĝi estas tre bela.
+    Deutsch: Ja, aber sie ist sehr schön.
+  - Wer: Tomaso
+    Esperanto: Ĉu vi volas varman kafon?
+    Deutsch: Möchtest du einen warmen Kaffee?
+  - Wer: Lina
+    Esperanto: Ne, dankon. Mi trinkas malvarman akvon.
+    Deutsch: Nein, danke. Ich trinke kaltes Wasser.
+    Falsche Antworten:
+    - La muso estas malgranda.
+    - Bonan nokton, amiko!
+  - Wer: Tomaso
+    Esperanto: Bona ideo! Hodiaŭ estas tre varme.
+    Deutsch: Gute Idee! Heute ist es sehr warm.

@@ -76,9 +76,15 @@ Mini-dictionary:
   - aŭ: oder
   - blanka: weiß
   - flavajn: gelb (Akkusativ Mehrzahl)
-  - florojn: Blumen (Akkusativ)
   - bruna: braun
   - lakto: Milch
+  - Kiun: welche, welchen (Akkusativ)
+  - koloron: Farbe (Akkusativ)
+  - bluan: blau (Akkusativ)
+  - verdan: grün (Akkusativ)
+  - domo: Haus
+  - verda: grün
+  - ruĝa: rot
   Deutsch:
   - rot: ruĝa
   - blau: blua
@@ -92,3 +98,33 @@ Mini-dictionary:
   - roten: ruĝa / ruĝan
   - gelbe: flava / flavajn
   - braune: bruna
+Gespräch:
+  Titel: Lieblingsfarben
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Kiun koloron vi ŝatas?
+    Deutsch: Welche Farbe magst du?
+  - Wer: Lina
+    Esperanto: Mi ŝatas bluan. Kaj vi?
+    Deutsch: Ich mag Blau. Und du?
+    Falsche Antworten:
+    - La lakto estas blanka.
+    - Mi havas du katojn.
+  - Wer: Tomaso
+    Esperanto: Mi ŝatas verdan, kiel la arboj.
+    Deutsch: Ich mag Grün, wie die Bäume.
+  - Wer: Lina
+    Esperanto: Ĉu via domo estas verda?
+    Deutsch: Ist dein Haus grün?
+  - Wer: Tomaso
+    Esperanto: Ne, ĝi estas blanka kaj ruĝa.
+    Deutsch: Nein, es ist weiß und rot.
+    Falsche Antworten:
+    - Jes, mi ŝatas kafon.
+    - Bonan matenon!
+  - Wer: Lina
+    Esperanto: Bela domo!
+    Deutsch: Schönes Haus!

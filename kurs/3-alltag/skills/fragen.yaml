@@ -48,8 +48,6 @@ Phrases:
   Translation: Wie viel Kaffee trinkst du?
 Mini-dictionary:
   Esperanto:
-  - Kio: was
-  - tio: das
   - Kiu:
     - wer
     - welcher
@@ -58,8 +56,11 @@ Mini-dictionary:
   - Kial: warum
   - nomiĝas: heißt, heiße (nomiĝi)
   - Ludoviko: Ludwig (Zamenhofs Vorname)
-  - Kiom: wie viel
-  - da: '(bei Mengenangaben: kiom da = wie viel)'
+  - urbo: Stadt
+  - demandas:
+    - fragst
+    - fragt
+  - Ĉar: weil
   Deutsch:
   - was: kio
   - wer: kiu
@@ -71,3 +72,33 @@ Mini-dictionary:
   - heißt: nomiĝas
   - heiße: nomiĝas
   - Ludwig: Ludoviko
+Gespräch:
+  Titel: Viele Fragen
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Saluton! Kiel vi nomiĝas?
+    Deutsch: Hallo! Wie heißt du?
+  - Wer: Tomaso
+    Esperanto: Mi nomiĝas Tomaso. Kaj vi?
+    Deutsch: Ich heiße Tomaso. Und du?
+    Falsche Antworten:
+    - Mi trinkas teon.
+    - Kie estas la kato?
+  - Wer: Lina
+    Esperanto: Lina. Kie vi loĝas?
+    Deutsch: Lina. Wo wohnst du?
+  - Wer: Tomaso
+    Esperanto: Mi loĝas en la urbo. Kial vi demandas?
+    Deutsch: Ich wohne in der Stadt. Warum fragst du?
+    Falsche Antworten:
+    - Mi nomiĝas Ludoviko.
+    - Ok kaj du estas dek.
+  - Wer: Lina
+    Esperanto: Ĉar ankaŭ mi loĝas tie!
+    Deutsch: Weil ich auch dort wohne!
+  - Wer: Tomaso
+    Esperanto: Kiam ni trinkos kafon kune?
+    Deutsch: Wann trinken wir zusammen Kaffee?

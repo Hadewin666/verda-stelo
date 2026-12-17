@@ -1,0 +1,173 @@
+Skill:
+  Name: Freizeit
+  Id: 20
+  Thumbnails:
+  - 🎬
+  - 🎞️
+  - 🎸
+New words:
+- Word: kino
+  Translation: Kino
+  Images:
+  - 🎬
+  - 🎬
+  - 🎬
+- Word: filmo
+  Translation: Film
+  Images:
+  - 🎞️
+  - 🎞️
+  - 🎞️
+- Word: koncerto
+  Translation: Konzert
+  Images:
+  - 🎸
+  - 🎸
+  - 🎸
+- Word: sporto
+  Translation: Sport
+  Images:
+  - 🏅
+  - 🏅
+  - 🏅
+- Word: futbalo
+  Translation: Fußball
+  Images:
+  - ⚽
+  - ⚽
+  - ⚽
+- Word: ludi
+  Translation: spielen
+  Images:
+  - 🎲
+  - 🎲
+  - 🎲
+- Word: naĝi
+  Translation: schwimmen
+  Images:
+  - 🏊
+  - 🏊
+  - 🏊
+- Word: biciklo
+  Translation: Fahrrad
+  Also accepted:
+  - Rad
+  Images:
+  - 🚲
+  - 🚲
+  - 🚲
+- Word: promeni
+  Translation: spazieren gehen
+  Also accepted:
+  - spazieren
+  Images:
+  - 🚶
+  - 🚶
+  - 🚶
+- Word: semajnfino
+  Translation: Wochenende
+  Images:
+  - 🗓️
+  - 🗓️
+  - 🗓️
+Phrases:
+- Phrase: Ni iras al la kino.
+  Translation: Wir gehen ins Kino.
+- Phrase: La filmo estis tre bona.
+  Translation: Der Film war sehr gut.
+- Phrase: Ĉu vi ŝatas sporton?
+  Translation: Magst du Sport?
+  Alternative translations:
+  - Mögen Sie Sport?
+- Phrase: Mi ludas futbalon kun amikoj.
+  Translation: Ich spiele mit Freunden Fußball.
+  Alternative translations:
+  - Ich spiele Fußball mit Freunden.
+- Phrase: Ŝi naĝas ĉiun tagon.
+  Translation: Sie schwimmt jeden Tag.
+- Phrase: Kion vi faras dum la semajnfino?
+  Translation: Was machst du am Wochenende?
+  Alternative translations:
+  - Was machen Sie am Wochenende?
+- Phrase: Ni promenas en la parko.
+  Translation: Wir gehen im Park spazieren.
+  Alternative translations:
+  - Wir spazieren im Park.
+- Phrase: Mi iras al la koncerto per biciklo.
+  Translation: Ich fahre mit dem Fahrrad zum Konzert.
+  Alternative translations:
+  - Ich fahre mit dem Rad zum Konzert.
+Mini-dictionary:
+  Esperanto:
+  - kino: Kino
+  - filmo: Film
+  - sporton: Sport (Akkusativ)
+  - ludas: spiele, spielt
+  - futbalon: Fußball (Akkusativ)
+  - naĝas: schwimmt
+  - ĉiun: jeden (Akkusativ)
+  - faras: machst, macht
+  - dum: während
+  - semajnfino: Wochenende
+  - promenas: gehen spazieren
+  - parko: Park
+  - koncerto: Konzert
+  - per: mit (Mittel)
+  - biciklo: Fahrrad
+  - veni: kommen
+  - komedio: Komödie
+  - venos: werde kommen
+  Deutsch:
+  - Kino: kino
+  - Film: filmo
+  - Konzert: koncerto
+  - Sport: sporto
+  - Fußball: futbalo
+  - spielen: ludi
+  - schwimmen: naĝi
+  - Fahrrad: biciklo
+  - spazieren: promeni
+  - Wochenende: semajnfino
+  - ins: en la
+  - Magst: ŝatas
+  - spiele: ludas
+  - mit: kun
+  - Freunden: amikoj
+  - schwimmt: naĝas
+  - jeden: ĉiun
+  - machst: faras
+  - am: dum la
+  - im: en la
+  - Park: parko
+  - fahre: veturas
+  - dem: la
+Gespräch:
+  Titel: Pläne fürs Wochenende
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kion vi faras dum la semajnfino?
+    Deutsch: Was machst du am Wochenende?
+  - Wer: Tomaso
+    Esperanto: Mi ludas futbalon. Kaj vi?
+    Deutsch: Ich spiele Fußball. Und du?
+    Falsche Antworten:
+    - La filmo estis tre bona.
+    - Unu kafon, mi petas.
+  - Wer: Lina
+    Esperanto: Mi iras al la kino. Ĉu vi volas veni?
+    Deutsch: Ich gehe ins Kino. Willst du mitkommen?
+  - Wer: Tomaso
+    Esperanto: Kiu filmo?
+    Deutsch: Welcher Film?
+  - Wer: Lina
+    Esperanto: Nova komedio.
+    Deutsch: Eine neue Komödie.
+  - Wer: Tomaso
+    Esperanto: Bone, mi venos per biciklo!
+    Deutsch: Gut, ich komme mit dem Fahrrad!
+    Falsche Antworten:
+    - Ŝi naĝas ĉiun tagon.
+    - La kalkulon, mi petas.

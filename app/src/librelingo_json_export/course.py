@@ -21,5 +21,5 @@ def _get_course_data(course: Course):
             },
             "link": course.license.link,
         },
-        "modules": [_get_module_summary(module) for module in course.modules],
+        "modules": [_get_module_summary(module, course) for module in course.modules],
     }

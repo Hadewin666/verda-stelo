@@ -241,7 +241,7 @@ function zeichnen() {
     $("kDatei").textContent = alleFertig ? "Wähle eine andere Lektion oder schalte „nur offene“ aus." : ""
     $("kStatus").style.display = "none"
   } else {
-    $("kLektion").textContent = `${t.nr}. ${t.lektion}`
+    $("kLektion").textContent = `${t.nr}. ${t.lektion}` + (t.stimme > 1 ? " · zweite Stimme (Mann)" : "")
     $("kText").textContent = t.text
     $("kText").className = t.text.length > 22 ? "text lang" : "text"
     $("kDatei").textContent = `${t.slug}`
