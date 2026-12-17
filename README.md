@@ -3,9 +3,9 @@
 Eine freie, Duolingo-artige Lern-App für Esperanto, für **Deutschsprachige**.
 Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als **Web-App** auf dem eigenen Server (z. B. Raspberry Pi mit Docker).
 
-* **Kurs „Esperanto für Deutschsprachige“**: 6 Module, 24 Lektionen, über 210 Wörter und 180 Sätze, Grammatik-Erklärungen auf Deutsch
+* **Kurs „Esperanto für Deutschsprachige“**: 8 Module, 45 Lektionen, über 570 Wörter und 420 Sätze, alle Zeitformen, Grammatik-Erklärungen auf Deutsch
 * **Gespräche**: zu jeder Lektion ein kurzes Wechselgespräch zum Mitlesen und Anhören (zwei Stimmen), dazu Aufgaben „Was sagt Lina?“
-* **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen
+* **Übungen**: Bildkarten, Multiple Choice, Eintippen (mit x-System `cx` → ĉ), Hörverständnis, Sätze aus Wortbausteinen. Satzzeichen zählen nie als Fehler, und bei den Wortbausteinen gilt auch eine andere richtige Esperanto-Wortstellung (Adjektiv vor/nach dem Nomen, Zeitangaben vorne/hinten)
 * **Lektions-Quiz**: 10 Fragen ohne Hilfen, 1 bis 3 Sterne als Anreiz, alte Lektionen zu wiederholen
 * **Minispiele**: Galgenmännchen, Wortsalat, Memory und 60-Sekunden-Rennen mit den Wörtern aus deinen Lektionen
 * **Wörterbuch und Statistik**: das Wörterbuch füllt sich Lektion für Lektion, die Statistik zeigt Übungstage, Trefferquote und die schwierigsten Wörter
@@ -64,7 +64,7 @@ Für die Installation als Handy-App (PWA) wird HTTPS gebraucht, zum Beispiel üb
 
 ## Kurs bearbeiten
 
-Wörter, Sätze und Emojis stehen kompakt in `kurs-werkzeug/course_data.py`, die Grammatik-Texte in `intros.py`, die Wechselgespräche in `gespraeche.py`:
+Wörter, Sätze und Emojis stehen kompakt in `kurs-werkzeug/course_data.py` (die Lektionen ab 0.6 – Zeitformen, Kalender und Uhrzeit, Natur, Sport – in `kurs_v06.py` mit eigenem Mini-Wörterbuch `woerterbuch_v06.py`), die Grammatik-Texte in `intros.py`, die Wechselgespräche in `gespraeche.py`:
 
 ```bash
 cd kurs-werkzeug && pip install pyyaml && python3 build_course.py ../kurs

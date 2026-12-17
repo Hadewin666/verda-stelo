@@ -97,29 +97,30 @@ Phrases:
   Translation: Ich fahre mit dem Fahrrad zum Konzert.
   Alternative translations:
   - Ich fahre mit dem Rad zum Konzert.
+- Phrase: Lastan semajnon ni ludis futbalon.
+  Translation: Letzte Woche haben wir Fußball gespielt.
+- Phrase: Morgaŭ ni promenos en la parko.
+  Translation: Morgen gehen wir im Park spazieren.
+  Alternative translations:
+  - Morgen werden wir im Park spazieren gehen.
 Mini-dictionary:
   Esperanto:
-  - kino: Kino
-  - filmo: Film
   - sporton: Sport (Akkusativ)
   - ludas: spiele, spielt
   - futbalon: Fußball (Akkusativ)
   - naĝas: schwimmt
   - ĉiun: jeden (Akkusativ)
   - faras: machst, macht
-  - dum: während
-  - semajnfino: Wochenende
   - promenas: gehen spazieren
   - parko: Park
   - koncerto: Konzert
   - per: mit (Mittel)
   - biciklo: Fahrrad
+  - ludis: spielten, haben gespielt
+  - promenos: werden spazieren gehen
   - veni: kommen
   - komedio: Komödie
-  - venos: werde kommen
   Deutsch:
-  - Kino: kino
-  - Film: filmo
   - Konzert: koncerto
   - Sport: sporto
   - Fußball: futbalo
@@ -127,20 +128,13 @@ Mini-dictionary:
   - schwimmen: naĝi
   - Fahrrad: biciklo
   - spazieren: promeni
-  - Wochenende: semajnfino
-  - ins: en la
   - Magst: ŝatas
   - spiele: ludas
-  - mit: kun
   - Freunden: amikoj
   - schwimmt: naĝas
-  - jeden: ĉiun
-  - machst: faras
-  - am: dum la
-  - im: en la
   - Park: parko
   - fahre: veturas
-  - dem: la
+  - gespielt: ludis
 Gespräch:
   Titel: Pläne fürs Wochenende
   Personen:

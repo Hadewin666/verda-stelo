@@ -1,0 +1,205 @@
+Skill:
+  Name: Bergwandern
+  Id: 40
+  Thumbnails:
+  - 🥾
+  - 🧗
+  - 🎒
+New words:
+- Word: migri
+  Translation: wandern
+  Images:
+  - 🥾
+  - 🥾
+  - 🥾
+- Word: grimpi
+  Translation: klettern
+  Images:
+  - 🧗
+  - 🧗
+  - 🧗
+- Word: dorsosako
+  Translation: Rucksack
+  Images:
+  - 🎒
+  - 🎒
+  - 🎒
+- Word: kabano
+  Translation: Hütte
+  Images:
+  - 🛖
+  - 🛖
+  - 🛖
+- Word: sandviĉo
+  Translation: Sandwich
+  Also accepted:
+  - belegtes Brot
+  Images:
+  - 🥪
+  - 🥪
+  - 🥪
+- Word: ŝnuro
+  Translation: Seil
+  Images:
+  - 🪢
+  - 🪢
+  - 🪢
+- Word: atingi
+  Translation: erreichen
+  Images:
+  - 🚩
+  - 🚩
+  - 🚩
+- Word: kompaso
+  Translation: Kompass
+  Images:
+  - 🧭
+  - 🧭
+  - 🧭
+- Word: migranto
+  Translation: Wanderer
+- Word: boto
+  Translation: Stiefel
+- Word: bastono
+  Translation: Stock
+  Also accepted:
+  - Wanderstock
+- Word: supreniri
+  Translation: hinaufsteigen
+  Also accepted:
+  - hinaufgehen
+- Word: malsupreniri
+  Translation: hinuntergehen
+  Also accepted:
+  - absteigen
+- Word: vidaĵo
+  Translation: Aussicht
+  Also accepted:
+  - Anblick
+- Word: botelo
+  Translation: Flasche
+- Word: alteco
+  Translation: Höhe
+- Word: ripozi
+  Translation: sich ausruhen
+  Also accepted:
+  - rasten
+Phrases:
+- Phrase: Dum la ferioj ni migris en la Alpoj.
+  Translation: In den Ferien sind wir in den Alpen gewandert.
+- Phrase: Mia dorsosako estas tro peza.
+  Translation: Mein Rucksack ist zu schwer.
+- Phrase: Ni supreniros ĝis la kabano.
+  Translation: Wir steigen bis zur Hütte hinauf.
+  Alternative translations:
+  - Wir werden bis zur Hütte hinaufsteigen.
+- Phrase: De ĉi tie la vidaĵo estas mirinda.
+  Translation: Von hier aus ist die Aussicht wunderbar.
+  Alternative translations:
+  - Von hier ist die Aussicht wunderbar.
+- Phrase: Kunportu botelon da akvo!
+  Translation: Nimm eine Flasche Wasser mit!
+- Phrase: Ni ripozos ĉe la lago kaj manĝos sandviĉojn.
+  Translation: Wir rasten am See und essen Sandwiches.
+  Alternative translations:
+  - Wir ruhen uns am See aus und essen Sandwiches.
+- Phrase: Por grimpi oni bezonas ŝnuron.
+  Translation: Zum Klettern braucht man ein Seil.
+- Phrase: Kiam ni atingos la pinton?
+  Translation: Wann erreichen wir den Gipfel?
+  Alternative translations:
+  - Wann werden wir den Gipfel erreichen?
+- Phrase: Malsupreniri estas pli malfacile ol supreniri.
+  Translation: Hinuntergehen ist schwerer als Hinaufsteigen.
+  Alternative translations:
+  - Bergab ist schwerer als bergauf.
+- Phrase: Sen kompaso ni estus perditaj.
+  Translation: Ohne Kompass wären wir verloren.
+Mini-dictionary:
+  Esperanto:
+  - migris: wanderten, sind gewandert
+  - dorsosako: Rucksack
+  - supreniros: werden hinaufsteigen
+  - kabano: Hütte
+  - vidaĵo: Aussicht
+  - mirinda: wunderbar
+  - botelon: Flasche (Akkusativ)
+  - ripozos: werden rasten
+  - sandviĉojn: Sandwiches (Akkusativ)
+  - grimpi: klettern
+  - ŝnuron: Seil (Akkusativ)
+  - atingos: werden erreichen
+  - Malsupreniri: hinuntergehen
+  - supreniri: hinaufsteigen
+  - kompaso: Kompass
+  - perditaj: verloren (Mehrzahl)
+  - kabanon: Hütte (Akkusativ)
+  - iomete: ein bisschen
+  - sandviĉon: Sandwich (Akkusativ)
+  - botelo: Flasche
+  - Momenton: Moment (Akkusativ)
+  - migros: werde wandern
+  - dorsosakon: Rucksack (Akkusativ)
+  - vidaĵon: Aussicht (Akkusativ)
+  - grimpis: kletterten
+  - lifton: Aufzug (Akkusativ)
+  - kuristo: Läufer
+  Deutsch:
+  - wandern: migri
+  - klettern: grimpi
+  - Rucksack: dorsosako
+  - Hütte: kabano
+  - Sandwich: sandviĉo
+  - Seil: ŝnuro
+  - erreichen: atingi
+  - Kompass: kompaso
+  - Wanderer: migranto
+  - Stiefel: boto
+  - Stock: bastono
+  - hinaufsteigen: supreniri
+  - hinuntergehen: malsupreniri
+  - Aussicht: vidaĵo
+  - Flasche: botelo
+  - Höhe: alteco
+  - ausruhen: ripozi
+  - gewandert: migris
+  - steigen: supreniri
+  - hinauf: supren
+  - wunderbar: mirinda
+  - Nimm: kunportu
+  - rasten: ripozi
+  - Sandwiches: sandviĉoj
+  - braucht: bezonas
+  - man: oni
+  - schwerer: pli malfacila
+  - wären: estus
+Gespräch:
+  Titel: An der Hütte
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Fine ni atingis la kabanon!
+    Deutsch: Endlich haben wir die Hütte erreicht!
+  - Wer: Lina
+    Esperanto: Mi estas tre laca. Mi ripozos iomete.
+    Deutsch: Ich bin sehr müde. Ich ruhe mich ein bisschen aus.
+  - Wer: Tomaso
+    Esperanto: Ĉu vi volas sandviĉon?
+    Deutsch: Möchtest du ein Sandwich?
+  - Wer: Lina
+    Esperanto: Jes, dankon! Kaj kie estas la botelo da akvo?
+    Deutsch: Ja, danke! Und wo ist die Flasche Wasser?
+  - Wer: Tomaso
+    Esperanto: En mia dorsosako. Momenton!
+    Deutsch: In meinem Rucksack. Moment!
+    Falsche Antworten:
+    - Mi migros al Berlino.
+    - Kunportu la dorsosakon hieraŭ!
+  - Wer: Lina
+    Esperanto: Rigardu la vidaĵon! Ĝi estas mirinda.
+    Deutsch: Schau dir die Aussicht an! Sie ist wunderbar.
+    Falsche Antworten:
+    - Ni grimpis sur la lifton.
+    - Mi estas kuristo.

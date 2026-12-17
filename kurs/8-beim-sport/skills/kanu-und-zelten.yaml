@@ -1,0 +1,207 @@
+Skill:
+  Name: Kanu und Zelten
+  Id: 41
+  Thumbnails:
+  - 🛶
+  - 🚣
+  - ⛵
+New words:
+- Word: kanuo
+  Translation: Kanu
+  Images:
+  - 🛶
+  - 🛶
+  - 🛶
+- Word: remi
+  Translation: rudern
+  Also accepted:
+  - paddeln
+  Images:
+  - 🚣
+  - 🚣
+  - 🚣
+- Word: boato
+  Translation: Boot
+  Images:
+  - ⛵
+  - ⛵
+  - ⛵
+- Word: savveŝto
+  Translation: Schwimmweste
+  Images:
+  - 🦺
+  - 🦺
+  - 🦺
+- Word: tendo
+  Translation: Zelt
+  Images:
+  - ⛺
+  - ⛺
+  - ⛺
+- Word: tendaro
+  Translation: Zeltplatz
+  Also accepted:
+  - Zeltlager
+  Images:
+  - 🏕️
+  - 🏕️
+  - 🏕️
+- Word: fajro
+  Translation: Feuer
+  Images:
+  - 🔥
+  - 🔥
+  - 🔥
+- Word: ligno
+  Translation: Holz
+  Images:
+  - 🪵
+  - 🪵
+  - 🪵
+- Word: kulo
+  Translation: Mücke
+  Images:
+  - 🦟
+  - 🦟
+  - 🦟
+- Word: malseka
+  Translation: nass
+  Images:
+  - 💧
+  - 💧
+  - 💧
+- Word: kajako
+  Translation: Kajak
+- Word: pagajo
+  Translation: Paddel
+- Word: seka
+  Translation: trocken
+- Word: fluo
+  Translation: Strömung
+- Word: tendumi
+  Translation: zelten
+- Word: dormosako
+  Translation: Schlafsack
+- Word: renversiĝi
+  Translation: kentern
+  Also accepted:
+  - umkippen
+Phrases:
+- Phrase: Ni luis kanuon por du tagoj.
+  Translation: Wir haben ein Kanu für zwei Tage gemietet.
+- Phrase: Ĉiu portu savveŝton!
+  Translation: Jeder soll eine Schwimmweste tragen!
+- Phrase: La fluo de la rivero estas forta.
+  Translation: Die Strömung des Flusses ist stark.
+- Phrase: Hieraŭ nia kanuo renversiĝis!
+  Translation: Gestern ist unser Kanu gekentert!
+- Phrase: Nun ĉiuj miaj vestoj estas malsekaj.
+  Translation: Jetzt sind alle meine Kleider nass.
+  Alternative translations:
+  - Jetzt sind alle meine Sachen nass.
+- Phrase: Vespere ni starigos la tendon apud la lago.
+  Translation: Am Abend bauen wir das Zelt am See auf.
+  Alternative translations:
+  - Abends stellen wir das Zelt am See auf.
+- Phrase: Kolektu lignon por la fajro!
+  Translation: Sammle Holz für das Feuer!
+- Phrase: La kuloj estas terure ĝenaj.
+  Translation: Die Mücken sind schrecklich lästig.
+- Phrase: En mia dormosako estas varme kaj seke.
+  Translation: In meinem Schlafsack ist es warm und trocken.
+- Phrase: Se pluvos, ni restos en la tendo.
+  Translation: Wenn es regnet, bleiben wir im Zelt.
+  Alternative translations:
+  - Falls es regnet, bleiben wir im Zelt.
+Mini-dictionary:
+  Esperanto:
+  - luis: mieteten, haben gemietet
+  - kanuon: Kanu (Akkusativ)
+  - Ĉiu: jeder
+  - savveŝton: Schwimmweste (Akkusativ)
+  - fluo: Strömung
+  - kanuo: Kanu
+  - renversiĝis: kenterte, ist gekentert
+  - vestoj: Kleider, Kleidung
+  - malsekaj: nass (Mehrzahl)
+  - starigos: werden aufstellen
+  - tendon: Zelt (Akkusativ)
+  - Kolektu: sammle!
+  - lignon: Holz (Akkusativ)
+  - fajro: Feuer
+  - kuloj: Mücken
+  - terure: schrecklich (Adverb)
+  - ĝenaj: lästig (Mehrzahl)
+  - dormosako: Schlafsack
+  - seke: trocken (Adverb)
+  - tendo: Zelt
+  - tute: ganz, völlig
+  - Estu: sei!
+  - nin: uns
+  - remos: werden paddeln
+  - alia: andere
+  - fojon: Mal (Akkusativ)
+  - savveŝtoj: Schwimmwesten
+  Deutsch:
+  - Kanu: kanuo
+  - rudern: remi
+  - Boot: boato
+  - Schwimmweste: savveŝto
+  - Zelt: tendo
+  - Zeltplatz: tendaro
+  - Feuer: fajro
+  - Holz: ligno
+  - Mücke: kulo
+  - nass: malseka
+  - Kajak: kajako
+  - Paddel: pagajo
+  - trocken: seka
+  - Strömung: fluo
+  - zelten: tendumi
+  - Schlafsack: dormosako
+  - kentern: renversiĝi
+  - gemietet: luis
+  - Jeder: ĉiu
+  - soll: -u (Befehlsform)
+  - tragen: porti
+  - des: de la
+  - Flusses: rivero
+  - unser: nia
+  - gekentert: renversiĝis
+  - alle: ĉiuj
+  - Kleider: vestoj
+  - Sammle: kolektu
+  - Mücken: kuloj
+  - schrecklich: terura
+  - lästig: ĝena
+  - meinem: mia
+Gespräch:
+  Titel: Am Lagerfeuer
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kia bela vespero ĉe la fajro!
+    Deutsch: Was für ein schöner Abend am Feuer!
+  - Wer: Tomaso
+    Esperanto: Jes. Ĉu vi memoras, kiam nia kanuo renversiĝis?
+    Deutsch: Ja. Erinnerst du dich, als unser Kanu gekentert ist?
+  - Wer: Lina
+    Esperanto: Kompreneble! Ni estis tute malsekaj.
+    Deutsch: Natürlich! Wir waren ganz nass.
+    Falsche Antworten:
+    - Kompreneble! Ni estos tute malsekaj.
+    - Kompreneble! Estu malsekaj!
+  - Wer: Tomaso
+    Esperanto: Kaj la kuloj manĝis nin la tutan nokton.
+    Deutsch: Und die Mücken haben uns die ganze Nacht gefressen.
+  - Wer: Lina
+    Esperanto: Morgaŭ ni remos al la alia bordo.
+    Deutsch: Morgen paddeln wir zum anderen Ufer.
+  - Wer: Tomaso
+    Esperanto: Bone, sed ĉi tiun fojon kun savveŝtoj!
+    Deutsch: Gut, aber diesmal mit Schwimmwesten!
+    Falsche Antworten:
+    - Bone, sed lastan fojon kun savveŝtoj!
+    - La lifto ne funkcias.

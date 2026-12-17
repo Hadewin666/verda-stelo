@@ -1,0 +1,176 @@
+Skill:
+  Name: See, Fluss und Meer
+  Id: 32
+  Thumbnails:
+  - 🌊
+  - 🏖️
+  - 🐚
+New words:
+- Word: maro
+  Translation: Meer
+  Images:
+  - 🌊
+  - 🌊
+  - 🌊
+- Word: strando
+  Translation: Strand
+  Images:
+  - 🏖️
+  - 🏖️
+  - 🏖️
+- Word: konko
+  Translation: Muschel
+  Images:
+  - 🐚
+  - 🐚
+  - 🐚
+- Word: ŝipo
+  Translation: Schiff
+  Images:
+  - 🚢
+  - 🚢
+  - 🚢
+- Word: haveno
+  Translation: Hafen
+  Images:
+  - ⚓
+  - ⚓
+  - ⚓
+- Word: lago
+  Translation: See
+- Word: oceano
+  Translation: Ozean
+- Word: rivero
+  Translation: Fluss
+- Word: rojo
+  Translation: Bach
+- Word: fonto
+  Translation: Quelle
+- Word: akvofalo
+  Translation: Wasserfall
+- Word: ondo
+  Translation: Welle
+- Word: bordo
+  Translation: Ufer
+- Word: sablo
+  Translation: Sand
+- Word: lumturo
+  Translation: Leuchtturm
+- Word: golfo
+  Translation: Bucht
+  Also accepted:
+  - Golf
+- Word: profunda
+  Translation: tief
+Phrases:
+- Phrase: Ni naĝis en la lago.
+  Translation: Wir sind im See geschwommen.
+- Phrase: La maro estas profunda kaj blua.
+  Translation: Das Meer ist tief und blau.
+- Phrase: La rivero fluas al la maro.
+  Translation: Der Fluss fließt ins Meer.
+- Phrase: Infanoj konstruas kastelon el sablo.
+  Translation: Kinder bauen eine Burg aus Sand.
+  Alternative translations:
+  - Kinder bauen eine Sandburg.
+- Phrase: Sur la strando mi trovis belan konkon.
+  Translation: Am Strand habe ich eine schöne Muschel gefunden.
+- Phrase: La ondoj estas tre altaj hodiaŭ.
+  Translation: Die Wellen sind heute sehr hoch.
+- Phrase: La ŝipo alvenos en la havenon je la sepa.
+  Translation: Das Schiff kommt um sieben im Hafen an.
+  Alternative translations:
+  - Das Schiff kommt um sieben Uhr im Hafen an.
+  - Das Schiff wird um sieben im Hafen ankommen.
+- Phrase: Ĉe la bordo staras malnova lumturo.
+  Translation: Am Ufer steht ein alter Leuchtturm.
+- Phrase: La akvo el la fonto estas malvarmega.
+  Translation: Das Wasser aus der Quelle ist eiskalt.
+- Phrase: Se mi loĝus apud la maro, mi naĝus ĉiun tagon.
+  Translation: Wenn ich am Meer wohnen würde, würde ich jeden Tag schwimmen.
+  Alternative translations:
+  - Wenn ich am Meer wohnte, würde ich jeden Tag schwimmen.
+Mini-dictionary:
+  Esperanto:
+  - naĝis: schwammen, sind geschwommen
+  - profunda: tief
+  - rivero: Fluss
+  - fluas: fließt
+  - konstruas: bauen, baut
+  - kastelon: Burg (Akkusativ)
+  - sablo: Sand
+  - strando: Strand
+  - konkon: Muschel (Akkusativ)
+  - ondoj: Wellen
+  - altaj: hoch (Mehrzahl)
+  - ŝipo: Schiff
+  - havenon: Hafen (Akkusativ, Richtung)
+  - bordo: Ufer
+  - staras: steht
+  - lumturo: Leuchtturm
+  - fonto: Quelle
+  - naĝus: würde schwimmen
+  - Kia: was für ein, wie
+  - naĝu: schwimm! (ni naĝu = lass uns schwimmen)
+  - ŝlosilon: Schlüssel (Akkusativ)
+  - grandan: groß (Akkusativ)
+  - ŝipon: Schiff (Akkusativ)
+  - haveno: Hafen
+  - serĉos: werden suchen
+  - konkojn: Muscheln (Akkusativ)
+  - serĉis: suchten, haben gesucht
+  Deutsch:
+  - Meer: maro
+  - Strand: strando
+  - Muschel: konko
+  - Schiff: ŝipo
+  - Hafen: haveno
+  - See: lago
+  - Ozean: oceano
+  - Fluss: rivero
+  - Bach: rojo
+  - Quelle: fonto
+  - Wasserfall: akvofalo
+  - Welle: ondo
+  - Ufer: bordo
+  - Sand: sablo
+  - Leuchtturm: lumturo
+  - Bucht: golfo
+  - tief: profunda
+  - geschwommen: naĝis
+  - fließt: fluas
+  - bauen: konstrui
+  - Burg: kastelo
+  - Wellen: ondoj
+  - steht: staras
+  - alter: malnova
+Gespräch:
+  Titel: Am Strand
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kia bela tago! Ĉu ni naĝu?
+    Deutsch: Was für ein schöner Tag! Gehen wir schwimmen?
+  - Wer: Tomaso
+    Esperanto: Jes, sed la ondoj estas altaj.
+    Deutsch: Ja, aber die Wellen sind hoch.
+    Falsche Antworten:
+    - Mi aĉetis bileton al Berlino.
+    - Ne forgesu la ŝlosilon!
+  - Wer: Lina
+    Esperanto: Ne zorgu, ni restos proksime al la bordo.
+    Deutsch: Keine Sorge, wir bleiben nah am Ufer.
+  - Wer: Tomaso
+    Esperanto: Bone. Ho, rigardu tiun grandan ŝipon!
+    Deutsch: Gut. Oh, schau dir das große Schiff an!
+  - Wer: Lina
+    Esperanto: Ĝi veturas al la haveno.
+    Deutsch: Es fährt zum Hafen.
+  - Wer: Tomaso
+    Esperanto: Poste ni serĉos konkojn sur la strando.
+    Deutsch: Danach suchen wir Muscheln am Strand.
+    Falsche Antworten:
+    - Hieraŭ ni serĉis konkojn.
+    - La lifto ne funkcias.

@@ -1,0 +1,237 @@
+Skill:
+  Name: Zukunft
+  Id: 26
+  Thumbnails:
+  - ⏳
+  - 🔜
+  - 📋
+New words:
+- Word: baldaŭ
+  Translation: bald
+  Images:
+  - ⏳
+  - ⏳
+  - ⏳
+- Word: venonta
+  Translation: nächste
+  Also accepted:
+  - nächster
+  - kommende
+  Images:
+  - 🔜
+  - 🔜
+  - 🔜
+- Word: plano
+  Translation: Plan
+  Images:
+  - 📋
+  - 📋
+  - 📋
+- Word: esperi
+  Translation: hoffen
+  Images:
+  - 🤞
+  - 🤞
+  - 🤞
+- Word: ferioj
+  Translation: Ferien
+  Also accepted:
+  - Urlaub
+  Images:
+  - 🏖️
+  - 🏖️
+  - 🏖️
+- Word: monato
+  Translation: Monat
+  Images:
+  - 🗓️
+  - 🗓️
+  - 🗓️
+- Word: tago
+  Translation: Tag
+  Images:
+  - 📅
+  - 📅
+  - 📅
+- Word: vespero
+  Translation: Abend
+  Images:
+  - 🌆
+  - 🌆
+  - 🌆
+- Word: mateno
+  Translation: Morgen
+  Also accepted:
+  - Vormittag
+  Images:
+  - 🌅
+  - 🌅
+  - 🌅
+- Word: tempo
+  Translation: Zeit
+  Images:
+  - ⌛
+  - ⌛
+  - ⌛
+- Word: telefoni
+  Translation: anrufen
+  Also accepted:
+  - telefonieren
+  Images:
+  - ☎️
+  - ☎️
+  - ☎️
+- Word: helpi
+  Translation: helfen
+  Images:
+  - 🆘
+  - 🆘
+  - 🆘
+- Word: geedziĝi
+  Translation: heiraten
+  Images:
+  - 💍
+  - 💍
+  - 💍
+- Word: translokiĝi
+  Translation: umziehen
+  Images:
+  - 📦
+  - 📦
+  - 📦
+- Word: iam
+  Translation: irgendwann
+  Also accepted:
+  - einmal
+  Images:
+  - ❓
+  - ❓
+  - ❓
+Phrases:
+- Phrase: Morgaŭ mi telefonos al vi.
+  Translation: Morgen rufe ich dich an.
+  Alternative translations:
+  - Ich rufe dich morgen an.
+  - Morgen werde ich dich anrufen.
+- Phrase: Kion vi faros dum la ferioj?
+  Translation: Was machst du in den Ferien?
+  Alternative translations:
+  - Was wirst du in den Ferien machen?
+  - Was machst du im Urlaub?
+- Phrase: Venontan monaton ni translokiĝos al Berlino.
+  Translation: Nächsten Monat ziehen wir nach Berlin um.
+  Alternative translations:
+  - Wir ziehen nächsten Monat nach Berlin um.
+- Phrase: Ili geedziĝos venontan jaron.
+  Translation: Sie heiraten nächstes Jahr.
+  Alternative translations:
+  - Sie werden nächstes Jahr heiraten.
+- Phrase: Mi esperas, ke vi venos.
+  Translation: Ich hoffe, dass du kommst.
+  Alternative translations:
+  - Ich hoffe, du kommst.
+- Phrase: Ĉu vi helpos min morgaŭ matene?
+  Translation: Hilfst du mir morgen früh?
+  Alternative translations:
+  - Wirst du mir morgen früh helfen?
+- Phrase: Baldaŭ mi parolos bone Esperanton.
+  Translation: Bald werde ich gut Esperanto sprechen.
+  Alternative translations:
+  - Bald spreche ich gut Esperanto.
+- Phrase: Ni havos tempon vespere.
+  Translation: Wir werden am Abend Zeit haben.
+  Alternative translations:
+  - Wir haben am Abend Zeit.
+  - Wir haben abends Zeit.
+- Phrase: Iam mi vizitos vin.
+  Translation: Irgendwann besuche ich dich.
+  Alternative translations:
+  - Irgendwann werde ich dich besuchen.
+- Phrase: Kio estas via plano por hodiaŭ?
+  Translation: Was ist dein Plan für heute?
+Mini-dictionary:
+  Esperanto:
+  - telefonos: wird anrufen
+  - faros: wird machen
+  - ferioj:
+    - Ferien
+    - Urlaub
+  - Venontan: nächste, kommende (Akkusativ)
+  - monaton: Monat (Akkusativ)
+  - translokiĝos: wird umziehen
+  - geedziĝos: werden heiraten
+  - esperas: hoffe, hofft
+  - helpos: wird helfen
+  - matene: morgens, am Morgen
+  - Baldaŭ: bald
+  - Iam:
+    - irgendwann
+    - einmal
+    - früher
+  - vin: dich, Sie (Akkusativ)
+  - plano: Plan
+  - por: für
+  - helpis: half, hat geholfen
+  - translokiĝis: zog um, ist umgezogen
+  - Helpu: hilf!
+  - komencos: wird anfangen
+  - Poste: danach, dann
+  - manĝos: werden essen
+  Deutsch:
+  - bald: baldaŭ
+  - nächste: sekva
+  - Plan: plano
+  - hoffen: esperi
+  - Ferien: ferioj
+  - Zeit: tempo
+  - anrufen: telefoni
+  - helfen: helpi
+  - heiraten: geedziĝi
+  - umziehen: translokiĝi
+  - irgendwann: iam
+  - rufe: telefonas
+  - machst: faras
+  - den: la
+  - Nächsten: venonta
+  - ziehen:
+    - tiri
+    - translokiĝi (umziehen)
+  - Berlin: Berlino
+  - nächstes: venonta
+  - hoffe: esperas
+  - kommst: venas
+  - Hilfst: helpas
+  - werde: -os (Zukunft)
+  - besuche: vizitas
+  - dein: via
+  - für: por
+Gespräch:
+  Titel: Pläne für morgen
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Lina, kion vi faros morgaŭ?
+    Deutsch: Lina, was machst du morgen?
+  - Wer: Lina
+    Esperanto: Mi helpos mian fratinon. Ŝi translokiĝos.
+    Deutsch: Ich helfe meiner Schwester. Sie zieht um.
+    Falsche Antworten:
+    - Mi helpis mian fratinon. Ŝi translokiĝis.
+    - Helpu mian fratinon!
+  - Wer: Tomaso
+    Esperanto: Ĉu mi povas helpi?
+    Deutsch: Kann ich helfen?
+  - Wer: Lina
+    Esperanto: Jes, bonvolu! Ni komencos je la naŭa.
+    Deutsch: Ja, bitte! Wir fangen um neun an.
+  - Wer: Tomaso
+    Esperanto: Bone, mi venos.
+    Deutsch: Gut, ich komme.
+    Falsche Antworten:
+    - Bone, mi venis.
+    - Bone, venu!
+  - Wer: Lina
+    Esperanto: Dankon! Poste ni manĝos kune.
+    Deutsch: Danke! Danach essen wir zusammen.

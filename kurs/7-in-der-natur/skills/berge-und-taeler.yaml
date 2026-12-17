@@ -1,0 +1,217 @@
+Skill:
+  Name: Berge und Täler
+  Id: 31
+  Thumbnails:
+  - ⛰️
+  - 🏔️
+  - 🗻
+New words:
+- Word: monto
+  Translation: Berg
+  Images:
+  - ⛰️
+  - ⛰️
+  - ⛰️
+- Word: montaro
+  Translation: Gebirge
+  Images:
+  - 🏔️
+  - 🏔️
+  - 🏔️
+- Word: pinto
+  Translation: Gipfel
+  Also accepted:
+  - Spitze
+  Images:
+  - 🗻
+  - 🗻
+  - 🗻
+- Word: roko
+  Translation: Fels
+  Images:
+  - 🪨
+  - 🪨
+  - 🪨
+- Word: vulkano
+  Translation: Vulkan
+  Images:
+  - 🌋
+  - 🌋
+  - 🌋
+- Word: glaĉero
+  Translation: Gletscher
+  Images:
+  - 🧊
+  - 🧊
+  - 🧊
+- Word: kampo
+  Translation: Feld
+  Images:
+  - 🌾
+  - 🌾
+  - 🌾
+- Word: dezerto
+  Translation: Wüste
+  Images:
+  - 🏜️
+  - 🏜️
+  - 🏜️
+- Word: pejzaĝo
+  Translation: Landschaft
+  Images:
+  - 🏞️
+  - 🏞️
+  - 🏞️
+- Word: valo
+  Translation: Tal
+- Word: ŝtono
+  Translation: Stein
+- Word: kaverno
+  Translation: Höhle
+- Word: monteto
+  Translation: Hügel
+- Word: herbejo
+  Translation: Wiese
+- Word: pado
+  Translation: Pfad
+  Also accepted:
+  - Weg
+- Word: deklivo
+  Translation: Hang
+  Also accepted:
+  - Abhang
+- Word: alta
+  Translation: hoch
+- Word: kruta
+  Translation: steil
+Phrases:
+- Phrase: La monto estas tre alta.
+  Translation: Der Berg ist sehr hoch.
+- Phrase: De la pinto ni vidis la tutan valon.
+  Translation: Vom Gipfel aus haben wir das ganze Tal gesehen.
+  Alternative translations:
+  - Vom Gipfel haben wir das ganze Tal gesehen.
+- Phrase: La pado al la kaverno estas kruta.
+  Translation: Der Pfad zur Höhle ist steil.
+- Phrase: En la Alpoj estas multaj glaĉeroj.
+  Translation: In den Alpen gibt es viele Gletscher.
+  Alternative translations:
+  - In den Alpen sind viele Gletscher.
+- Phrase: Bovinoj manĝas herbon sur la herbejo.
+  Translation: Kühe fressen Gras auf der Wiese.
+  Alternative translations:
+  - Kühe essen Gras auf der Wiese.
+- Phrase: Morgaŭ ni iros sur la monteton.
+  Translation: Morgen gehen wir auf den Hügel.
+  Alternative translations:
+  - Morgen steigen wir auf den Hügel.
+- Phrase: La vulkano ne estas danĝera.
+  Translation: Der Vulkan ist nicht gefährlich.
+- Phrase: Ĉu vi iam estis en dezerto?
+  Translation: Warst du schon einmal in einer Wüste?
+  Alternative translations:
+  - Warst du jemals in einer Wüste?
+- Phrase: Tiu pejzaĝo estas belega!
+  Translation: Diese Landschaft ist wunderschön!
+- Phrase: Se ne pluvus, ni irus al la montoj.
+  Translation: Wenn es nicht regnen würde, würden wir in die Berge gehen.
+  Alternative translations:
+  - Wenn es nicht regnete, würden wir in die Berge gehen.
+Mini-dictionary:
+  Esperanto:
+  - monto: Berg
+  - pinto: Gipfel
+  - tutan: ganz (Akkusativ)
+  - valon: Tal (Akkusativ)
+  - pado: Pfad
+  - kaverno: Höhle
+  - kruta: steil
+  - Alpoj: Alpen
+  - multaj: viele
+  - glaĉeroj: Gletscher (Mehrzahl)
+  - Bovinoj: Kühe
+  - herbon: Gras (Akkusativ)
+  - herbejo: Wiese
+  - monteton: Hügel (Akkusativ, Richtung)
+  - vulkano: Vulkan
+  - danĝera: gefährlich
+  - dezerto: Wüste
+  - pejzaĝo: Landschaft
+  - belega: wunderschön
+  - pluvus: würde regnen
+  - montoj: Berge
+  - atingis: erreichten, haben erreicht
+  - pinton: Gipfel (Akkusativ)
+  - Fine: endlich
+  - pejzaĝon: Landschaft (Akkusativ)
+  - lago: See
+  - glaĉero: Gletscher
+  - Belege: herrlich
+  - manĝu: iss! (ni manĝu = lass uns essen)
+  - alportis: brachte mit, habe mitgebracht
+  - alportos: werde mitbringen
+  - Perfekte: perfekt (Adverb)
+  Deutsch:
+  - Berg: monto
+  - Gebirge: montaro
+  - Gipfel: pinto
+  - Fels: roko
+  - Vulkan: vulkano
+  - Gletscher: glaĉero
+  - Feld: kampo
+  - Wüste: dezerto
+  - Landschaft: pejzaĝo
+  - Tal: valo
+  - Stein: ŝtono
+  - Höhle: kaverno
+  - Hügel: monteto
+  - Wiese: herbejo
+  - Pfad: pado
+  - Hang: deklivo
+  - hoch: alta
+  - steil: kruta
+  - ganze: tuta
+  - Alpen: Alpoj
+  - Kühe: bovinoj
+  - fressen: manĝi
+  - Gras: herbo
+  - gefährlich: danĝera
+  - Warst: estis
+  - einmal: iam
+  - Diese:
+    - ĉi tiu
+    - tiu
+  - wunderschön: belega
+  - regnen: pluvi
+  - würden: -us
+  - Berge: montoj
+Gespräch:
+  Titel: Auf dem Gipfel
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Ni atingis la pinton!
+    Deutsch: Wir haben den Gipfel erreicht!
+  - Wer: Lina
+    Esperanto: Fine! La pado estis tre kruta.
+    Deutsch: Endlich! Der Pfad war sehr steil.
+    Falsche Antworten:
+    - Fine! La pado estos tre kruta.
+    - Fine! Iru sur la pado!
+  - Wer: Tomaso
+    Esperanto: Rigardu la pejzaĝon! Tie estas lago kaj tie glaĉero.
+    Deutsch: Schau dir die Landschaft an! Dort ist ein See und dort ein Gletscher.
+  - Wer: Lina
+    Esperanto: Belege! Ĉu ni manĝu nun?
+    Deutsch: Herrlich! Sollen wir jetzt essen?
+  - Wer: Tomaso
+    Esperanto: Jes, mi alportis panon kaj fromaĝon.
+    Deutsch: Ja, ich habe Brot und Käse mitgebracht.
+    Falsche Antworten:
+    - Jes, mi alportos panon hieraŭ.
+    - Ne, la vulkano estas danĝera.
+  - Wer: Lina
+    Esperanto: Perfekte!
+    Deutsch: Perfekt!

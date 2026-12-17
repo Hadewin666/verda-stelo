@@ -399,3 +399,331 @@ GESPRAECHE["wegfragen"] = dict(
           falsch=["Mi perdis mian valizon.", "Iru rekte."]),
     ],
 )
+
+# --- Zeitformen (ab 0.6): falsche Antworten oft in der falschen Zeitform ---
+
+GESPRAECHE["vergangenheit"] = dict(
+    titel="Wie war dein Wochenende?",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Saluton, Tomaso! Kion vi faris dum la semajnfino?", "Hallo, Tomaso! Was hast du am Wochenende gemacht?"),
+        Z("Tomaso", "Mi vizitis miajn gepatrojn. Kaj vi?", "Ich habe meine Eltern besucht. Und du?",
+          falsch=["Mi vizitos miajn gepatrojn.", "Vizitu miajn gepatrojn!"]),
+        Z("Lina", "Mi vidis bonan filmon en la kino.", "Ich habe im Kino einen guten Film gesehen."),
+        Z("Tomaso", "Kiun filmon?", "Welchen Film?"),
+        Z("Lina", "Mi forgesis la nomon!", "Ich habe den Namen vergessen!",
+          falsch=["Mi forgesos la nomon!", "Forgesu la nomon!"]),
+        Z("Tomaso", "Ha ha, ne gravas.", "Haha, macht nichts."),
+    ],
+)
+
+GESPRAECHE["zukunft"] = dict(
+    titel="Pläne für morgen",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Lina, kion vi faros morgaŭ?", "Lina, was machst du morgen?"),
+        Z("Lina", "Mi helpos mian fratinon. Ŝi translokiĝos.", "Ich helfe meiner Schwester. Sie zieht um.",
+          falsch=["Mi helpis mian fratinon. Ŝi translokiĝis.", "Helpu mian fratinon!"]),
+        Z("Tomaso", "Ĉu mi povas helpi?", "Kann ich helfen?"),
+        Z("Lina", "Jes, bonvolu! Ni komencos je la naŭa.", "Ja, bitte! Wir fangen um neun an."),
+        Z("Tomaso", "Bone, mi venos.", "Gut, ich komme.",
+          falsch=["Bone, mi venis.", "Bone, venu!"]),
+        Z("Lina", "Dankon! Poste ni manĝos kune.", "Danke! Danach essen wir zusammen."),
+    ],
+)
+
+GESPRAECHE["wenn-und-wuerde"] = dict(
+    titel="Wenn ich reich wäre …",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Kion vi farus, se vi estus riĉa?", "Was würdest du machen, wenn du reich wärst?"),
+        Z("Tomaso", "Mi aĉetus domon apud la maro. Kaj vi?", "Ich würde ein Haus am Meer kaufen. Und du?",
+          falsch=["Mi aĉetis domon apud la maro.", "Aĉetu domon apud la maro!"]),
+        Z("Lina", "Mi vojaĝus tra la tuta mondo.", "Ich würde durch die ganze Welt reisen."),
+        Z("Tomaso", "Ĉu vi vizitus ankaŭ min?", "Würdest du auch mich besuchen?"),
+        Z("Lina", "Certe! Sed domaĝe, mi ne estas riĉa.", "Klar! Aber schade, ich bin nicht reich.",
+          falsch=["Ne, mi vizitis vin hieraŭ.", "Restu hejme!"]),
+        Z("Tomaso", "Do ni revu kune!", "Dann lass uns zusammen träumen!"),
+    ],
+)
+
+GESPRAECHE["bitte-und-befehle"] = dict(
+    titel="Im Unterricht",
+    personen={"Instruistino": 1, "Tomaso": 2},
+    zeilen=[
+        Z("Instruistino", "Bonan matenon! Bonvolu sidiĝi.", "Guten Morgen! Bitte setzt euch."),
+        Z("Tomaso", "Pardonu, mi malfruas!", "Entschuldigung, ich bin zu spät!",
+          falsch=["Sidiĝu!", "Mi malfruos morgaŭ."]),
+        Z("Instruistino", "Ne zorgu. Malfermu vian libron, mi petas.", "Keine Sorge. Öffne bitte dein Buch."),
+        Z("Tomaso", "Ĉu ĉi tiun libron?", "Dieses Buch?"),
+        Z("Instruistino", "Jes. Aŭskultu kaj ripetu: Mi lernas Esperanton.",
+          "Ja. Hör zu und sprich nach: Ich lerne Esperanto."),
+        Z("Tomaso", "Mi lernas Esperanton!", "Ich lerne Esperanto!",
+          falsch=["Mi lernos Esperanton!", "Lernu Esperanton!"]),
+    ],
+)
+
+# --- In der Natur (ab 0.6) ------------------------------------------------
+
+GESPRAECHE["wald-und-baeume"] = dict(
+    titel="Im Wald",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Rigardu, tie estas granda fungo!", "Schau, da ist ein großer Pilz!"),
+        Z("Lina", "Ne tuŝu ĝin! Eble ĝi estas venena.", "Fass ihn nicht an! Vielleicht ist er giftig."),
+        Z("Tomaso", "Bone, bone. Kiu arbo estas tiu?", "Gut, gut. Welcher Baum ist das?"),
+        Z("Lina", "Tio estas betulo. Ĝi havas blankan trunkon.", "Das ist eine Birke. Sie hat einen weißen Stamm.",
+          falsch=["Ni trovis multajn fungojn.", "Ne, mi ne aŭdis ĝin."]),
+        Z("Tomaso", "Kaj la arbo kun la ruĝaj folioj?", "Und der Baum mit den roten Blättern?"),
+        Z("Lina", "Tio estas acero. En aŭtuno ĝi estas tre bela.", "Das ist ein Ahorn. Im Herbst ist er sehr schön.",
+          falsch=["Mi vidis aceron hieraŭ.", "Fermu la pordon!"]),
+    ],
+)
+
+GESPRAECHE["blumen-und-garten"] = dict(
+    titel="Im Garten",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Ho, viaj rozoj estas belegaj!", "Oh, deine Rosen sind wunderschön!"),
+        Z("Tomaso", "Dankon! Mi plantis ilin lastan jaron.", "Danke! Ich habe sie letztes Jahr gepflanzt.",
+          falsch=["Mi plantos ilin lastan jaron.", "Plantu rozojn!"]),
+        Z("Lina", "Kaj kio estas tiu blua floro?", "Und was ist diese blaue Blume?"),
+        Z("Tomaso", "Tio estas hiacinto. Ĝi odoras tre bone.", "Das ist eine Hyazinthe. Sie riecht sehr gut."),
+        Z("Lina", "Ĉu mi povus havi kelkajn florojn?", "Könnte ich ein paar Blumen haben?"),
+        Z("Tomaso", "Kompreneble! Mi faros bukedon por vi.", "Natürlich! Ich mache dir einen Strauß.",
+          falsch=["Kompreneble! Mi faris bukedon lastan jaron.", "La trajno malfruas."]),
+    ],
+)
+
+GESPRAECHE["berge-und-taeler"] = dict(
+    titel="Auf dem Gipfel",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Ni atingis la pinton!", "Wir haben den Gipfel erreicht!"),
+        Z("Lina", "Fine! La pado estis tre kruta.", "Endlich! Der Pfad war sehr steil.",
+          falsch=["Fine! La pado estos tre kruta.", "Fine! Iru sur la pado!"]),
+        Z("Tomaso", "Rigardu la pejzaĝon! Tie estas lago kaj tie glaĉero.",
+          "Schau dir die Landschaft an! Dort ist ein See und dort ein Gletscher."),
+        Z("Lina", "Belege! Ĉu ni manĝu nun?", "Herrlich! Sollen wir jetzt essen?"),
+        Z("Tomaso", "Jes, mi alportis panon kaj fromaĝon.", "Ja, ich habe Brot und Käse mitgebracht.",
+          falsch=["Jes, mi alportos panon hieraŭ.", "Ne, la vulkano estas danĝera."]),
+        Z("Lina", "Perfekte!", "Perfekt!"),
+    ],
+)
+
+GESPRAECHE["see-fluss-und-meer"] = dict(
+    titel="Am Strand",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Kia bela tago! Ĉu ni naĝu?", "Was für ein schöner Tag! Gehen wir schwimmen?"),
+        Z("Tomaso", "Jes, sed la ondoj estas altaj.", "Ja, aber die Wellen sind hoch.",
+          falsch=["Mi aĉetis bileton al Berlino.", "Ne forgesu la ŝlosilon!"]),
+        Z("Lina", "Ne zorgu, ni restos proksime al la bordo.", "Keine Sorge, wir bleiben nah am Ufer."),
+        Z("Tomaso", "Bone. Ho, rigardu tiun grandan ŝipon!", "Gut. Oh, schau dir das große Schiff an!"),
+        Z("Lina", "Ĝi veturas al la haveno.", "Es fährt zum Hafen."),
+        Z("Tomaso", "Poste ni serĉos konkojn sur la strando.", "Danach suchen wir Muscheln am Strand.",
+          falsch=["Hieraŭ ni serĉis konkojn.", "La lifto ne funkcias."]),
+    ],
+)
+
+GESPRAECHE["wetter-und-jahreszeiten"] = dict(
+    titel="Wie wird das Wetter?",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Kia vetero estos morgaŭ?", "Wie wird das Wetter morgen?"),
+        Z("Lina", "Matene pluvos, sed posttagmeze la suno brilos.",
+          "Morgens regnet es, aber nachmittags scheint die Sonne.",
+          falsch=["Matene pluvis, sed posttagmeze la suno brilis.", "Pluvu matene!"]),
+        Z("Tomaso", "Bone! Do ni povos promeni.", "Gut! Dann können wir spazieren gehen."),
+        Z("Lina", "Jes, sed kunportu vian pluvombrelon!", "Ja, aber nimm deinen Regenschirm mit!"),
+        Z("Tomaso", "Kial? Vi diris, ke la suno brilos!", "Warum? Du hast gesagt, dass die Sonne scheint!",
+          falsch=["Kial? Vi diros, ke la suno brilis!", "Kial? Brilu, suno!"]),
+        Z("Lina", "Oni neniam scias.", "Man weiß nie."),
+    ],
+)
+
+GESPRAECHE["tiere-in-der-natur"] = dict(
+    titel="Spuren im Schnee",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Rigardu, spuroj en la neĝo!", "Schau, Spuren im Schnee!"),
+        Z("Tomaso", "Ĉu de hundo?", "Von einem Hund?"),
+        Z("Lina", "Ne, mi pensas, ke vulpo pasis ĉi tie.", "Nein, ich glaube, hier ist ein Fuchs vorbeigekommen.",
+          falsch=["Ne, mi pensas, ke vulpo pasos ĉi tie.", "Ne, pasu ĉi tie!"]),
+        Z("Tomaso", "Kiel Vulpo, nia amiko el la aplikaĵo!", "Wie Vulpo, unser Freund aus der App!"),
+        Z("Lina", "Ha ha, jes! Sed ĉi tiu vulpo estas sovaĝa.", "Haha, ja! Aber dieser Fuchs ist wild."),
+        Z("Tomaso", "Do ni ne sekvu la spurojn.", "Dann folgen wir den Spuren lieber nicht.",
+          falsch=["Do ni sekvis la spurojn hieraŭ.", "Do la urso dormas."]),
+    ],
+)
+
+GESPRAECHE["farben-der-natur"] = dict(
+    titel="Welche Farbe?",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Mi volas farbi mian ĉambron. Kiun koloron vi proponas?",
+          "Ich will mein Zimmer streichen. Welche Farbe schlägst du vor?"),
+        Z("Tomaso", "Eble bluverdan? Ĝi estas moderna.", "Vielleicht Petrol? Das ist modern."),
+        Z("Lina", "Hm, tro malhela. Mi preferus ion helan.", "Hm, zu dunkel. Ich hätte lieber etwas Helles.",
+          falsch=["Mi trovis konkon sur la strando.", "La vulpo estas ruĝa."]),
+        Z("Tomaso", "Kaj lila, kiel siringo?", "Und lila, wie Flieder?"),
+        Z("Lina", "Jes! Lila estas perfekta.", "Ja! Lila ist perfekt."),
+        Z("Tomaso", "Bone, mi helpos vin farbi.", "Gut, ich helfe dir beim Streichen.",
+          falsch=["Bone, mi helpis vin farbi.", "Bone, farbu la lagon!"]),
+    ],
+)
+
+GESPRAECHE["hell-dunkel-bunt"] = dict(
+    titel="Eine neue Jacke",
+    personen={"Vendistino": 1, "Tomaso": 2},
+    zeilen=[
+        Z("Vendistino", "Bonan tagon! Kiel mi povas helpi vin?", "Guten Tag! Wie kann ich Ihnen helfen?"),
+        Z("Tomaso", "Mi serĉas jakon.", "Ich suche eine Jacke."),
+        Z("Vendistino", "Kiun koloron vi ŝatus?", "Welche Farbe hätten Sie gern?"),
+        Z("Tomaso", "Malhelbluan aŭ grizan, mi petas.", "Dunkelblau oder grau, bitte.",
+          falsch=["Mi aĉetis malhelbluan jakon.", "Ne, mi ne ŝatas muzikon."]),
+        Z("Vendistino", "Kaj ĉi tiu oranĝa? Ĝi estas tre moderna!", "Und diese orange? Die ist sehr modern!"),
+        Z("Tomaso", "Hm, eble tro brila por mi.", "Hm, vielleicht zu grell für mich.",
+          falsch=["Jes, la vetero estos bona.", "Ni iru al la strando!"]),
+    ],
+)
+
+# --- Beim Sport (ab 0.6) --------------------------------------------------
+
+GESPRAECHE["laufen"] = dict(
+    titel="Im Park",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Bonan matenon! Ĉu vi ankaŭ kuras ĉi tie?", "Guten Morgen! Läufst du auch hier?"),
+        Z("Tomaso", "Jes, ĉiun tagon. Mi trejnas por maratono.", "Ja, jeden Tag. Ich trainiere für einen Marathon.",
+          falsch=["Jes, mi kuros hieraŭ.", "Ne, la ondoj estas altaj."]),
+        Z("Lina", "Bonege! Kiom da kilometroj vi kuris hodiaŭ?", "Toll! Wie viele Kilometer bist du heute gelaufen?"),
+        Z("Tomaso", "Ok. Kaj nun mi bezonas paŭzon.", "Acht. Und jetzt brauche ich eine Pause.",
+          falsch=["Ok. Kaj morgaŭ mi kuris dek.", "Kuru ok kilometrojn!"]),
+        Z("Lina", "Ĉu ni kuros kune morgaŭ?", "Laufen wir morgen zusammen?"),
+        Z("Tomaso", "Kun plezuro!", "Gern!"),
+    ],
+)
+
+GESPRAECHE["radfahren"] = dict(
+    titel="Eine Panne",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Ho ne! Mia pneŭo estas malplena.", "Oh nein! Mein Reifen ist platt."),
+        Z("Lina", "Ĉu vi havas pumpilon?", "Hast du eine Pumpe?"),
+        Z("Tomaso", "Ne, mi forgesis ĝin hejme.", "Nein, ich habe sie zu Hause vergessen.",
+          falsch=["Ne, mi forgesos ĝin hejme.", "Ne, forgesu ĝin!"]),
+        Z("Lina", "Ne zorgu, mi havas unu. Atendu!", "Keine Sorge, ich habe eine. Warte!"),
+        Z("Tomaso", "Dankon! Vi savis mian tagon.", "Danke! Du hast meinen Tag gerettet.",
+          falsch=["Dankon! Vi savos mian tagon hieraŭ.", "Ni iru al la kino."]),
+        Z("Lina", "Nun ni povas bicikli plu.", "Jetzt können wir weiterfahren."),
+    ],
+)
+
+GESPRAECHE["kraftsport"] = dict(
+    titel="Im Fitnessstudio",
+    personen={"Trejnistino": 1, "Tomaso": 2},
+    zeilen=[
+        Z("Trejnistino", "Saluton! Ĉu vi jam trejnis hodiaŭ?", "Hallo! Hast du heute schon trainiert?"),
+        Z("Tomaso", "Ne ankoraŭ. Mi ĵus alvenis.", "Noch nicht. Ich bin gerade angekommen.",
+          falsch=["Ne ankoraŭ. Mi alvenos hieraŭ.", "Levu la halteron!"]),
+        Z("Trejnistino", "Bone. Komencu per la kruroj: tri serioj de dek.",
+          "Gut. Fang mit den Beinen an: drei Sätze mit zehn."),
+        Z("Tomaso", "Kaj poste?", "Und danach?"),
+        Z("Trejnistino", "Poste ni trejnos la brakojn kaj la dorson.", "Danach trainieren wir Arme und Rücken."),
+        Z("Tomaso", "Ho ve, morgaŭ ĉio doloros!", "Oh je, morgen tut alles weh!",
+          falsch=["Ho ve, hieraŭ ĉio doloros!", "Ho ve, doloru!"]),
+    ],
+)
+
+GESPRAECHE["bergwandern"] = dict(
+    titel="An der Hütte",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Fine ni atingis la kabanon!", "Endlich haben wir die Hütte erreicht!"),
+        Z("Lina", "Mi estas tre laca. Mi ripozos iomete.", "Ich bin sehr müde. Ich ruhe mich ein bisschen aus."),
+        Z("Tomaso", "Ĉu vi volas sandviĉon?", "Möchtest du ein Sandwich?"),
+        Z("Lina", "Jes, dankon! Kaj kie estas la botelo da akvo?", "Ja, danke! Und wo ist die Flasche Wasser?"),
+        Z("Tomaso", "En mia dorsosako. Momenton!", "In meinem Rucksack. Moment!",
+          falsch=["Mi migros al Berlino.", "Kunportu la dorsosakon hieraŭ!"]),
+        Z("Lina", "Rigardu la vidaĵon! Ĝi estas mirinda.", "Schau dir die Aussicht an! Sie ist wunderbar.",
+          falsch=["Ni grimpis sur la lifton.", "Mi estas kuristo."]),
+    ],
+)
+
+GESPRAECHE["kanu-und-zelten"] = dict(
+    titel="Am Lagerfeuer",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Kia bela vespero ĉe la fajro!", "Was für ein schöner Abend am Feuer!"),
+        Z("Tomaso", "Jes. Ĉu vi memoras, kiam nia kanuo renversiĝis?", "Ja. Erinnerst du dich, als unser Kanu gekentert ist?"),
+        Z("Lina", "Kompreneble! Ni estis tute malsekaj.", "Natürlich! Wir waren ganz nass.",
+          falsch=["Kompreneble! Ni estos tute malsekaj.", "Kompreneble! Estu malsekaj!"]),
+        Z("Tomaso", "Kaj la kuloj manĝis nin la tutan nokton.", "Und die Mücken haben uns die ganze Nacht gefressen."),
+        Z("Lina", "Morgaŭ ni remos al la alia bordo.", "Morgen paddeln wir zum anderen Ufer."),
+        Z("Tomaso", "Bone, sed ĉi tiun fojon kun savveŝtoj!", "Gut, aber diesmal mit Schwimmwesten!",
+          falsch=["Bone, sed lastan fojon kun savveŝtoj!", "La lifto ne funkcias."]),
+    ],
+)
+
+GESPRAECHE["wettkampf"] = dict(
+    titel="Das Finale",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Ĉu vi spektis la finalon hieraŭ?", "Hast du gestern das Finale gesehen?"),
+        Z("Lina", "Jes! Nia teamo venkis tri kontraŭ du!", "Ja! Unsere Mannschaft hat drei zu zwei gewonnen!",
+          falsch=["Jes! Nia teamo venkos tri kontraŭ du!", "Jes! Venku, teamo!"]),
+        Z("Tomaso", "Mi ne povis kredi! Kaj la lasta poento?", "Ich konnte es nicht glauben! Und der letzte Punkt?"),
+        Z("Lina", "Belega! La publiko saltis kaj kantis.", "Wunderschön! Das Publikum ist gesprungen und hat gesungen."),
+        Z("Tomaso", "Kaj nun ili ricevos la pokalon.", "Und jetzt bekommen sie den Pokal."),
+        Z("Lina", "Kaj orajn medalojn!", "Und Goldmedaillen!",
+          falsch=["Kaj bronzan ŝuon!", "Kaj ni naĝis en la lago."]),
+    ],
+)
+
+# --- Kalender und Uhrzeit (ab 0.6) -----------------------------------------
+
+GESPRAECHE["wochentage"] = dict(
+    titel="Wann hast du Zeit?",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Tomaso, ĉu vi havas tempon ĵaŭdon?", "Tomaso, hast du am Donnerstag Zeit?"),
+        Z("Tomaso", "Ne, ĵaŭdon mi laboras ĝis la vespero.", "Nein, am Donnerstag arbeite ich bis zum Abend.",
+          falsch=["Ne, hieraŭ estis lundo.", "Jes, ĵaŭdo estas en majo."]),
+        Z("Lina", "Kaj vendredon?", "Und am Freitag?"),
+        Z("Tomaso", "Vendredon mi estas libera!", "Am Freitag habe ich frei!",
+          falsch=["Vendredon mi estis libera.", "Vendredo estas mia frato."]),
+        Z("Lina", "Bonege! Ni iru al la kino vendredon vespere.", "Super! Lass uns am Freitagabend ins Kino gehen."),
+        Z("Tomaso", "Ĝis vendredo!", "Bis Freitag!"),
+    ],
+)
+
+GESPRAECHE["monate-und-datum"] = dict(
+    titel="Wann hast du Geburtstag?",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Tomaso", "Lina, kiam estas via naskiĝtago?", "Lina, wann hast du Geburtstag?"),
+        Z("Lina", "Mia naskiĝtago estas la deka de junio. Kaj via?", "Mein Geburtstag ist der zehnte Juni. Und deiner?",
+          falsch=["Junio estas la sesa tago.", "Mia naskiĝtago estis kalendaro."]),
+        Z("Tomaso", "Mia estas en decembro, tuj antaŭ Kristnasko.", "Meiner ist im Dezember, kurz vor Weihnachten."),
+        Z("Lina", "Ho, do vi ricevas donacojn dufoje!", "Oh, dann bekommst du doppelt Geschenke!",
+          falsch=["Ho, do vi naskiĝis en julio!", "Ho, Kristnasko estas en aprilo!"]),
+        Z("Tomaso", "Bedaŭrinde ne. Ĉiuj donas al mi nur unu donacon.", "Leider nicht. Alle schenken mir nur ein Geschenk."),
+        Z("Lina", "Kompatinda Tomaso!", "Armer Tomaso!"),
+    ],
+)
+
+GESPRAECHE["uhrzeit"] = dict(
+    titel="Zu spät!",
+    personen=LINA_TOMASO,
+    zeilen=[
+        Z("Lina", "Tomaso, kioma horo estas?", "Tomaso, wie spät ist es?"),
+        Z("Tomaso", "Estas la oka kaj duono.", "Es ist halb neun.",
+          falsch=["Estas la oka monato.", "Mi havas du horojn."]),
+        Z("Lina", "Ho ve! La trajno foriras je kvarono antaŭ la naŭa!", "Oh je! Der Zug fährt um Viertel vor neun ab!"),
+        Z("Tomaso", "Do ni havas nur dek kvin minutojn. Rapidu!", "Dann haben wir nur fünfzehn Minuten. Beeil dich!",
+          falsch=["Do ni havis dek kvin horojn.", "Do la trajno alvenis hieraŭ."]),
+        Z("Lina", "Mi neniam plu malfruos!", "Ich komme nie wieder zu spät!"),
+        Z("Tomaso", "Tion vi diris ankaŭ lastan semajnon.", "Das hast du letzte Woche auch gesagt."),
+    ],
+)

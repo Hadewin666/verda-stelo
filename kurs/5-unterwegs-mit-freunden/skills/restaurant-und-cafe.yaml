@@ -104,18 +104,25 @@ Phrases:
   Translation: Die Kinder wollen Eis.
   Alternative translations:
   - Die Kinder möchten Eis.
+- Phrase: Ni manĝis tre bone.
+  Translation: Wir haben sehr gut gegessen.
+- Phrase: Ĉu vi povus alporti akvon?
+  Translation: Könnten Sie Wasser bringen?
+  Alternative translations:
+  - Könntest du Wasser bringen?
+  - Könnten Sie bitte Wasser bringen?
 Mini-dictionary:
   Esperanto:
   - menuon: Speisekarte (Akkusativ)
   - mendi: bestellen
   - supon: Suppe (Akkusativ)
   - tablo: Tisch
-  - libera: frei
   - kuko: Kuchen
   - bongusta: lecker
   - teojn: Tees (Akkusativ)
   - pagi: bezahlen
   - glaciaĵon: Eis (Akkusativ)
+  - alporti: bringen
   - vesperon: Abend (Akkusativ)
   - menuo: Speisekarte
   - salaton: Salat (Akkusativ)
@@ -137,7 +144,8 @@ Mini-dictionary:
   - bestellen: mendi
   - frei: libera
   - lecker: bongusta
-  - Kann: povas
+  - Könnten: povus
+  - bringen: alporti
 Gespräch:
   Titel: Im Restaurant
   Personen:

@@ -1,0 +1,219 @@
+Skill:
+  Name: Wald und Bäume
+  Id: 29
+  Thumbnails:
+  - 🌲
+  - 🌳
+  - 🎄
+New words:
+- Word: arbaro
+  Translation: Wald
+  Images:
+  - 🌲
+  - 🌲
+  - 🌲
+- Word: kverko
+  Translation: Eiche
+  Images:
+  - 🌳
+  - 🌳
+  - 🌳
+- Word: piceo
+  Translation: Fichte
+  Images:
+  - 🎄
+  - 🎄
+  - 🎄
+- Word: acero
+  Translation: Ahorn
+  Images:
+  - 🍁
+  - 🍁
+  - 🍁
+- Word: kaŝtano
+  Translation: Kastanie
+  Images:
+  - 🌰
+  - 🌰
+  - 🌰
+- Word: folio
+  Translation: Blatt
+  Images:
+  - 🍃
+  - 🍃
+  - 🍃
+- Word: branĉo
+  Translation: Ast
+  Also accepted:
+  - Zweig
+  Images:
+  - 🪵
+  - 🪵
+  - 🪵
+- Word: fungo
+  Translation: Pilz
+  Images:
+  - 🍄
+  - 🍄
+  - 🍄
+- Word: filiko
+  Translation: Farn
+  Images:
+  - 🌿
+  - 🌿
+  - 🌿
+- Word: betulo
+  Translation: Birke
+- Word: fago
+  Translation: Buche
+- Word: pino
+  Translation: Kiefer
+- Word: abio
+  Translation: Tanne
+- Word: tilio
+  Translation: Linde
+- Word: saliko
+  Translation: Weide
+- Word: radiko
+  Translation: Wurzel
+- Word: trunko
+  Translation: Stamm
+  Also accepted:
+  - Baumstamm
+- Word: musko
+  Translation: Moos
+- Word: arbusto
+  Translation: Strauch
+  Also accepted:
+  - Busch
+- Word: pinglo
+  Translation: Nadel
+Phrases:
+- Phrase: La arbaro estas granda kaj malluma.
+  Translation: Der Wald ist groß und dunkel.
+- Phrase: En aŭtuno la folioj fariĝas flavaj kaj ruĝaj.
+  Translation: Im Herbst werden die Blätter gelb und rot.
+- Phrase: Hieraŭ ni trovis multajn fungojn.
+  Translation: Gestern haben wir viele Pilze gefunden.
+- Phrase: Ĉu tiu arbo estas kverko aŭ fago?
+  Translation: Ist dieser Baum eine Eiche oder eine Buche?
+- Phrase: La kverko havas profundajn radikojn.
+  Translation: Die Eiche hat tiefe Wurzeln.
+- Phrase: Sur la tero kreskas musko kaj filikoj.
+  Translation: Auf dem Boden wachsen Moos und Farne.
+- Phrase: Piceo kaj abio havas pinglojn.
+  Translation: Fichte und Tanne haben Nadeln.
+  Alternative translations:
+  - Die Fichte und die Tanne haben Nadeln.
+- Phrase: Ni sidiĝos sub la granda tilio.
+  Translation: Wir setzen uns unter die große Linde.
+  Alternative translations:
+  - Wir werden uns unter die große Linde setzen.
+- Phrase: La infanoj kolektas kaŝtanojn.
+  Translation: Die Kinder sammeln Kastanien.
+- Phrase: Se mi estus birdo, mi loĝus sur alta branĉo.
+  Translation: Wenn ich ein Vogel wäre, würde ich auf einem hohen Ast wohnen.
+Mini-dictionary:
+  Esperanto:
+  - arbaro: Wald
+  - malluma: dunkel (ohne Licht)
+  - aŭtuno: Herbst
+  - folioj: Blätter
+  - fariĝas: wird, werden
+  - flavaj: gelb (Mehrzahl)
+  - ruĝaj: rot (Mehrzahl)
+  - fungojn: Pilze (Akkusativ)
+  - arbo: Baum
+  - kverko: Eiche
+  - fago: Buche
+  - profundajn: tief (Akkusativ Mehrzahl)
+  - radikojn: Wurzeln (Akkusativ)
+  - tero: Erde, Boden
+  - kreskas: wächst, wachsen
+  - musko: Moos
+  - filikoj: Farne
+  - Piceo: Fichte
+  - abio: Tanne
+  - pinglojn: Nadeln (Akkusativ)
+  - sidiĝos: werden uns setzen
+  - sub: unter
+  - tilio: Linde
+  - kolektas: sammelt, sammeln
+  - kaŝtanojn: Kastanien (Akkusativ)
+  - loĝus: würde wohnen
+  - alta: hoch
+  - branĉo: Ast
+  - fungo: Pilz
+  - tuŝu: fass an!
+  - venena: giftig
+  - betulo: Birke
+  - blankan: weiß (Akkusativ)
+  - trunkon: Stamm (Akkusativ)
+  - acero: Ahorn
+  - aceron: Ahorn (Akkusativ)
+  - Fermu: schließ!
+  Deutsch:
+  - Wald: arbaro
+  - Eiche: kverko
+  - Fichte: piceo
+  - Ahorn: acero
+  - Kastanie: kaŝtano
+  - Blatt: folio
+  - Ast: branĉo
+  - Pilz: fungo
+  - Farn: filiko
+  - Birke: betulo
+  - Buche: fago
+  - Kiefer: pino
+  - Tanne: abio
+  - Linde: tilio
+  - Weide: saliko
+  - Wurzel: radiko
+  - Stamm: trunko
+  - Moos: musko
+  - Strauch: arbusto
+  - Nadel: pinglo
+  - dunkel: malhela
+  - Herbst: aŭtuno
+  - Blätter: folioj
+  - Pilze: fungoj
+  - tiefe: profunda
+  - Wurzeln: radikoj
+  - Boden: tero
+  - wachsen: kreski
+  - Farne: filikoj
+  - Nadeln: pingloj
+  - unter: sub
+  - sammeln: kolekti
+  - Kastanien: kaŝtanoj
+  - hohen: alta
+Gespräch:
+  Titel: Im Wald
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Rigardu, tie estas granda fungo!
+    Deutsch: Schau, da ist ein großer Pilz!
+  - Wer: Lina
+    Esperanto: Ne tuŝu ĝin! Eble ĝi estas venena.
+    Deutsch: Fass ihn nicht an! Vielleicht ist er giftig.
+  - Wer: Tomaso
+    Esperanto: Bone, bone. Kiu arbo estas tiu?
+    Deutsch: Gut, gut. Welcher Baum ist das?
+  - Wer: Lina
+    Esperanto: Tio estas betulo. Ĝi havas blankan trunkon.
+    Deutsch: Das ist eine Birke. Sie hat einen weißen Stamm.
+    Falsche Antworten:
+    - Ni trovis multajn fungojn.
+    - Ne, mi ne aŭdis ĝin.
+  - Wer: Tomaso
+    Esperanto: Kaj la arbo kun la ruĝaj folioj?
+    Deutsch: Und der Baum mit den roten Blättern?
+  - Wer: Lina
+    Esperanto: Tio estas acero. En aŭtuno ĝi estas tre bela.
+    Deutsch: Das ist ein Ahorn. Im Herbst ist er sehr schön.
+    Falsche Antworten:
+    - Mi vidis aceron hieraŭ.
+    - Fermu la pordon!

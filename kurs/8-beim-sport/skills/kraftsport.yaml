@@ -1,0 +1,205 @@
+Skill:
+  Name: Kraftsport
+  Id: 39
+  Thumbnails:
+  - 💪
+  - 🦾
+  - 🏋️
+New words:
+- Word: muskolo
+  Translation: Muskel
+  Images:
+  - 💪
+  - 💪
+  - 💪
+- Word: forta
+  Translation: stark
+  Images:
+  - 🦾
+  - 🦾
+  - 🦾
+- Word: levi
+  Translation: heben
+  Images:
+  - 🏋️
+  - 🏋️
+  - 🏋️
+- Word: pezo
+  Translation: Gewicht
+  Images:
+  - ⚖️
+  - ⚖️
+  - ⚖️
+- Word: ripeto
+  Translation: Wiederholung
+  Images:
+  - 🔁
+  - 🔁
+  - 🔁
+- Word: kruro
+  Translation: Bein
+  Images:
+  - 🦵
+  - 🦵
+  - 🦵
+- Word: malforta
+  Translation: schwach
+- Word: haltero
+  Translation: Hantel
+- Word: kilogramo
+  Translation: Kilogramm
+  Also accepted:
+  - Kilo
+- Word: serio
+  Translation: Satz
+  Also accepted:
+  - Serie
+- Word: brako
+  Translation: Arm
+- Word: dorso
+  Translation: Rücken
+- Word: ventro
+  Translation: Bauch
+- Word: ŝultro
+  Translation: Schulter
+- Word: puŝi
+  Translation: drücken
+  Also accepted:
+  - schieben
+- Word: tiri
+  Translation: ziehen
+- Word: trejnejo
+  Translation: Fitnessstudio
+- Word: korpo
+  Translation: Körper
+Phrases:
+- Phrase: Mi iras al la trejnejo tri fojojn semajne.
+  Translation: Ich gehe dreimal pro Woche ins Fitnessstudio.
+  Alternative translations:
+  - Ich gehe dreimal in der Woche ins Fitnessstudio.
+- Phrase: Li levas halteron de kvindek kilogramoj.
+  Translation: Er hebt eine Hantel von fünfzig Kilo.
+  Alternative translations:
+  - Er hebt eine Hantel mit fünfzig Kilo.
+- Phrase: Faru tri seriojn de dek ripetoj.
+  Translation: Mach drei Sätze mit zehn Wiederholungen.
+- Phrase: Miaj brakoj estas tro malfortaj.
+  Translation: Meine Arme sind zu schwach.
+- Phrase: Post la trejnado doloris mia dorso.
+  Translation: Nach dem Training hat mein Rücken wehgetan.
+  Alternative translations:
+  - Nach dem Training tat mir der Rücken weh.
+- Phrase: Puŝu kaj tiru malrapide!
+  Translation: Drück und zieh langsam!
+- Phrase: Por fortaj kruroj ni trejnos ĉiun lundon.
+  Translation: Für starke Beine trainieren wir jeden Montag.
+  Alternative translations:
+  - Für starke Beine werden wir jeden Montag trainieren.
+- Phrase: Se mi estus pli forta, mi levus pli.
+  Translation: Wenn ich stärker wäre, würde ich mehr heben.
+- Phrase: Sporto estas bona por la korpo kaj la sano.
+  Translation: Sport ist gut für den Körper und die Gesundheit.
+- Phrase: Kiom pezas tiu haltero?
+  Translation: Wie viel wiegt diese Hantel?
+Mini-dictionary:
+  Esperanto:
+  - trejnejo: Fitnessstudio
+  - fojojn: Mal (Akkusativ Mehrzahl)
+  - semajne: pro Woche
+  - levas: hebt
+  - halteron: Hantel (Akkusativ)
+  - kvindek: fünfzig
+  - kilogramoj: Kilogramm (Mehrzahl)
+  - Faru: mach!
+  - seriojn: Sätze (Akkusativ)
+  - ripetoj: Wiederholungen
+  - brakoj: Arme
+  - malfortaj: schwach (Mehrzahl)
+  - doloris: tat weh
+  - dorso: Rücken
+  - Puŝu: drück!
+  - tiru: zieh!
+  - fortaj: stark (Mehrzahl)
+  - kruroj: Beine
+  - trejnos: werden trainieren
+  - lundon: Montag (Akkusativ)
+  - levus: würde heben
+  - Sporto: Sport
+  - korpo: Körper
+  - sano: Gesundheit
+  - pezas: wiegt
+  - haltero: Hantel
+  - trejnis: hast trainiert
+  - ĵus: gerade eben
+  - Levu: heb!
+  - Komencu: fang an!
+  - serioj: Sätze, Serien
+  - brakojn: Arme (Akkusativ)
+  - dorson: Rücken (Akkusativ)
+  - doloros: wird wehtun
+  - doloru: tu weh!
+  Deutsch:
+  - Muskel: muskolo
+  - stark: forta
+  - heben: levi
+  - Gewicht: pezo
+  - Wiederholung: ripeto
+  - Bein: kruro
+  - schwach: malforta
+  - Hantel: haltero
+  - Kilogramm: kilogramo
+  - Satz: serio
+  - Rücken: dorso
+  - Bauch: ventro
+  - Schulter: ŝultro
+  - drücken: puŝi
+  - Fitnessstudio: trejnejo
+  - Körper: korpo
+  - dreimal: tri fojojn
+  - pro: -e (semajne = pro Woche)
+  - hebt: levas
+  - fünfzig: kvindek
+  - Kilo: kilogramo
+  - Mach: faru
+  - Sätze: serioj
+  - Wiederholungen: ripetoj
+  - Arme: brakoj
+  - wehgetan: doloris
+  - Drück: puŝu
+  - zieh: tiru
+  - starke: forta
+  - Beine: kruroj
+  - stärker: pli forta
+  - mehr: pli
+  - Gesundheit: sano
+  - wiegt: pezas
+Gespräch:
+  Titel: Im Fitnessstudio
+  Personen:
+    Trejnistino: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Trejnistino
+    Esperanto: Saluton! Ĉu vi jam trejnis hodiaŭ?
+    Deutsch: Hallo! Hast du heute schon trainiert?
+  - Wer: Tomaso
+    Esperanto: Ne ankoraŭ. Mi ĵus alvenis.
+    Deutsch: Noch nicht. Ich bin gerade angekommen.
+    Falsche Antworten:
+    - Ne ankoraŭ. Mi alvenos hieraŭ.
+    - Levu la halteron!
+  - Wer: Trejnistino
+    Esperanto: 'Bone. Komencu per la kruroj: tri serioj de dek.'
+    Deutsch: 'Gut. Fang mit den Beinen an: drei Sätze mit zehn.'
+  - Wer: Tomaso
+    Esperanto: Kaj poste?
+    Deutsch: Und danach?
+  - Wer: Trejnistino
+    Esperanto: Poste ni trejnos la brakojn kaj la dorson.
+    Deutsch: Danach trainieren wir Arme und Rücken.
+  - Wer: Tomaso
+    Esperanto: Ho ve, morgaŭ ĉio doloros!
+    Deutsch: Oh je, morgen tut alles weh!
+    Falsche Antworten:
+    - Ho ve, hieraŭ ĉio doloros!
+    - Ho ve, doloru!

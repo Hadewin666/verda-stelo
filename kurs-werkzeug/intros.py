@@ -624,3 +624,494 @@ Das **-n** zeigt die Richtung an, genauso bei *maldekstren*, *hejmen* (nach Haus
 
 *dekstre* (rechts) → ***mal**dekstre* (links), *proksime* (nah) → ***mal**proksime* (weit weg)
 """
+
+# ======================================================================
+# Ab Version 0.6
+
+INTROS["vergangenheit"] = """
+# Vergangenheit ⏪
+
+## Eine Endung für alles: -is
+
+Egal ob ich, du, er oder wir: Die Vergangenheit endet immer auf **-is**.
+
+* *vidi* → *mi vid**is*** = ich sah / ich habe gesehen
+* *fari* → *ni far**is*** = wir machten / wir haben gemacht
+* *esti* → *ŝi est**is*** = sie war
+
+Im Deutschen gibt es „ich sah“ und „ich habe gesehen“. Im Esperanto ist beides einfach **-is**.
+
+## Wann war das?
+
+* *hieraŭ* = gestern
+* *lastan semajnon* = letzte Woche (Zeitangabe im Akkusativ)
+* *antaŭ unu jaro* = vor einem Jahr
+* *jam* = schon: *Li jam finis.* = Er ist schon fertig.
+
+## ke = dass
+
+*Ŝi diris, **ke** ŝi venos.* = Sie hat gesagt, **dass** sie kommt.
+"""
+
+INTROS["zukunft"] = """
+# Zukunft ⏩
+
+## Die Endung -os
+
+* *helpi* → *mi help**os*** = ich werde helfen
+* *esti* → *estos* = wird sein
+
+Im Deutschen sagt man oft „Morgen rufe ich an“ in der Gegenwart. Im Esperanto steht dann trotzdem **-os**:
+*Morgaŭ mi telefon**os**.*
+
+## Wann?
+
+* *baldaŭ* = bald, *iam* = irgendwann
+* *venontan monaton* = nächsten Monat (*venonta* = kommend)
+* *morgaŭ matene* = morgen früh, *vespere* = abends
+
+## Die drei Zeiten auf einen Blick
+
+| Vergangenheit | Gegenwart | Zukunft |
+| --- | --- | --- |
+| mi lern**is** | mi lern**as** | mi lern**os** |
+"""
+
+INTROS["wenn-und-wuerde"] = """
+# Wenn und würde 💭
+
+## Die Endung -us
+
+Mit **-us** sagst du, was sein **könnte** oder **würde**:
+
+* *Mi vojaĝ**us**.* = Ich würde reisen.
+* *Se mi est**us** riĉa …* = Wenn ich reich wäre …
+
+Beide Teile des Satzes bekommen **-us**:
+*Se mi hav**us** tempon, mi ven**us**.* = Wenn ich Zeit hätte, würde ich kommen.
+
+## Höflich fragen
+
+* *Ĉu vi pov**us** helpi min?* = Könntest du mir helfen?
+* *Mi ŝat**us** …* = Ich hätte gern …
+
+## Echtes „wenn“ mit -os
+
+Wenn etwas wirklich passieren kann, steht **-os**:
+*Se pluv**os**, ni rest**os** hejme.* = Wenn es regnet, bleiben wir zu Hause.
+"""
+
+INTROS["bitte-und-befehle"] = """
+# Bitte und Befehle 👉
+
+## Die Endung -u
+
+* *atendi* → ***Atendu!*** = Warte!
+* *sidiĝi* → ***Sidiĝu!*** = Setz dich!
+* *Ne forges**u**!* = Vergiss nicht!
+
+## Höflicher
+
+* ***Bonvolu** sidiĝi.* = Bitte setz dich. (*bonvolu* + Grundform auf -i)
+* *Malfermu la fenestron, **mi petas**.* = Öffne bitte das Fenster.
+
+## Gemeinsam
+
+* *Ni ir**u**!* = Lass uns gehen! / Gehen wir!
+
+## Alle Verbformen auf einen Blick
+
+* **-i** Grundform: *lerni* = lernen
+* **-as** jetzt: *mi lernas* = ich lerne
+* **-is** früher: *mi lernis* = ich lernte
+* **-os** später: *mi lernos* = ich werde lernen
+* **-us** würde: *mi lernus* = ich würde lernen
+* **-u** Befehl: *Lernu!* = Lerne!
+"""
+
+INTROS["wald-und-baeume"] = """
+# Wald und Bäume 🌲
+
+## -ar-: eine Gruppe
+
+* *arbo* (Baum) → *arb**ar**o* = Wald (viele Bäume)
+* *monto* (Berg) → *mont**ar**o* = Gebirge
+
+## Werden: fariĝi
+
+*La folioj **fariĝas** flavaj.* = Die Blätter werden gelb.
+
+## Wo?
+
+* *sur la tero* = auf dem Boden
+* *sub la tilio* = unter der Linde
+* *sur alta branĉo* = auf einem hohen Ast
+
+## Zeitformen im Wald
+
+* *Hieraŭ ni **trovis** fungojn.* = Gestern haben wir Pilze gefunden.
+* *Ni **sidiĝos** sub la tilio.* = Wir setzen uns unter die Linde.
+* *Se mi **estus** birdo …* = Wenn ich ein Vogel wäre …
+"""
+
+INTROS["blumen-und-garten"] = """
+# Blumen und Garten 🌷
+
+## Vergleichen: pli … ol
+
+*La sunfloro estas **pli** alta **ol** mi.* = Die Sonnenblume ist größer **als** ich.
+
+## sen = ohne
+
+*Sen akvo la plantoj velkos.* = Ohne Wasser werden die Pflanzen welken.
+
+## Aus Wörtern werden Verben
+
+* *floro* (Blume) → *flor**i*** = blühen
+* *akvo* (Wasser) → *akv**um**i* = gießen
+* *planto* (Pflanze) → *plant**i*** = pflanzen
+
+## Wie viele?
+
+*Kiom **da** semoj?* = Wie viele Samen? Nach *kiom* und Mengen steht **da**.
+"""
+
+INTROS["berge-und-taeler"] = """
+# Berge und Täler ⛰️
+
+## Klein und groß: -et- und -eg-
+
+* *monto* → *mont**et**o* = Hügel (kleiner Berg)
+* *bela* → *bel**eg**a* = wunderschön (sehr schön)
+
+## Wohin? Akkusativ nach sur und en
+
+* *sur la monteto* = auf dem Hügel (Ort)
+* *sur la monteto**n*** = auf den Hügel (Richtung)
+
+## Schon mal?
+
+*Ĉu vi **iam** estis en dezerto?* = Warst du schon einmal in einer Wüste?
+"""
+
+INTROS["see-fluss-und-meer"] = """
+# See, Fluss und Meer 🌊
+
+## el = aus
+
+* *kastelo el sablo* = eine Burg aus Sand
+* *la akvo el la fonto* = das Wasser aus der Quelle
+
+## In etwas hinein: en + Akkusativ
+
+* *en la haveno* = im Hafen
+* *en la haveno**n*** = in den Hafen (hinein)
+
+## Am Wasser
+
+* *apud la maro* = am Meer (neben dem Meer)
+* *ĉe la bordo* = am Ufer
+
+## Alle Zeiten
+
+* *Ni **naĝis** en la lago.* = Wir sind im See geschwommen.
+* *La ŝipo **alvenos** je la sepa.* = Das Schiff kommt um sieben an.
+* *Se mi **loĝus** apud la maro …* = Wenn ich am Meer wohnen würde …
+"""
+
+INTROS["wetter-und-jahreszeiten"] = """
+# Wetter und Jahreszeiten 🌦️
+
+## Wetter ohne „es“
+
+Im Deutschen sagt man „**es** regnet“. Esperanto braucht dafür kein Wort:
+
+* ***Pluvas.*** = Es regnet.
+* ***Neĝos.*** = Es wird schneien.
+* *Estas varm**e**.* = Es ist warm. (Adverb auf **-e**)
+
+## Jahreszeiten
+
+*printempo, somero, aŭtuno, vintro* – mit *en*: *en somero* = im Sommer.
+
+## Tageszeiten auf -e
+
+*matene* = morgens, *posttagmeze* = nachmittags, *vespere* = abends, *nokte* = nachts
+"""
+
+INTROS["tiere-in-der-natur"] = """
+# Tiere in der Natur 🦊
+
+## Kennst du schon *vulpo*?
+
+Unser Maskottchen heißt **Vulpo** – auf Esperanto ist das einfach „Fuchs“!
+
+## Junge Tiere: -id-
+
+* *vulpo* → *vulp**id**o* = Fuchsjunges
+* *urso* → *urs**id**o* = Bärenjunges
+
+## Angst haben: timi
+
+*Ĉu vi **timas** serpentojn?* = Hast du **Angst vor** Schlangen? (direktes Objekt im Akkusativ)
+
+## Früher: iam
+
+*Iam lupoj loĝis ĉi tie.* = Früher lebten hier Wölfe.
+"""
+
+INTROS["farben-der-natur"] = """
+# Farben der Natur 🎨
+
+## Farben selbst bauen
+
+Esperanto bildet viele Farben aus Dingen der Natur:
+
+* ***-kolora*** = „-farben“: *siringo* (Flieder) → *siringokolora* = fliederfarben, *pruno* (Pflaume) → *prunkolora* = pflaumenfarben
+* Ding + Grundfarbe: *ĉielo* + *blua* → *ĉielblua* = himmelblau, *olivo* + *verda* → *olivverda* = olivgrün
+* Ding + **-a**: *turkiso* (Türkis) → *turkisa* = türkis, *okro* (Ocker) → *okra*
+
+## Petrol
+
+Für „petrol“ sagt man *bluverda* (blaugrün).
+
+## Farbe nach dem Objekt
+
+Beim Streichen steht die Farbe **ohne** -n: *Mi farbus la domon lila.* = Ich würde das Haus lila streichen.
+"""
+
+INTROS["hell-dunkel-bunt"] = """
+# Hell, dunkel, bunt 🌈
+
+## hel- und malhel-
+
+* *hela* = hell → *helblua* = hellblau, *helverda* = hellgrün
+* *malhela* = dunkel → *malhelblua* = dunkelblau, *malhelruĝa* = dunkelrot
+
+## Farben passen sich an
+
+Wie alle Adjektive bekommen Farben **-j** und **-n**:
+*Ŝi portas malhelblua**n** robo**n**.* – *La steloj estas brila**j**.*
+
+## Der, die, das Liebste: plej
+
+*Kiu estas via **plej** ŝatata koloro?* = Was ist deine Lieblingsfarbe?
+(*plej* = am meisten, *ŝatata* = gemocht)
+"""
+
+INTROS["laufen"] = """
+# Laufen 🏃
+
+## Personen: -ist-
+
+* *kuri* (laufen) → *kur**ist**o* = Läufer (jemand, der läuft, auch als Sport)
+
+## Tätigkeit: -ad-
+
+* *trejni* (trainieren) → *trejn**ad**o* = Training
+
+## Vorher und nachher
+
+* *antaŭ la kuro* = vor dem Lauf
+* *post la trejnado* = nach dem Training
+
+## Vergleichen
+
+*pli rapide* = schneller, *pli ofte* = öfter:
+*Se mi trejn**us** pli ofte, mi kur**us** pli rapide.*
+"""
+
+INTROS["radfahren"] = """
+# Radfahren 🚴
+
+## Verben aus Dingen
+
+* *biciklo* (Fahrrad) → *bicikl**i*** = Rad fahren
+* *bremso* (Bremse) → *brems**i*** = bremsen
+
+## Werkzeuge: -il-
+
+* *pumpi* (pumpen) → *pump**il**o* = Pumpe
+
+## Rauf und runter
+
+* *supren* = nach oben, bergauf
+* *malsupren* = nach unten, bergab
+
+## Entlang: laŭ
+
+*La biciklovojo iras **laŭ** la rivero.* = Der Radweg führt am Fluss entlang.
+"""
+
+INTROS["kraftsport"] = """
+# Kraftsport 💪
+
+## Wie oft?
+
+* *fojo* = Mal: *tri fojojn semajne* = dreimal pro Woche
+* *ĉiun lundon* = jeden Montag
+
+## Weh tun: dolori
+
+Der Körperteil ist das Subjekt: *Mia dorso doloras.* = Mein Rücken tut weh.
+
+## Gegenteile mit mal-
+
+*forta* (stark) ↔ *malforta* (schwach)
+
+## Befehle im Training
+
+*Faru! Puŝu! Tiru! Levu!* = Mach! Drück! Zieh! Heb!
+"""
+
+INTROS["bergwandern"] = """
+# Bergwandern 🥾
+
+## man: oni
+
+*Por grimpi **oni** bezonas ŝnuron.* = Zum Klettern braucht **man** ein Seil.
+
+## Menge: da
+
+*botelo **da** akvo* = eine Flasche Wasser
+
+## Zusammengesetzte Verben
+
+* *iri* + *supren* → *supreniri* = hinaufgehen
+* *kun* + *porti* → *kunporti* = mitnehmen
+
+## Personen auf -anto
+
+*migri* (wandern) → *migr**ant**o* = Wanderer (jemand, der gerade wandert)
+"""
+
+INTROS["kanu-und-zelten"] = """
+# Kanu und Zelten 🛶
+
+## Jeder und alle
+
+* *ĉiu* = jeder: *Ĉiu portu savveŝton!* = Jeder soll eine Schwimmweste tragen!
+* *ĉiuj* = alle: *ĉiuj miaj vestoj* = alle meine Kleider
+
+## Ort für etwas: -ej- und -ar-
+
+* *tendo* (Zelt) → *tend**ar**o* = Zeltlager (viele Zelte)
+* *tendumi* = zelten
+
+## -iĝ-: von selbst
+
+*renversi* = umkippen (etwas) → *renvers**iĝ**i* = kentern, umkippen (von selbst)
+
+## Erinnerst du dich?
+
+*Ĉu vi memoras, **kiam** …?* = Erinnerst du dich, **als** …?
+"""
+
+INTROS["wettkampf"] = """
+# Wettkampf 🏆
+
+## venki oder gajni?
+
+* *venki* = siegen, besiegen: *Nia teamo venkis!*
+* *gajni* = (etwas) gewinnen: *Ŝi gajnis oran medalon.*
+
+## Gold, Silber, Bronze
+
+*ora, arĝenta, bronza* – aus *oro* (Gold), *arĝento* (Silber), *bronzo* (Bronze).
+
+## Ergebnisse
+
+*tri **kontraŭ** du* = drei zu zwei (*kontraŭ* = gegen)
+
+## Alle Zeiten im Stadion
+
+* *Nia teamo venk**is**.* – *Morgaŭ est**os** la konkurso.* – *Se ni venk**os**, ni ricev**os** la pokalon.*
+"""
+
+INTROS["wochentage"] = """
+# Wochentage 📆
+
+## Die sieben Tage
+
+| Esperanto | Deutsch |
+| --- | --- |
+| lundo | Montag |
+| mardo | Dienstag |
+| merkredo | Mittwoch |
+| ĵaŭdo | Donnerstag |
+| vendredo | Freitag |
+| sabato | Samstag |
+| dimanĉo | Sonntag |
+
+Wochentage und Monate schreibt man im Esperanto **klein**.
+
+## Am Montag, montags
+
+* *lundon* oder *je lundo* = am Montag (Zeitangabe mit **-n**)
+* *lunde* = montags, am Montag (Adverb auf **-e**)
+* *de lundo ĝis vendredo* = von Montag bis Freitag
+
+## Vom Vorgestern bis Übermorgen
+
+*antaŭhieraŭ* → *hieraŭ* → *hodiaŭ* → *morgaŭ* → *postmorgaŭ*
+
+*antaŭ* = vor, *post* = nach: Daraus entstehen vorgestern und übermorgen.
+
+## Wörter selbst bauen
+
+*labortago* (Arbeitstag), *libertago* (freier Tag) und *ĉiutage* (jeden Tag) setzen sich aus bekannten Teilen zusammen: *labori* + *tago*, *libera* + *tago*, *ĉiu* + *tago* + **-e**.
+"""
+
+INTROS["monate-und-datum"] = """
+# Monate und Datum 📅
+
+## Die Monate
+
+Die Monate sind dem Deutschen sehr ähnlich und enden alle auf **-o**:
+*januaro, februaro, marto, aprilo, majo, junio, julio, aŭgusto, septembro, oktobro, novembro, decembro*
+
+* *en majo* = im Mai
+
+## Ordnungszahlen: einfach -a anhängen
+
+* *unu* → *unua* = erste
+* *tri* → *tria* = dritte
+* *sep* → *sepa* = siebte
+
+## Das Datum
+
+* *la unua de marto* = der erste März
+* *Kiu dato estas hodiaŭ?* = Welches Datum ist heute?
+* Wann? Mit **-n**: *la unuan de majo* = am ersten Mai
+
+## Feste
+
+*Kristnasko* (Weihnachten), *Pasko* (Ostern), *Novjaro* (Neujahr)
+"""
+
+INTROS["uhrzeit"] = """
+# Uhrzeit 🕐
+
+## Wie spät ist es?
+
+* *Kioma horo estas?* = Wie spät ist es?
+* *Estas la tria.* = Es ist drei Uhr. (wörtlich: die dritte Stunde)
+* *je la deka* = um zehn Uhr
+
+## Halb und Viertel
+
+**Achtung:** *duono* zählt von der **vollen** Stunde weiter, nicht wie im Deutschen bis zur nächsten:
+
+* *la sepa kaj duono* = 7:30 = **halb acht**
+* *kvarono post la naŭa* = Viertel nach neun
+* *kvarono antaŭ la oka* = Viertel vor acht
+
+## Tageszeiten
+
+* *antaŭtagmezo* = Vormittag, *tagmezo* = Mittag, *posttagmezo* = Nachmittag, *noktomezo* = Mitternacht
+* mit **-e** als Adverb: *posttagmeze* = nachmittags
+
+## Früh, spät, pünktlich
+
+*frue* = früh, *malfrue* = spät, *akurate* = pünktlich
+"""

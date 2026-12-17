@@ -1,0 +1,246 @@
+Skill:
+  Name: Vergangenheit
+  Id: 25
+  Thumbnails:
+  - 👀
+  - 👂
+  - 🛠️
+New words:
+- Word: vidi
+  Translation: sehen
+  Images:
+  - 👀
+  - 👀
+  - 👀
+- Word: aŭdi
+  Translation: hören
+  Images:
+  - 👂
+  - 👂
+  - 👂
+- Word: fari
+  Translation: machen
+  Also accepted:
+  - tun
+  Images:
+  - 🛠️
+  - 🛠️
+  - 🛠️
+- Word: diri
+  Translation: sagen
+  Images:
+  - 💬
+  - 💬
+  - 💬
+- Word: doni
+  Translation: geben
+  Images:
+  - 🎁
+  - 🎁
+  - 🎁
+- Word: preni
+  Translation: nehmen
+  Images:
+  - ✋
+  - ✋
+  - ✋
+- Word: forgesi
+  Translation: vergessen
+  Images:
+  - 🤦
+  - 🤦
+  - 🤦
+- Word: memori
+  Translation: sich erinnern
+  Images:
+  - 🧠
+  - 🧠
+  - 🧠
+- Word: vojaĝi
+  Translation: reisen
+  Images:
+  - 🧭
+  - 🧭
+  - 🧭
+- Word: viziti
+  Translation: besuchen
+  Images:
+  - 🏡
+  - 🏡
+  - 🏡
+- Word: ricevi
+  Translation: bekommen
+  Also accepted:
+  - erhalten
+  Images:
+  - 📬
+  - 📬
+  - 📬
+- Word: sendi
+  Translation: schicken
+  Also accepted:
+  - senden
+  Images:
+  - 📤
+  - 📤
+  - 📤
+- Word: fini
+  Translation: beenden
+  Images:
+  - 🏁
+  - 🏁
+  - 🏁
+- Word: komenci
+  Translation: anfangen
+  Also accepted:
+  - beginnen
+  Images:
+  - ▶️
+  - ▶️
+  - ▶️
+- Word: semajno
+  Translation: Woche
+  Images:
+  - 📆
+  - 📆
+  - 📆
+- Word: jam
+  Translation: schon
+  Also accepted:
+  - bereits
+  Images:
+  - ✅
+  - ✅
+  - ✅
+- Word: lasta
+  Translation: letzte
+  Also accepted:
+  - letzter
+  - letztes
+Phrases:
+- Phrase: Hieraŭ mi vidis vian fratinon.
+  Translation: Gestern habe ich deine Schwester gesehen.
+  Alternative translations:
+  - Gestern sah ich deine Schwester.
+- Phrase: Ĉu vi aŭdis la novan kanton?
+  Translation: Hast du das neue Lied gehört?
+- Phrase: Kion vi faris lastan semajnon?
+  Translation: Was hast du letzte Woche gemacht?
+- Phrase: Mi forgesis mian telefonon hejme.
+  Translation: Ich habe mein Handy zu Hause vergessen.
+  Alternative translations:
+  - Ich habe mein Telefon zu Hause vergessen.
+- Phrase: Ŝi diris, ke ŝi venos.
+  Translation: Sie hat gesagt, dass sie kommt.
+  Alternative translations:
+  - Sie sagte, dass sie kommt.
+  - Sie hat gesagt, dass sie kommen wird.
+- Phrase: Lastan jaron ni vojaĝis al Italio.
+  Translation: Letztes Jahr sind wir nach Italien gereist.
+- Phrase: Li jam finis la laboron.
+  Translation: Er hat die Arbeit schon beendet.
+- Phrase: Mi ricevis leteron de mia patrino.
+  Translation: Ich habe einen Brief von meiner Mutter bekommen.
+  Alternative translations:
+  - Ich habe von meiner Mutter einen Brief bekommen.
+- Phrase: Ni komencis lerni Esperanton antaŭ unu jaro.
+  Translation: Wir haben vor einem Jahr angefangen, Esperanto zu lernen.
+  Alternative translations:
+  - Vor einem Jahr haben wir angefangen, Esperanto zu lernen.
+- Phrase: Ĉu vi memoras mian nomon?
+  Translation: Erinnerst du dich an meinen Namen?
+Mini-dictionary:
+  Esperanto:
+  - vidis: sah, hat gesehen
+  - vian: deinen, Ihren (Akkusativ)
+  - fratinon: Schwester (Akkusativ)
+  - aŭdis: hörte, hat gehört
+  - kanton: Lied (Akkusativ)
+  - forgesis: vergaß, hat vergessen
+  - telefonon: Telefon, Handy (Akkusativ)
+  - ke: dass
+  - venos: werde kommen
+  - jam: schon
+  - finis: beendete, hat beendet
+  - laboron: Arbeit (Akkusativ)
+  - ricevis: bekam, hat bekommen
+  - komencis: fing an, hat angefangen
+  - jaro: Jahr
+  - memoras: erinnert sich, erinnerst dich
+  - nomon: Namen (Akkusativ)
+  - dum: während
+  - vizitis: besuchte, hat besucht
+  - miajn: meine (Akkusativ Mehrzahl)
+  - gepatrojn: Eltern (Akkusativ)
+  - vizitos: wird besuchen
+  - Vizitu: besuche!
+  - filmon: Film (Akkusativ)
+  - forgesos: wird vergessen
+  - Forgesu: vergiss!
+  - Ha: ha
+  Deutsch:
+  - sehen: vidi
+  - hören: aŭdi
+  - machen: fari
+  - sagen: diri
+  - geben: doni
+  - nehmen: preni
+  - vergessen: forgesi
+  - sich: si (rückbezüglich)
+  - erinnern: memori
+  - reisen: vojaĝi
+  - besuchen: viziti
+  - bekommen: ricevi
+  - schicken: sendi
+  - beenden: fini
+  - anfangen: komenci
+  - schon: jam
+  - letzte: lasta
+  - deine: via
+  - gesehen: vidis
+  - Lied: kanto
+  - gehört: aŭdis
+  - gemacht: faris
+  - Handy: telefono
+  - gesagt: diris
+  - dass: ke
+  - kommt: venas
+  - Letztes: lasta
+  - Arbeit: laboro
+  - beendet: finis
+  - meiner: mia
+  - angefangen: komencis
+  - Erinnerst: memoras
+  - dich: vin
+  - an: ĉe
+  - Namen: nomo
+Gespräch:
+  Titel: Wie war dein Wochenende?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Saluton, Tomaso! Kion vi faris dum la semajnfino?
+    Deutsch: Hallo, Tomaso! Was hast du am Wochenende gemacht?
+  - Wer: Tomaso
+    Esperanto: Mi vizitis miajn gepatrojn. Kaj vi?
+    Deutsch: Ich habe meine Eltern besucht. Und du?
+    Falsche Antworten:
+    - Mi vizitos miajn gepatrojn.
+    - Vizitu miajn gepatrojn!
+  - Wer: Lina
+    Esperanto: Mi vidis bonan filmon en la kino.
+    Deutsch: Ich habe im Kino einen guten Film gesehen.
+  - Wer: Tomaso
+    Esperanto: Kiun filmon?
+    Deutsch: Welchen Film?
+  - Wer: Lina
+    Esperanto: Mi forgesis la nomon!
+    Deutsch: Ich habe den Namen vergessen!
+    Falsche Antworten:
+    - Mi forgesos la nomon!
+    - Forgesu la nomon!
+  - Wer: Tomaso
+    Esperanto: Ha ha, ne gravas.
+    Deutsch: Haha, macht nichts.

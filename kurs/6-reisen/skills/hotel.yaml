@@ -102,6 +102,14 @@ Phrases:
   - Wo ist der Lift?
 - Phrase: La lito estas granda kaj pura.
   Translation: Das Bett ist groß und sauber.
+- Phrase: Ĉu vi bone dormis?
+  Translation: Hast du gut geschlafen?
+  Alternative translations:
+  - Haben Sie gut geschlafen?
+- Phrase: Mi restos ankoraŭ unu nokton.
+  Translation: Ich bleibe noch eine Nacht.
+  Alternative translations:
+  - Ich werde noch eine Nacht bleiben.
 Mini-dictionary:
   Esperanto:
   - rezervis: reservierte, habe reserviert
@@ -115,9 +123,10 @@ Mini-dictionary:
   - lifto: Aufzug
   - lito: Bett
   - pura: sauber
+  - dormis: schliefst, hast geschlafen
+  - restos: werde bleiben
+  - ankoraŭ: noch
   - ĉambro: Zimmer
-  - sepa: siebte (la sepa = sieben Uhr)
-  - deka: zehnte (la deka = zehn Uhr)
   - dekstre: rechts
   - restadon: Aufenthalt (Akkusativ)
   Deutsch:
@@ -132,11 +141,13 @@ Mini-dictionary:
   - Rezeption: akceptejo
   - reserviert: rezervis
   - freies: libera
-  - Für: por
   - Nächte: noktoj
   - gibt: estas
   - funktioniert: funkcias
   - sauber: pura
+  - geschlafen: dormis
+  - bleibe: restas
+  - noch: ankoraŭ
 Gespräch:
   Titel: An der Rezeption
   Personen:

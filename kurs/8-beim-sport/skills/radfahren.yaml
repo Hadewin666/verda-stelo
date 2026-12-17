@@ -1,0 +1,210 @@
+Skill:
+  Name: Radfahren
+  Id: 38
+  Thumbnails:
+  - 🚴
+  - ⛑️
+  - 🛑
+New words:
+- Word: bicikli
+  Translation: Rad fahren
+  Also accepted:
+  - radeln
+  Images:
+  - 🚴
+  - 🚴
+  - 🚴
+- Word: kasko
+  Translation: Helm
+  Images:
+  - ⛑️
+  - ⛑️
+  - ⛑️
+- Word: rado
+  Translation: Rad
+- Word: bremsi
+  Translation: bremsen
+  Images:
+  - 🛑
+  - 🛑
+  - 🛑
+- Word: ĉeno
+  Translation: Kette
+  Images:
+  - ⛓️
+  - ⛓️
+  - ⛓️
+- Word: lampo
+  Translation: Lampe
+  Images:
+  - 🔦
+  - 🔦
+  - 🔦
+- Word: biciklovojo
+  Translation: Radweg
+  Images:
+  - 🛣️
+  - 🛣️
+  - 🛣️
+- Word: supren
+  Translation: nach oben
+  Also accepted:
+  - hinauf
+  - bergauf
+  Images:
+  - ⬆️
+  - ⬆️
+  - ⬆️
+- Word: malsupren
+  Translation: nach unten
+  Also accepted:
+  - hinunter
+  - bergab
+  Images:
+  - ⬇️
+  - ⬇️
+  - ⬇️
+- Word: ripari
+  Translation: reparieren
+  Images:
+  - 🔧
+  - 🔧
+  - 🔧
+- Word: fali
+  Translation: fallen
+  Also accepted:
+  - stürzen
+  Images:
+  - 🤕
+  - 🤕
+  - 🤕
+- Word: pedalo
+  Translation: Pedal
+- Word: selo
+  Translation: Sattel
+- Word: stirilo
+  Translation: Lenker
+  Also accepted:
+  - Lenkrad
+- Word: pneŭo
+  Translation: Reifen
+- Word: pumpi
+  Translation: pumpen
+  Also accepted:
+  - aufpumpen
+Phrases:
+- Phrase: Mi biciklas al la laboro.
+  Translation: Ich fahre mit dem Rad zur Arbeit.
+  Alternative translations:
+  - Ich radle zur Arbeit.
+  - Ich fahre mit dem Fahrrad zur Arbeit.
+- Phrase: Ĉiam portu kaskon!
+  Translation: Trag immer einen Helm!
+- Phrase: Mia pneŭo estas malplena, mi devas pumpi.
+  Translation: Mein Reifen ist platt, ich muss pumpen.
+  Alternative translations:
+  - Mein Reifen ist leer, ich muss pumpen.
+- Phrase: La ĉeno estas rompita.
+  Translation: Die Kette ist kaputt.
+  Alternative translations:
+  - Die Kette ist gerissen.
+- Phrase: Hieraŭ mi falis de la biciklo.
+  Translation: Gestern bin ich vom Fahrrad gefallen.
+- Phrase: Supren estas malfacile, malsupren estas facile.
+  Translation: Bergauf ist es schwer, bergab ist es leicht.
+- Phrase: Bremsu! La semaforo estas ruĝa!
+  Translation: Brems! Die Ampel ist rot!
+- Phrase: Ĉu vi povus ripari mian biciklon?
+  Translation: Könntest du mein Fahrrad reparieren?
+- Phrase: Vespere ni bezonos lampon.
+  Translation: Am Abend werden wir eine Lampe brauchen.
+  Alternative translations:
+  - Abends brauchen wir eine Lampe.
+- Phrase: La biciklovojo iras laŭ la rivero.
+  Translation: Der Radweg führt am Fluss entlang.
+Mini-dictionary:
+  Esperanto:
+  - biciklas: fahre Rad, radle
+  - laboro: Arbeit
+  - portu: trag!
+  - kaskon: Helm (Akkusativ)
+  - pneŭo: Reifen
+  - malplena: leer, platt
+  - pumpi: pumpen
+  - ĉeno: Kette
+  - rompita: kaputt, gerissen
+  - falis: fiel, bin gefallen
+  - Supren: nach oben, bergauf
+  - malfacile: schwer, schwierig (Adverb)
+  - malsupren: nach unten, bergab
+  - facile: leicht (Adverb)
+  - Bremsu: brems!
+  - ripari: reparieren
+  - biciklon: Fahrrad (Akkusativ)
+  - bezonos: werden brauchen
+  - lampon: Lampe (Akkusativ)
+  - biciklovojo: Radweg
+  - laŭ: entlang
+  - pumpilon: Pumpe (Akkusativ)
+  - savis: hast gerettet
+  - savos: wirst retten
+  - bicikli: Rad fahren
+  Deutsch:
+  - Rad:
+    - rado
+    - biciklo
+  - Helm: kasko
+  - bremsen: bremsi
+  - Kette: ĉeno
+  - Lampe: lampo
+  - Radweg: biciklovojo
+  - oben: supre
+  - unten: malsupre
+  - reparieren: ripari
+  - fallen: fali
+  - Pedal: pedalo
+  - Sattel: selo
+  - Lenker: stirilo
+  - Reifen: pneŭo
+  - pumpen: pumpi
+  - Trag: portu
+  - platt: malplena
+  - kaputt: rompita
+  - gefallen: falis
+  - Bergauf: supren
+  - bergab: malsupren
+  - leicht: facila
+  - Brems: bremsu
+  - brauchen: bezoni
+  - führt: iras
+  - entlang: laŭ
+Gespräch:
+  Titel: Eine Panne
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Ho ne! Mia pneŭo estas malplena.
+    Deutsch: Oh nein! Mein Reifen ist platt.
+  - Wer: Lina
+    Esperanto: Ĉu vi havas pumpilon?
+    Deutsch: Hast du eine Pumpe?
+  - Wer: Tomaso
+    Esperanto: Ne, mi forgesis ĝin hejme.
+    Deutsch: Nein, ich habe sie zu Hause vergessen.
+    Falsche Antworten:
+    - Ne, mi forgesos ĝin hejme.
+    - Ne, forgesu ĝin!
+  - Wer: Lina
+    Esperanto: Ne zorgu, mi havas unu. Atendu!
+    Deutsch: Keine Sorge, ich habe eine. Warte!
+  - Wer: Tomaso
+    Esperanto: Dankon! Vi savis mian tagon.
+    Deutsch: Danke! Du hast meinen Tag gerettet.
+    Falsche Antworten:
+    - Dankon! Vi savos mian tagon hieraŭ.
+    - Ni iru al la kino.
+  - Wer: Lina
+    Esperanto: Nun ni povas bicikli plu.
+    Deutsch: Jetzt können wir weiterfahren.

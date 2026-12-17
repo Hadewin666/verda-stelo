@@ -104,6 +104,12 @@ Phrases:
   Translation: Die Gäste haben Spaß.
   Alternative translations:
   - Die Gäste amüsieren sich.
+- Phrase: Hieraŭ ni festis ĝis la mateno.
+  Translation: Gestern haben wir bis zum Morgen gefeiert.
+- Phrase: Ĉu vi venos al mia festo?
+  Translation: Kommst du zu meiner Party?
+  Alternative translations:
+  - Wirst du zu meiner Party kommen?
 Mini-dictionary:
   Esperanto:
   - invitas:
@@ -112,24 +118,21 @@ Mini-dictionary:
   - festo: Party, Fest
   - danci: tanzen
   - muziko: Musik
-  - naskiĝtago: Geburtstag
   - kantas: singen, singt
   - dancas: tanzen, tanzt
   - bieron: Bier (Akkusativ)
   - vinon: Wein (Akkusativ)
-  - Feliĉan: glücklichen (Akkusativ)
   - naskiĝtagon: Geburtstag (Akkusativ)
   - gastoj: Gäste
   - amuziĝas: haben Spaß, amüsieren sich
+  - festis: feierten, haben gefeiert
+  - mateno: Morgen (Tageszeit)
   - Bonvenon: willkommen
-  - por: für
   - invito: Einladung
   - kalkulon: Rechnung (Akkusativ)
-  - petas: bitte (mi petas = ich bitte)
   - plezuro: Vergnügen (kun plezuro = gern)
   Deutsch:
   - Party: festo
-  - Musik: muziko
   - tanzen: danci
   - singen: kanti
   - Bier: biero
@@ -137,12 +140,10 @@ Mini-dictionary:
   - Gast: gasto
   - einladen: inviti
   - Spaß: amuzo
-  - Geburtstag: naskiĝtago
   - lade: invitas
-  - meiner: mia
   - Willst: volas
-  - Alles: ĉio
   - Gäste: gastoj
+  - gefeiert: festis
 Gespräch:
   Titel: Linas Geburtstag
   Personen:

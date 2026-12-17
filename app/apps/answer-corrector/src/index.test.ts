@@ -1,46 +1,52 @@
 import evaluateAnswer from "."
 
 describe("evaluateAnswer", () => {
-  it("returns correct value when answer is correct", () => {
+  it("erkennt eine richtige Antwort", () => {
     expect(
       evaluateAnswer({ answer: "foo", validAnswers: ["baz", "foo", "bar"] })
     ).toEqual({ correct: true, suggestion: "" })
   })
 
-  it("returns correct value when answer is incorrect", () => {
+  it("erkennt eine falsche Antwort", () => {
     expect(
       evaluateAnswer({ answer: "foo", validAnswers: ["baz", "bar"] })
     ).toEqual({ correct: false, suggestion: "" })
   })
 
-  it("returns correct suggestion", () => {
+  it("zeigt bei einem Tippfehler die richtige Schreibweise", () => {
     expect(
       evaluateAnswer({ answer: "ba", validAnswers: ["foo", "bar"] })
     ).toEqual({
       correct: true,
-      suggestion: "Correct spelling: bar",
+      suggestion: "Richtige Schreibweise: bar",
     })
   })
 
-  it("returns no suggestion when there's a correct form", () => {
-    expect(
-      evaluateAnswer({ answer: "ba", validAnswers: ["ba", "foo", "bar"] })
-    ).toEqual({
-      correct: true,
-      suggestion: "",
-    })
-  })
-
-  it("returns correct suggestion - punctuation", () => {
+  it("ignoriert Satzzeichen ganz", () => {
     expect(
       evaluateAnswer({
-        answer: "foo bar lorem ipsum dolor sit amet baz",
-        validAnswers: ["foo", "¡foo bar lorem ipsum dolor sit amet baz!"],
+        answer: "Ne zorgu cxio estos bona",
+        validAnswers: ["Ne zorgu, ĉio estos bona."],
       })
-    ).toEqual({
-      correct: true,
-      suggestion:
-        "Watch out for punctuation! Correct spelling: ¡foo bar lorem ipsum dolor sit amet baz!",
-    })
+    ).toEqual({ correct: true, suggestion: "" })
+  })
+
+  it("eigene Satzzeichen plus ein Tippfehler sind noch richtig", () => {
+    expect(
+      evaluateAnswer({
+        answer: "Ne zorgu, cio estos bona!",
+        validAnswers: ["Ne zorgu, ĉio estos bona."],
+      }).correct
+    ).toBe(true)
+  })
+
+  it("eine falsche Zeitform ist kein Tippfehler", () => {
+    expect(
+      evaluateAnswer({ answer: "Ŝi venis", validAnswers: ["Ŝi venos."] }).correct
+    ).toBe(false)
+  })
+
+  it("nur Satzzeichen sind keine Antwort", () => {
+    expect(evaluateAnswer({ answer: "?!", validAnswers: ["a"] }).correct).toBe(false)
   })
 })

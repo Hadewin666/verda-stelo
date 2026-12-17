@@ -1,0 +1,185 @@
+Skill:
+  Name: Farben der Natur
+  Id: 35
+  Thumbnails:
+  - 🟩
+  - 🟨
+  - 🟫
+New words:
+- Word: lila
+  Translation: lila
+- Word: siringokolora
+  Translation: fliederfarben
+- Word: prunkolora
+  Translation: pflaumenfarben
+- Word: bluverda
+  Translation: petrol
+  Also accepted:
+  - blaugrün
+- Word: turkisa
+  Translation: türkis
+- Word: olivverda
+  Translation: olivgrün
+- Word: smeraldverda
+  Translation: smaragdgrün
+  Images:
+  - 🟩
+  - 🟩
+  - 🟩
+- Word: citronflava
+  Translation: zitronengelb
+  Images:
+  - 🟨
+  - 🟨
+  - 🟨
+- Word: ĉielblua
+  Translation: himmelblau
+- Word: sablokolora
+  Translation: sandfarben
+  Also accepted:
+  - beige
+- Word: kaŝtanbruna
+  Translation: kastanienbraun
+  Images:
+  - 🟫
+  - 🟫
+  - 🟫
+- Word: korala
+  Translation: korallenrot
+- Word: okra
+  Translation: ocker
+- Word: skarlata
+  Translation: scharlachrot
+- Word: purpura
+  Translation: purpurrot
+  Also accepted:
+  - purpur
+  Images:
+  - 🟪
+  - 🟪
+  - 🟪
+- Word: rozkolora
+  Translation: rosa
+- Word: ebura
+  Translation: elfenbeinfarben
+Phrases:
+- Phrase: La siringo estas siringokolora, kompreneble!
+  Translation: Der Flieder ist natürlich fliederfarben!
+- Phrase: Mi ŝatas la ĉielbluan maron.
+  Translation: Ich mag das himmelblaue Meer.
+- Phrase: Ŝiaj okuloj estas smeraldverdaj.
+  Translation: Ihre Augen sind smaragdgrün.
+- Phrase: La strando estas sablokolora kaj la maro turkisa.
+  Translation: Der Strand ist sandfarben und das Meer türkis.
+- Phrase: En aŭtuno la arbaro estas okra kaj kaŝtanbruna.
+  Translation: Im Herbst ist der Wald ocker und kastanienbraun.
+- Phrase: Mi aĉetis prunkoloran jakon.
+  Translation: Ich habe eine pflaumenfarbene Jacke gekauft.
+- Phrase: La papavoj sur la kampo estas skarlataj.
+  Translation: Die Mohnblumen auf dem Feld sind scharlachrot.
+- Phrase: Kiun koloron havos via nova aŭto?
+  Translation: Welche Farbe wird dein neues Auto haben?
+- Phrase: Mia biciklo estas bluverda.
+  Translation: Mein Fahrrad ist petrol.
+  Alternative translations:
+  - Mein Fahrrad ist petrolfarben.
+  - Mein Fahrrad ist blaugrün.
+- Phrase: Se mi povus elekti, mi farbus la domon lila.
+  Translation: Wenn ich wählen könnte, würde ich das Haus lila streichen.
+Mini-dictionary:
+  Esperanto:
+  - siringokolora: fliederfarben
+  - ĉielbluan: himmelblau (Akkusativ)
+  - maron: Meer (Akkusativ)
+  - Ŝiaj: ihre (Mehrzahl)
+  - okuloj: Augen
+  - smeraldverdaj: smaragdgrün (Mehrzahl)
+  - sablokolora: sandfarben
+  - turkisa: türkis
+  - okra: ocker
+  - kaŝtanbruna: kastanienbraun
+  - prunkoloran: pflaumenfarben (Akkusativ)
+  - jakon: Jacke (Akkusativ)
+  - papavoj: Mohnblumen
+  - kampo: Feld
+  - skarlataj: scharlachrot (Mehrzahl)
+  - aŭto: Auto
+  - bluverda: petrol, blaugrün
+  - elekti: wählen
+  - farbus: würde streichen
+  - lila: lila
+  - farbi: streichen, anmalen
+  - proponas: schlägst vor
+  - bluverdan: petrol, blaugrün (Akkusativ)
+  - moderna: modern
+  - Hm: hm
+  - malhela: dunkel
+  - preferus: hätte lieber
+  - ion: etwas (Akkusativ)
+  - helan: hell (Akkusativ)
+  - perfekta: perfekt
+  - farbu: streiche!
+  - lagon: See (Akkusativ)
+  Deutsch:
+  - lila: lila
+  - fliederfarben: siringokolora
+  - pflaumenfarben: prunkolora
+  - petrol: bluverda
+  - türkis: turkisa
+  - olivgrün: olivverda
+  - smaragdgrün: smeraldverda
+  - zitronengelb: citronflava
+  - himmelblau: ĉielblua
+  - sandfarben: sablokolora
+  - kastanienbraun: kaŝtanbruna
+  - korallenrot: korala
+  - ocker: okra
+  - scharlachrot: skarlata
+  - purpurrot: purpura
+  - rosa: rozkolora
+  - elfenbeinfarben: ebura
+  - natürlich: kompreneble
+  - himmelblaue: ĉielblua
+  - Ihre:
+    - ŝia
+    - ŝiaj
+  - pflaumenfarbene: prunkolora
+  - Jacke: jako
+  - Mohnblumen: papavoj
+  - Welche: kiu
+  - Farbe: koloro
+  - neues: nova
+  - Auto: aŭto
+  - wählen: elekti
+  - könnte: povus
+  - streichen: farbi
+Gespräch:
+  Titel: Welche Farbe?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Mi volas farbi mian ĉambron. Kiun koloron vi proponas?
+    Deutsch: Ich will mein Zimmer streichen. Welche Farbe schlägst du vor?
+  - Wer: Tomaso
+    Esperanto: Eble bluverdan? Ĝi estas moderna.
+    Deutsch: Vielleicht Petrol? Das ist modern.
+  - Wer: Lina
+    Esperanto: Hm, tro malhela. Mi preferus ion helan.
+    Deutsch: Hm, zu dunkel. Ich hätte lieber etwas Helles.
+    Falsche Antworten:
+    - Mi trovis konkon sur la strando.
+    - La vulpo estas ruĝa.
+  - Wer: Tomaso
+    Esperanto: Kaj lila, kiel siringo?
+    Deutsch: Und lila, wie Flieder?
+  - Wer: Lina
+    Esperanto: Jes! Lila estas perfekta.
+    Deutsch: Ja! Lila ist perfekt.
+  - Wer: Tomaso
+    Esperanto: Bone, mi helpos vin farbi.
+    Deutsch: Gut, ich helfe dir beim Streichen.
+    Falsche Antworten:
+    - Bone, mi helpis vin farbi.
+    - Bone, farbu la lagon!

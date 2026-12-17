@@ -1,0 +1,217 @@
+Skill:
+  Name: Laufen
+  Id: 37
+  Thumbnails:
+  - 🏃
+  - 🏅
+  - 👟
+New words:
+- Word: kuri
+  Translation: laufen
+  Also accepted:
+  - rennen
+  Images:
+  - 🏃
+  - 🏃
+  - 🏃
+- Word: kuristo
+  Translation: Läufer
+- Word: maratono
+  Translation: Marathon
+  Images:
+  - 🏅
+  - 🏅
+  - 🏅
+- Word: sportŝuo
+  Translation: Sportschuh
+  Images:
+  - 👟
+  - 👟
+  - 👟
+- Word: horloĝo
+  Translation: Uhr
+  Images:
+  - ⌚
+  - ⌚
+  - ⌚
+- Word: kilometro
+  Translation: Kilometer
+  Images:
+  - 📏
+  - 📏
+  - 📏
+- Word: vetkuro
+  Translation: Wettlauf
+  Images:
+  - 🏁
+  - 🏁
+  - 🏁
+- Word: celo
+  Translation: Ziel
+  Images:
+  - 🎯
+  - 🎯
+  - 🎯
+- Word: ŝviti
+  Translation: schwitzen
+  Images:
+  - 💦
+  - 💦
+  - 💦
+- Word: spiri
+  Translation: atmen
+  Images:
+  - 🫁
+  - 🫁
+  - 🫁
+- Word: laca
+  Translation: müde
+  Images:
+  - 😩
+  - 😩
+  - 😩
+- Word: streĉi
+  Translation: dehnen
+  Also accepted:
+  - strecken
+  Images:
+  - 🤸
+  - 🤸
+  - 🤸
+- Word: varmigi
+  Translation: aufwärmen
+  Images:
+  - 🔥
+  - 🔥
+  - 🔥
+- Word: paŭzo
+  Translation: Pause
+  Images:
+  - ⏸️
+  - ⏸️
+  - ⏸️
+- Word: trejni
+  Translation: trainieren
+- Word: trejnado
+  Translation: Training
+- Word: rapideco
+  Translation: Geschwindigkeit
+  Also accepted:
+  - Tempo
+Phrases:
+- Phrase: Mi kuras ĉiun matenon.
+  Translation: Ich laufe jeden Morgen.
+  Alternative translations:
+  - Ich jogge jeden Morgen.
+- Phrase: Hieraŭ mi kuris dek kilometrojn.
+  Translation: Gestern bin ich zehn Kilometer gelaufen.
+- Phrase: Venontan jaron mi kuros maratonon.
+  Translation: Nächstes Jahr laufe ich einen Marathon.
+  Alternative translations:
+  - Nächstes Jahr werde ich einen Marathon laufen.
+- Phrase: Miaj novaj sportŝuoj estas oranĝaj.
+  Translation: Meine neuen Sportschuhe sind orange.
+- Phrase: Antaŭ la kuro ni varmigas la muskolojn.
+  Translation: Vor dem Lauf wärmen wir die Muskeln auf.
+  Alternative translations:
+  - Vor dem Laufen wärmen wir die Muskeln auf.
+- Phrase: Post la trejnado mi estas laca.
+  Translation: Nach dem Training bin ich müde.
+- Phrase: Spiru trankvile kaj ne kuru tro rapide!
+  Translation: Atme ruhig und lauf nicht zu schnell!
+- Phrase: Mia horloĝo montras la rapidecon.
+  Translation: Meine Uhr zeigt die Geschwindigkeit.
+  Alternative translations:
+  - Meine Uhr zeigt das Tempo.
+- Phrase: Se mi trejnus pli ofte, mi kurus pli rapide.
+  Translation: Wenn ich öfter trainieren würde, würde ich schneller laufen.
+- Phrase: Mi ŝvitas, ĉar estas tre varme.
+  Translation: Ich schwitze, weil es sehr warm ist.
+Mini-dictionary:
+  Esperanto:
+  - kuris: lief, bin gelaufen
+  - kilometrojn: Kilometer (Akkusativ)
+  - kuros: werde laufen
+  - maratonon: Marathon (Akkusativ)
+  - sportŝuoj: Sportschuhe
+  - oranĝaj: orange (Mehrzahl)
+  - kuro: Lauf
+  - varmigas: wärmen auf
+  - muskolojn: Muskeln (Akkusativ)
+  - trejnado: Training
+  - laca: müde
+  - Spiru: atme!
+  - trankvile: ruhig (Adverb)
+  - kuru: lauf!
+  - horloĝo: Uhr
+  - montras: zeigt
+  - rapidecon: Geschwindigkeit (Akkusativ)
+  - trejnus: würde trainieren
+  - kurus: würde laufen
+  - ŝvitas: schwitze, schwitzt
+  - trejnas: trainiere, trainiert
+  - maratono: Marathon
+  - kilometroj: Kilometer (Mehrzahl)
+  - paŭzon: Pause (Akkusativ)
+  Deutsch:
+  - laufen: kuri
+  - Läufer: kuristo
+  - Marathon: maratono
+  - Sportschuh: sportŝuo
+  - Kilometer: kilometro
+  - Wettlauf: vetkuro
+  - Ziel: celo
+  - schwitzen: ŝviti
+  - atmen: spiri
+  - müde: laca
+  - dehnen: streĉi
+  - aufwärmen: varmigi
+  - Pause: paŭzo
+  - trainieren: trejni
+  - Training: trejnado
+  - Geschwindigkeit: rapideco
+  - laufe: kuras
+  - gelaufen: kuris
+  - neuen: nova
+  - Sportschuhe: sportŝuoj
+  - Lauf:
+    - kuro
+    - kuru
+  - wärmen: varmigi
+  - Muskeln: muskoloj
+  - Atme: spiru
+  - zeigt: montras
+  - öfter: pli ofte
+  - schneller: pli rapide
+  - schwitze: ŝvitas
+  - weil: ĉar
+Gespräch:
+  Titel: Im Park
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Bonan matenon! Ĉu vi ankaŭ kuras ĉi tie?
+    Deutsch: Guten Morgen! Läufst du auch hier?
+  - Wer: Tomaso
+    Esperanto: Jes, ĉiun tagon. Mi trejnas por maratono.
+    Deutsch: Ja, jeden Tag. Ich trainiere für einen Marathon.
+    Falsche Antworten:
+    - Jes, mi kuros hieraŭ.
+    - Ne, la ondoj estas altaj.
+  - Wer: Lina
+    Esperanto: Bonege! Kiom da kilometroj vi kuris hodiaŭ?
+    Deutsch: Toll! Wie viele Kilometer bist du heute gelaufen?
+  - Wer: Tomaso
+    Esperanto: Ok. Kaj nun mi bezonas paŭzon.
+    Deutsch: Acht. Und jetzt brauche ich eine Pause.
+    Falsche Antworten:
+    - Ok. Kaj morgaŭ mi kuris dek.
+    - Kuru ok kilometrojn!
+  - Wer: Lina
+    Esperanto: Ĉu ni kuros kune morgaŭ?
+    Deutsch: Laufen wir morgen zusammen?
+  - Wer: Tomaso
+    Esperanto: Kun plezuro!
+    Deutsch: Gern!

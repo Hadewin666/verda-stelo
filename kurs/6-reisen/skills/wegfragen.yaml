@@ -111,11 +111,15 @@ Phrases:
   Translation: Ich habe mich verlaufen.
   Alternative translations:
   - Ich habe mich verirrt.
+- Phrase: Mi ne trovis la hotelon.
+  Translation: Ich habe das Hotel nicht gefunden.
+- Phrase: Post kvin minutoj vi vidos la placon.
+  Translation: Nach fünf Minuten siehst du den Platz.
+  Alternative translations:
+  - Nach fünf Minuten wirst du den Platz sehen.
+  - In fünf Minuten siehst du den Platz.
 Mini-dictionary:
   Esperanto:
-  - Iru:
-    - geh!
-    - gehen wir
   - semaforo: Ampel
   - turnu: bieg ab! (turni = drehen)
   - maldekstren: nach links
@@ -126,10 +130,13 @@ Mini-dictionary:
   - ponton: Brücke (Akkusativ)
   - placo: Platz
   - perdiĝis: habe mich verlaufen
-  - poste: danach, dann
+  - trovis: fand, habe gefunden
+  - hotelon: Hotel (Akkusativ)
+  - minutoj: Minuten
+  - vidos: wirst sehen
+  - placon: Platz (Akkusativ)
   - dekstren: nach rechts
   - trans: über, hinüber
-  - minutojn: Minuten (Akkusativ)
   - piede: zu Fuß
   - Koran: herzlichen (koran dankon = vielen Dank)
   Deutsch:
@@ -142,12 +149,13 @@ Mini-dictionary:
   - weit: malproksime
   - weg: for
   - finden: trovi
-  - Karte: mapo
   - Entschuldigung: pardonu
   - Geh: iru
   - Bieg: turnu
   - finde: trovas
   - verlaufen: perdiĝi
+  - gefunden: trovis
+  - siehst: vidas
 Gespräch:
   Titel: Wo ist der Bahnhof?
   Personen:

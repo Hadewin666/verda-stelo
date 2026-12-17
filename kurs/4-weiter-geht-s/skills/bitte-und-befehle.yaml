@@ -1,0 +1,235 @@
+Skill:
+  Name: Bitte und Befehle
+  Id: 28
+  Thumbnails:
+  - ⏱️
+  - 🪑
+  - 🧍
+New words:
+- Word: atendi
+  Translation: warten
+  Images:
+  - ⏱️
+  - ⏱️
+  - ⏱️
+- Word: sidiĝi
+  Translation: sich setzen
+  Images:
+  - 🪑
+  - 🪑
+  - 🪑
+- Word: stari
+  Translation: stehen
+  Images:
+  - 🧍
+  - 🧍
+  - 🧍
+- Word: rigardi
+  Translation: anschauen
+  Also accepted:
+  - ansehen
+  - schauen
+  Images:
+  - 🖼️
+  - 🖼️
+  - 🖼️
+- Word: aŭskulti
+  Translation: zuhören
+  Also accepted:
+  - anhören
+  Images:
+  - 🎧
+  - 🎧
+  - 🎧
+- Word: montri
+  Translation: zeigen
+  Images:
+  - 👉
+  - 👉
+  - 👉
+- Word: fermi
+  Translation: schließen
+  Also accepted:
+  - zumachen
+  Images:
+  - 🔒
+  - 🔒
+  - 🔒
+- Word: malfermi
+  Translation: öffnen
+  Also accepted:
+  - aufmachen
+  Images:
+  - 🔓
+  - 🔓
+  - 🔓
+- Word: pordo
+  Translation: Tür
+  Images:
+  - 🚪
+  - 🚪
+  - 🚪
+- Word: fenestro
+  Translation: Fenster
+  Images:
+  - 🪟
+  - 🪟
+  - 🪟
+- Word: lumo
+  Translation: Licht
+  Images:
+  - 💡
+  - 💡
+  - 💡
+- Word: silenti
+  Translation: schweigen
+  Also accepted:
+  - still sein
+  Images:
+  - 🤫
+  - 🤫
+  - 🤫
+- Word: ripeti
+  Translation: wiederholen
+  Images:
+  - 🔁
+  - 🔁
+  - 🔁
+- Word: zorgi
+  Translation: sich kümmern
+  Also accepted:
+  - sich sorgen
+- Word: trankvila
+  Translation: ruhig
+  Images:
+  - 😌
+  - 😌
+  - 😌
+Phrases:
+- Phrase: Atendu min, mi venos tuj!
+  Translation: Warte auf mich, ich komme sofort!
+  Alternative translations:
+  - Warte auf mich, ich komme gleich!
+- Phrase: Bonvolu sidiĝi.
+  Translation: Bitte setz dich.
+  Alternative translations:
+  - Bitte setzen Sie sich.
+  - Setz dich bitte.
+- Phrase: Aŭskultu la muzikon!
+  Translation: Hör dir die Musik an!
+  Alternative translations:
+  - Hör die Musik an!
+- Phrase: Malfermu la fenestron, mi petas.
+  Translation: Öffne bitte das Fenster.
+  Alternative translations:
+  - Mach bitte das Fenster auf.
+  - Bitte öffne das Fenster.
+- Phrase: Ne forgesu fermi la pordon!
+  Translation: Vergiss nicht, die Tür zu schließen!
+- Phrase: Montru al mi la mapon!
+  Translation: Zeig mir die Karte!
+- Phrase: Ne zorgu, ĉio estos bona.
+  Translation: Keine Sorge, alles wird gut.
+  Alternative translations:
+  - Mach dir keine Sorgen, alles wird gut.
+- Phrase: Bonvolu ripeti malrapide.
+  Translation: Bitte wiederhole es langsam.
+  Alternative translations:
+  - Wiederhole es bitte langsam.
+- Phrase: Ni iru!
+  Translation: Lass uns gehen!
+  Alternative translations:
+  - Gehen wir!
+- Phrase: Rigardu tra la fenestro!
+  Translation: Schau aus dem Fenster!
+  Alternative translations:
+  - Schau durch das Fenster!
+Mini-dictionary:
+  Esperanto:
+  - sidiĝi: sich setzen
+  - Aŭskultu: hör zu!
+  - muzikon: Musik (Akkusativ)
+  - Malfermu: öffne!
+  - fenestron: Fenster (Akkusativ)
+  - petas: bitte (mi petas = ich bitte)
+  - fermi: schließen
+  - pordon: Tür (Akkusativ)
+  - Montru: zeig!
+  - mapon: Karte (Akkusativ)
+  - zorgu: sorge dich! (ne zorgu = keine Sorge)
+  - ĉio: alles
+  - ripeti: wiederholen
+  - fenestro: Fenster
+  - malfruas: hat Verspätung
+  - Sidiĝu: setz dich!
+  - ĉi: hier- (ĉi tie = hier, ĉi tien = hierher)
+  - tiun: diesen, diese (Akkusativ)
+  - ripetu: wiederhole!, sprich nach!
+  - lernos: werde lernen
+  - Lernu: lerne!
+  Deutsch:
+  - warten: atendi
+  - setzen: sidiĝi
+  - stehen: stari
+  - anschauen: rigardi
+  - zuhören: aŭskulti
+  - zeigen: montri
+  - schließen: fermi
+  - öffnen: malfermi
+  - Tür: pordo
+  - Fenster: fenestro
+  - Licht: lumo
+  - schweigen: silenti
+  - wiederholen: ripeti
+  - kümmern: zorgi
+  - ruhig: trankvila
+  - mich: min
+  - sofort: tuj
+  - setz: sidiĝu
+  - Hör: aŭskultu
+  - Musik: muziko
+  - Öffne: malfermu
+  - Vergiss: forgesu
+  - Zeig: montru
+  - Karte: mapo
+  - Keine: neniu (keine Sorge = ne zorgu)
+  - Sorge: zorgo
+  - alles: ĉio
+  - wiederhole: ripetu
+  - Lass: ni …-u (lass uns …)
+  - uns:
+    - ni
+    - nin
+  - Schau: rigardu
+  - aus: el
+  - dem: la
+Gespräch:
+  Titel: Im Unterricht
+  Personen:
+    Instruistino: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Instruistino
+    Esperanto: Bonan matenon! Bonvolu sidiĝi.
+    Deutsch: Guten Morgen! Bitte setzt euch.
+  - Wer: Tomaso
+    Esperanto: Pardonu, mi malfruas!
+    Deutsch: Entschuldigung, ich bin zu spät!
+    Falsche Antworten:
+    - Sidiĝu!
+    - Mi malfruos morgaŭ.
+  - Wer: Instruistino
+    Esperanto: Ne zorgu. Malfermu vian libron, mi petas.
+    Deutsch: Keine Sorge. Öffne bitte dein Buch.
+  - Wer: Tomaso
+    Esperanto: Ĉu ĉi tiun libron?
+    Deutsch: Dieses Buch?
+  - Wer: Instruistino
+    Esperanto: 'Jes. Aŭskultu kaj ripetu: Mi lernas Esperanton.'
+    Deutsch: 'Ja. Hör zu und sprich nach: Ich lerne Esperanto.'
+  - Wer: Tomaso
+    Esperanto: Mi lernas Esperanton!
+    Deutsch: Ich lerne Esperanto!
+    Falsche Antworten:
+    - Mi lernos Esperanton!
+    - Lernu Esperanton!

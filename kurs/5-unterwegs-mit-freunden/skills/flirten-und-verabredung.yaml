@@ -108,10 +108,14 @@ Phrases:
   Alternative translations:
   - Wir haben morgen eine Verabredung.
   - Wir sind morgen verabredet.
+- Phrase: Hieraŭ mi renkontis ĉarman virinon.
+  Translation: Gestern habe ich eine charmante Frau getroffen.
+  Alternative translations:
+  - Gestern traf ich eine charmante Frau.
+- Phrase: Ĉu vi irus kun mi al la kino?
+  Translation: Würdest du mit mir ins Kino gehen?
 Mini-dictionary:
   Esperanto:
-  - tempon: Zeit (Akkusativ)
-  - vespere: abends
   - belajn: schöne (Akkusativ Mehrzahl)
   - okulojn: Augen (Akkusativ)
   - renkonti: treffen
@@ -125,13 +129,14 @@ Mini-dictionary:
   - ĉarma: charmant
   - telefonnumero: Telefonnummer
   - rendevuon: Verabredung, Date (Akkusativ)
-  - ĉi: hier- (ĉi tie = hier, ĉi tien = hierher)
+  - renkontis: traf, habe getroffen
+  - ĉarman: charmant (Akkusativ)
+  - virinon: Frau (Akkusativ)
+  - irus: würde gehen
   - tien: dorthin
-  - muzikon: Musik (Akkusativ)
   - belan: schön (Akkusativ)
   - rideton: Lächeln (Akkusativ)
   - renkontiĝos: werden uns treffen
-  - Bonege: super, prima
   Deutsch:
   - Verabredung: rendevuo
   - lieben: ami
@@ -143,16 +148,16 @@ Mini-dictionary:
   - treffen: renkonti
   - Telefon: telefono
   - Herz: koro
-  - Zeit: tempo
   - Augen: okuloj
   - wieder: denove
   - liebe: amas
   - Darf: rajtas
-  - Dein: via
   - bezaubernd: ĉarma
-  - deine: via
   - Telefonnummer: telefonnumero
   - Date: rendevuo
+  - charmante: ĉarma
+  - getroffen: renkontis
+  - mit: kun
 Gespräch:
   Titel: Ein Date
   Personen:

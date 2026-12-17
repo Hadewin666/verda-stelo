@@ -1,0 +1,9 @@
+Module:
+  Name: Beim Sport
+Skills:
+- laufen.yaml
+- radfahren.yaml
+- kraftsport.yaml
+- bergwandern.yaml
+- kanu-und-zelten.yaml
+- wettkampf.yaml

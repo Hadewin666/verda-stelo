@@ -1,0 +1,209 @@
+Skill:
+  Name: Wochentage
+  Id: 43
+  Thumbnails:
+  - 💼
+  - 😎
+  - 🔁
+New words:
+- Word: lundo
+  Translation: Montag
+- Word: mardo
+  Translation: Dienstag
+- Word: merkredo
+  Translation: Mittwoch
+- Word: ĵaŭdo
+  Translation: Donnerstag
+- Word: vendredo
+  Translation: Freitag
+- Word: sabato
+  Translation: Samstag
+  Also accepted:
+  - Sonnabend
+- Word: dimanĉo
+  Translation: Sonntag
+- Word: antaŭhieraŭ
+  Translation: vorgestern
+- Word: postmorgaŭ
+  Translation: übermorgen
+- Word: labortago
+  Translation: Arbeitstag
+  Also accepted:
+  - Werktag
+  Images:
+  - 💼
+  - 💼
+  - 💼
+- Word: libertago
+  Translation: freier Tag
+  Images:
+  - 😎
+  - 😎
+  - 😎
+- Word: ĉiutage
+  Translation: jeden Tag
+  Also accepted:
+  - täglich
+  Images:
+  - 🔁
+  - 🔁
+  - 🔁
+- Word: dimanĉe
+  Translation: sonntags
+  Also accepted:
+  - am Sonntag
+Phrases:
+- Phrase: Hodiaŭ estas lundo.
+  Translation: Heute ist Montag.
+- Phrase: Morgaŭ estos mardo.
+  Translation: Morgen ist Dienstag.
+  Alternative translations:
+  - Morgen wird Dienstag sein.
+- Phrase: Antaŭhieraŭ estis sabato.
+  Translation: Vorgestern war Samstag.
+- Phrase: Kiu tago estas hodiaŭ?
+  Translation: Welcher Tag ist heute?
+  Alternative translations:
+  - Was für ein Tag ist heute?
+- Phrase: Vendredon ni iros al la kino.
+  Translation: Am Freitag gehen wir ins Kino.
+  Alternative translations:
+  - Freitag gehen wir ins Kino.
+  - Am Freitag werden wir ins Kino gehen.
+- Phrase: Dimanĉe mi dormas longe.
+  Translation: Sonntags schlafe ich lange.
+  Alternative translations:
+  - Am Sonntag schlafe ich lange.
+- Phrase: Sabato kaj dimanĉo estas la semajnfino.
+  Translation: Samstag und Sonntag sind das Wochenende.
+- Phrase: Mi laboras de lundo ĝis vendredo.
+  Translation: Ich arbeite von Montag bis Freitag.
+- Phrase: Ĉiutage mi lernas Esperanton.
+  Translation: Jeden Tag lerne ich Esperanto.
+  Alternative translations:
+  - Ich lerne jeden Tag Esperanto.
+  - Täglich lerne ich Esperanto.
+- Phrase: Postmorgaŭ ni havos libertagon.
+  Translation: Übermorgen haben wir einen freien Tag.
+  Alternative translations:
+  - Übermorgen haben wir frei.
+- Phrase: Merkredo estas la mezo de la semajno.
+  Translation: Mittwoch ist die Mitte der Woche.
+  Alternative translations:
+  - Der Mittwoch ist die Mitte der Woche.
+- Phrase: Ĵaŭdon mi ne povas.
+  Translation: Am Donnerstag kann ich nicht.
+  Alternative translations:
+  - Donnerstag kann ich nicht.
+- Phrase: Lundo estas labortago.
+  Translation: Montag ist ein Arbeitstag.
+  Alternative translations:
+  - Montag ist ein Werktag.
+Mini-dictionary:
+  Esperanto:
+  - lundo: Montag
+  - estos: wird sein
+  - mardo: Dienstag
+  - Antaŭhieraŭ: vorgestern
+  - sabato: Samstag
+  - Kiu:
+    - wer
+    - welcher
+  - Vendredon: am Freitag (Akkusativ)
+  - iros: wird gehen
+  - al: zu, nach
+  - kino: Kino
+  - Dimanĉe: sonntags
+  - dormas: schläft
+  - longe: lange
+  - dimanĉo: Sonntag
+  - semajnfino: Wochenende
+  - laboras:
+    - arbeitest
+    - arbeitet
+  - de: von
+  - vendredo: Freitag
+  - Ĉiutage: jeden Tag, täglich
+  - Postmorgaŭ: übermorgen
+  - havos: wird haben
+  - libertagon: freien Tag (Akkusativ)
+  - Merkredo: Mittwoch
+  - mezo: Mitte
+  - semajno: Woche
+  - Ĵaŭdon: am Donnerstag (Akkusativ)
+  - povas:
+    - kann
+    - kannst
+  - labortago: Arbeitstag
+  - tempon: Zeit (Akkusativ)
+  - vespero: Abend
+  - ĵaŭdo: Donnerstag
+  - majo: Mai
+  - libera: frei
+  - Bonege: super, prima
+  - iru:
+    - geh!
+    - gehen wir
+  - vespere: abends
+  Deutsch:
+  - Montag: lundo
+  - Dienstag: mardo
+  - Mittwoch: merkredo
+  - Donnerstag: ĵaŭdo
+  - Freitag: vendredo
+  - Samstag: sabato
+  - Sonntag: dimanĉo
+  - vorgestern: antaŭhieraŭ
+  - übermorgen: postmorgaŭ
+  - Arbeitstag: labortago
+  - freier: libera
+  - jeden: ĉiun
+  - sonntags: dimanĉe
+  - Welcher: kiu
+  - Am: dum la
+  - gehen:
+    - iri
+    - iras
+  - ins: en la
+  - Kino: kino
+  - schlafe: dormas
+  - lange: longe
+  - Wochenende: semajnfino
+  - arbeite: laboras
+  - von: de
+  - bis: ĝis
+  - freien: libera
+  - Mitte: mezo
+  - Woche: semajno
+  - kann: povas
+  - nicht: ne
+Gespräch:
+  Titel: Wann hast du Zeit?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Tomaso, ĉu vi havas tempon ĵaŭdon?
+    Deutsch: Tomaso, hast du am Donnerstag Zeit?
+  - Wer: Tomaso
+    Esperanto: Ne, ĵaŭdon mi laboras ĝis la vespero.
+    Deutsch: Nein, am Donnerstag arbeite ich bis zum Abend.
+    Falsche Antworten:
+    - Ne, hieraŭ estis lundo.
+    - Jes, ĵaŭdo estas en majo.
+  - Wer: Lina
+    Esperanto: Kaj vendredon?
+    Deutsch: Und am Freitag?
+  - Wer: Tomaso
+    Esperanto: Vendredon mi estas libera!
+    Deutsch: Am Freitag habe ich frei!
+    Falsche Antworten:
+    - Vendredon mi estis libera.
+    - Vendredo estas mia frato.
+  - Wer: Lina
+    Esperanto: Bonege! Ni iru al la kino vendredon vespere.
+    Deutsch: Super! Lass uns am Freitagabend ins Kino gehen.
+  - Wer: Tomaso
+    Esperanto: Ĝis vendredo!
+    Deutsch: Bis Freitag!

@@ -1,0 +1,219 @@
+Skill:
+  Name: Monate und Datum
+  Id: 44
+  Thumbnails:
+  - 📅
+  - 🎄
+  - 🎆
+New words:
+- Word: januaro
+  Translation: Januar
+- Word: februaro
+  Translation: Februar
+- Word: marto
+  Translation: März
+- Word: aprilo
+  Translation: April
+- Word: majo
+  Translation: Mai
+- Word: junio
+  Translation: Juni
+- Word: julio
+  Translation: Juli
+- Word: aŭgusto
+  Translation: August
+- Word: septembro
+  Translation: September
+- Word: oktobro
+  Translation: Oktober
+- Word: novembro
+  Translation: November
+- Word: decembro
+  Translation: Dezember
+- Word: dato
+  Translation: Datum
+- Word: kalendaro
+  Translation: Kalender
+  Images:
+  - 📅
+  - 📅
+  - 📅
+- Word: unua
+  Translation: erste
+  Also accepted:
+  - erster
+  - erstes
+- Word: Kristnasko
+  Translation: Weihnachten
+  Images:
+  - 🎄
+  - 🎄
+  - 🎄
+- Word: Novjaro
+  Translation: Neujahr
+  Images:
+  - 🎆
+  - 🎆
+  - 🎆
+- Word: Pasko
+  Translation: Ostern
+  Images:
+  - 🐣
+  - 🐣
+  - 🐣
+Phrases:
+- Phrase: Mia naskiĝtago estas en majo.
+  Translation: Mein Geburtstag ist im Mai.
+- Phrase: Kiu dato estas hodiaŭ?
+  Translation: Welches Datum ist heute?
+  Alternative translations:
+  - Der Wievielte ist heute?
+  - Welches Datum haben wir heute?
+- Phrase: Hodiaŭ estas la unua de marto.
+  Translation: Heute ist der erste März.
+- Phrase: Novjaro estas la unua de januaro.
+  Translation: Neujahr ist der erste Januar.
+  Alternative translations:
+  - Neujahr ist am ersten Januar.
+- Phrase: Kristnasko estas en decembro.
+  Translation: Weihnachten ist im Dezember.
+- Phrase: Pasko estas en marto aŭ aprilo.
+  Translation: Ostern ist im März oder April.
+  Alternative translations:
+  - Ostern ist im März oder im April.
+- Phrase: En julio kaj aŭgusto estas somero.
+  Translation: Im Juli und August ist Sommer.
+  Alternative translations:
+  - Im Juli und im August ist Sommer.
+- Phrase: La lernejo komenciĝos en septembro.
+  Translation: Die Schule beginnt im September.
+  Alternative translations:
+  - Die Schule wird im September beginnen.
+- Phrase: Februaro estas la plej mallonga monato.
+  Translation: Der Februar ist der kürzeste Monat.
+  Alternative translations:
+  - Februar ist der kürzeste Monat.
+- Phrase: Ni vojaĝis al Italio en oktobro.
+  Translation: Wir sind im Oktober nach Italien gereist.
+  Alternative translations:
+  - Im Oktober sind wir nach Italien gereist.
+- Phrase: Mi skribas la daton en mian kalendaron.
+  Translation: Ich schreibe das Datum in meinen Kalender.
+- Phrase: En novembro ofte pluvas.
+  Translation: Im November regnet es oft.
+- Phrase: Junio estas la sesa monato.
+  Translation: Juni ist der sechste Monat.
+  Alternative translations:
+  - Der Juni ist der sechste Monat.
+Mini-dictionary:
+  Esperanto:
+  - naskiĝtago: Geburtstag
+  - dato: Datum
+  - unua: erste
+  - marto: März
+  - Novjaro: Neujahr
+  - januaro: Januar
+  - Kristnasko: Weihnachten
+  - decembro: Dezember
+  - Pasko: Ostern
+  - aprilo: April
+  - julio: Juli
+  - aŭgusto: August
+  - somero: Sommer
+  - lernejo: Schule
+  - komenciĝos: wird beginnen
+  - septembro: September
+  - Februaro: Februar
+  - plej: am meisten (plej ŝatata = Lieblings-)
+  - mallonga: kurz
+  - monato: Monat
+  - vojaĝis: reiste, ist gereist
+  - Italio: Italien
+  - oktobro: Oktober
+  - skribas: schreibe, schreibt
+  - daton: Datum (Akkusativ)
+  - kalendaron: Kalender (Akkusativ)
+  - novembro: November
+  - pluvas: es regnet
+  - Junio: Juni
+  - sesa: sechste
+  - kiam: wann
+  - deka: zehnte (la deka = zehn Uhr)
+  - kalendaro: Kalender
+  - tuj: sofort
+  - antaŭ: vor
+  - do: also, dann
+  - ricevas: bekommst, bekommt
+  - donacojn: Geschenke (Akkusativ)
+  - dufoje: zweimal, doppelt
+  - naskiĝis: wurde geboren
+  - Bedaŭrinde: leider
+  - Ĉiuj: alle
+  - donas: gibt, geben
+  - donacon: Geschenk (Akkusativ)
+  - Kompatinda: arm, bedauernswert
+  Deutsch:
+  - Januar: januaro
+  - Februar: februaro
+  - März: marto
+  - April: aprilo
+  - Mai: majo
+  - Juni: junio
+  - Juli: julio
+  - August: aŭgusto
+  - September: septembro
+  - Oktober: oktobro
+  - November: novembro
+  - Dezember: decembro
+  - Datum: dato
+  - Kalender: kalendaro
+  - erste: unua
+  - Weihnachten: Kristnasko
+  - Neujahr: Novjaro
+  - Ostern: Pasko
+  - Geburtstag: naskiĝtago
+  - im: en la
+  - Welches: kiu
+  - Sommer: somero
+  - Schule: lernejo
+  - beginnt: komenciĝas
+  - kürzeste: plej mallonga
+  - Monat: monato
+  - nach: al
+  - Italien: Italio
+  - gereist: vojaĝis
+  - schreibe: skribas
+  - in: en
+  - meinen: mian
+  - regnet: pluvas
+  - sechste: sesa
+Gespräch:
+  Titel: Wann hast du Geburtstag?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Lina, kiam estas via naskiĝtago?
+    Deutsch: Lina, wann hast du Geburtstag?
+  - Wer: Lina
+    Esperanto: Mia naskiĝtago estas la deka de junio. Kaj via?
+    Deutsch: Mein Geburtstag ist der zehnte Juni. Und deiner?
+    Falsche Antworten:
+    - Junio estas la sesa tago.
+    - Mia naskiĝtago estis kalendaro.
+  - Wer: Tomaso
+    Esperanto: Mia estas en decembro, tuj antaŭ Kristnasko.
+    Deutsch: Meiner ist im Dezember, kurz vor Weihnachten.
+  - Wer: Lina
+    Esperanto: Ho, do vi ricevas donacojn dufoje!
+    Deutsch: Oh, dann bekommst du doppelt Geschenke!
+    Falsche Antworten:
+    - Ho, do vi naskiĝis en julio!
+    - Ho, Kristnasko estas en aprilo!
+  - Wer: Tomaso
+    Esperanto: Bedaŭrinde ne. Ĉiuj donas al mi nur unu donacon.
+    Deutsch: Leider nicht. Alle schenken mir nur ein Geschenk.
+  - Wer: Lina
+    Esperanto: Kompatinda Tomaso!
+    Deutsch: Armer Tomaso!

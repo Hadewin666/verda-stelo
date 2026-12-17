@@ -9,6 +9,7 @@
   import Phrase from "../Phrase.svelte"
   import { speak, AFTER_CHECK } from "../../media/sound"
   import { isQuizMode } from "../../quizContext"
+  import { istRichtigeReihenfolge } from "../../wortstellung"
 
   export let challenge
   export let registerResult
@@ -22,6 +23,8 @@
 
   let submitted = false
   let correct = null
+  // richtig, aber in anderer (ebenfalls richtiger) Wortstellung
+  let umgestellt = false
   let pool: Chip[] = []
   let answer: number[] = []
   let currentId = null
@@ -35,6 +38,7 @@
     answer = []
     submitted = false
     correct = null
+    umgestellt = false
   }
 
   $: if (challenge && challenge.id !== currentId) {
@@ -68,18 +72,16 @@
 
   const submitChallenge = () => {
     if (submitted || answer.length === 0) return
-    const answerForm = answer
-      .map((key) => chipByKey(key).text.trim())
-      .join(" ")
-      .toLowerCase()
-    correct = challenge.solutions.some(
-      (solution: string[]) =>
-        answerForm ===
-        solution
-          .map((word) => word.trim())
-          .join(" ")
-          .toLowerCase()
-    )
+    // Satzzeichen zaehlen nicht; im Esperanto ist die Wortstellung recht frei
+    // (Adjektiv vor/nach dem Nomen, Zeitangaben vorne/hinten ...)
+    const ergebnis = istRichtigeReihenfolge({
+      antwort: answer.map((key) => chipByKey(key).text),
+      loesungen: challenge.solutions,
+      zielDeutsch: challenge.translatesToSourceLanguage,
+      formatiert: challenge.formattedSolution,
+    })
+    correct = ergebnis.richtig
+    umgestellt = ergebnis.umgestellt
     registerResult(correct)
     submitted = true
     speak(challenge.audio, AFTER_CHECK)
@@ -175,6 +177,7 @@
     {#if correct}
       <ChallengePanel
         message="Richtig! 🎉"
+        messageDetail={umgestellt ? `Andere Wortstellung, auch richtig. Üblich: ${challenge.formattedSolution}` : null}
         buttonText="Weiter"
         correct
         buttonAction={finishChallenge}

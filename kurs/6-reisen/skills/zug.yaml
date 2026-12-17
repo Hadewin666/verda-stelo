@@ -107,14 +107,17 @@ Phrases:
   Translation: Wann fährt der nächste Zug ab?
   Alternative translations:
   - Wann fährt der nächste Zug?
+- Phrase: Mi maltrafis la trajnon.
+  Translation: Ich habe den Zug verpasst.
+- Phrase: Kiam la trajno alvenos?
+  Translation: Wann kommt der Zug an?
+  Alternative translations:
+  - Wann wird der Zug ankommen?
 Mini-dictionary:
   Esperanto:
   - aĉeti: kaufen
   - bileton: Ticket, Fahrkarte (Akkusativ)
   - kajo: Bahnsteig, Gleis
-  - foriras: fährt ab
-  - trajno: Zug
-  - malfruas: hat Verspätung
   - ŝanĝi: wechseln
   - trajnon: Zug (Akkusativ)
   - revenbileton: Rückfahrkarte (Akkusativ)
@@ -122,12 +125,12 @@ Mini-dictionary:
   - loko: Platz, Ort
   - veturas: fährt
   - sekva: nächste
+  - maltrafis: verpasste, habe verpasst
   - Hamburgo: Hamburg
   - simplan: einfach (Akkusativ)
   - Tridek: dreißig
   - rekte: geradeaus, direkt
   Deutsch:
-  - Zug: trajno
   - Bahnsteig: kajo
   - Fahrplan: horaro
   - fahren: veturi
@@ -136,19 +139,15 @@ Mini-dictionary:
   - wechseln: ŝanĝi
   - abfahren: foriri
   - Rückfahrkarte: revenbileto
-  - nächste: sekva
   - Fahrkarte: bileto
-  - Berlin: Berlino
-  - Von: de
   - Gleis: kajo
-  - fährt: veturas
-  - ab: for
   - Verspätung: malfruo
   - umsteigen: ŝanĝi trajnon
   - dieser: tiu
   - Platz:
     - loko
     - placo
+  - verpasst: maltrafis
 Gespräch:
   Titel: Am Fahrkartenschalter
   Personen:

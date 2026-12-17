@@ -107,6 +107,13 @@ Phrases:
   Translation: Wir fliegen nach Italien.
 - Phrase: Mi perdis mian valizon.
   Translation: Ich habe meinen Koffer verloren.
+- Phrase: La aviadilo jam forflugis!
+  Translation: Das Flugzeug ist schon abgeflogen!
+- Phrase: Ni alvenos je la deka.
+  Translation: Wir kommen um zehn an.
+  Alternative translations:
+  - Wir kommen um zehn Uhr an.
+  - Wir werden um zehn ankommen.
 Mini-dictionary:
   Esperanto:
   - flugo: Flug
@@ -116,19 +123,16 @@ Mini-dictionary:
   - bileto: Ticket, Fahrkarte
   - aviadilo: Flugzeug
   - alvenas: kommt an
-  - je: um (Uhrzeit)
-  - oka: achte (je la oka = um acht Uhr)
   - valizo: Koffer
-  - tro: zu (zu viel)
   - peza: schwer
   - havi: haben
   - fenestran: Fenster- (Akkusativ)
   - sidlokon: Sitzplatz (Akkusativ)
   - flugas: fliegen, fliegt
-  - Italio: Italien
   - perdis: verlor, habe verloren
   - valizon: Koffer (Akkusativ)
-  - Vian: deinen, Ihren (Akkusativ)
+  - forflugis: flog ab, ist abgeflogen
+  - alvenos: wird ankommen
   - pasporton: Reisepass (Akkusativ)
   - numero: Nummer
   - flugon: Flug (Akkusativ)
@@ -146,15 +150,10 @@ Mini-dictionary:
   - Flug: flugo
   - Hier: jen
   - Pass: pasporto
-  - kommt: venas
-  - um: je
-  - an: ĉe
   - schwer: peza
   - Fensterplatz: fenestra sidloko
-  - nach: al
-  - Italien: Italio
-  - meinen: mian
   - verloren: perdis
+  - abgeflogen: forflugis
 Gespräch:
   Titel: Am Flughafen
   Personen:

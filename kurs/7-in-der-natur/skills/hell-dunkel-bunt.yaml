@@ -1,0 +1,190 @@
+Skill:
+  Name: Hell, dunkel, bunt
+  Id: 36
+  Thumbnails:
+  - 🟠
+  - 🟣
+  - 🔷
+New words:
+- Word: oranĝa
+  Translation: orange
+  Images:
+  - 🟠
+  - 🟠
+  - 🟠
+- Word: viola
+  Translation: violett
+  Images:
+  - 🟣
+  - 🟣
+  - 🟣
+- Word: griza
+  Translation: grau
+- Word: helblua
+  Translation: hellblau
+  Images:
+  - 🔷
+  - 🔷
+  - 🔷
+- Word: malhelblua
+  Translation: dunkelblau
+  Images:
+  - 🔵
+  - 🔵
+  - 🔵
+- Word: helverda
+  Translation: hellgrün
+- Word: malhelverda
+  Translation: dunkelgrün
+- Word: malhelruĝa
+  Translation: dunkelrot
+- Word: grenatkolora
+  Translation: weinrot
+  Also accepted:
+  - bordeauxrot
+  Images:
+  - 🍷
+  - 🍷
+  - 🍷
+- Word: pala
+  Translation: blass
+- Word: brila
+  Translation: glänzend
+  Also accepted:
+  - grell
+  Images:
+  - ✨
+  - ✨
+  - ✨
+- Word: multkolora
+  Translation: bunt
+  Images:
+  - 🌈
+  - 🌈
+  - 🌈
+- Word: koloro
+  Translation: Farbe
+  Images:
+  - 🎨
+  - 🎨
+  - 🎨
+- Word: nuanco
+  Translation: Farbton
+  Also accepted:
+  - Nuance
+- Word: farbi
+  Translation: streichen
+  Also accepted:
+  - anmalen
+  Images:
+  - 🖌️
+  - 🖌️
+  - 🖌️
+Phrases:
+- Phrase: Mia aŭto estas griza kaj malnova.
+  Translation: Mein Auto ist grau und alt.
+- Phrase: Ŝi portas malhelbluan robon.
+  Translation: Sie trägt ein dunkelblaues Kleid.
+- Phrase: Ĉu vi preferas helverdan aŭ malhelverdan?
+  Translation: Magst du lieber Hellgrün oder Dunkelgrün?
+- Phrase: Vespere la ĉielo estas oranĝa kaj viola.
+  Translation: Abends ist der Himmel orange und violett.
+- Phrase: Lia vizaĝo estis pala.
+  Translation: Sein Gesicht war blass.
+- Phrase: La steloj brilas en la malhela nokto.
+  Translation: Die Sterne leuchten in der dunklen Nacht.
+- Phrase: Ni farbos la pordon malhelruĝa.
+  Translation: Wir streichen die Tür dunkelrot.
+  Alternative translations:
+  - Wir werden die Tür dunkelrot streichen.
+- Phrase: Ŝia mantelo estas grenatkolora.
+  Translation: Ihr Mantel ist weinrot.
+  Alternative translations:
+  - Ihr Mantel ist bordeauxrot.
+- Phrase: La infanoj desegnis multkoloran ĉielarkon.
+  Translation: Die Kinder haben einen bunten Regenbogen gemalt.
+- Phrase: Kiu estas via plej ŝatata koloro?
+  Translation: Was ist deine Lieblingsfarbe?
+  Alternative translations:
+  - Welche ist deine Lieblingsfarbe?
+Mini-dictionary:
+  Esperanto:
+  - griza: grau
+  - portas: trägt
+  - malhelbluan: dunkelblau (Akkusativ)
+  - robon: Kleid (Akkusativ)
+  - helverdan: hellgrün (Akkusativ)
+  - malhelverdan: dunkelgrün (Akkusativ)
+  - oranĝa: orange
+  - viola: violett
+  - vizaĝo: Gesicht
+  - pala: blass
+  - steloj: Sterne
+  - nokto: Nacht
+  - farbos: werden streichen
+  - malhelruĝa: dunkelrot
+  - mantelo: Mantel
+  - grenatkolora: weinrot
+  - desegnis: zeichneten, haben gemalt
+  - multkoloran: bunt (Akkusativ)
+  - ĉielarkon: Regenbogen (Akkusativ)
+  - ŝatata: gemocht, beliebt
+  - koloro: Farbe
+  - serĉas: suche, sucht
+  - grizan: grau (Akkusativ)
+  - brila: glänzend, grell
+  Deutsch:
+  - orange: oranĝa
+  - violett: viola
+  - grau: griza
+  - hellblau: helblua
+  - dunkelblau: malhelblua
+  - hellgrün: helverda
+  - dunkelgrün: malhelverda
+  - dunkelrot: malhelruĝa
+  - weinrot: grenatkolora
+  - blass: pala
+  - glänzend: brila
+  - bunt: multkolora
+  - Farbton: nuanco
+  - trägt: portas
+  - dunkelblaues: malhelblua
+  - Kleid: robo
+  - Abends: vespere
+  - Gesicht: vizaĝo
+  - leuchten: brili
+  - dunklen: malhela
+  - Mantel: mantelo
+  - bunten: multkolora
+  - gemalt: desegnis
+  - Lieblingsfarbe: plej ŝatata koloro
+Gespräch:
+  Titel: Eine neue Jacke
+  Personen:
+    Vendistino: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Vendistino
+    Esperanto: Bonan tagon! Kiel mi povas helpi vin?
+    Deutsch: Guten Tag! Wie kann ich Ihnen helfen?
+  - Wer: Tomaso
+    Esperanto: Mi serĉas jakon.
+    Deutsch: Ich suche eine Jacke.
+  - Wer: Vendistino
+    Esperanto: Kiun koloron vi ŝatus?
+    Deutsch: Welche Farbe hätten Sie gern?
+  - Wer: Tomaso
+    Esperanto: Malhelbluan aŭ grizan, mi petas.
+    Deutsch: Dunkelblau oder grau, bitte.
+    Falsche Antworten:
+    - Mi aĉetis malhelbluan jakon.
+    - Ne, mi ne ŝatas muzikon.
+  - Wer: Vendistino
+    Esperanto: Kaj ĉi tiu oranĝa? Ĝi estas tre moderna!
+    Deutsch: Und diese orange? Die ist sehr modern!
+  - Wer: Tomaso
+    Esperanto: Hm, eble tro brila por mi.
+    Deutsch: Hm, vielleicht zu grell für mich.
+    Falsche Antworten:
+    - Jes, la vetero estos bona.
+    - Ni iru al la strando!

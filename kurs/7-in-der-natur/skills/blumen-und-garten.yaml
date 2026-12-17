@@ -1,0 +1,229 @@
+Skill:
+  Name: Blumen und Garten
+  Id: 30
+  Thumbnails:
+  - 🌹
+  - 🌷
+  - 🌻
+New words:
+- Word: rozo
+  Translation: Rose
+  Images:
+  - 🌹
+  - 🌹
+  - 🌹
+- Word: tulipo
+  Translation: Tulpe
+  Images:
+  - 🌷
+  - 🌷
+  - 🌷
+- Word: sunfloro
+  Translation: Sonnenblume
+  Images:
+  - 🌻
+  - 🌻
+  - 🌻
+- Word: lekanto
+  Translation: Margerite
+  Images:
+  - 🌼
+  - 🌼
+  - 🌼
+- Word: hiacinto
+  Translation: Hyazinthe
+- Word: bukedo
+  Translation: Blumenstrauß
+  Also accepted:
+  - Strauß
+  Images:
+  - 💐
+  - 💐
+  - 💐
+- Word: ĝardeno
+  Translation: Garten
+  Images:
+  - 🏡
+  - 🏡
+  - 🏡
+- Word: planto
+  Translation: Pflanze
+  Images:
+  - 🪴
+  - 🪴
+  - 🪴
+- Word: semo
+  Translation: Samen
+  Images:
+  - 🌱
+  - 🌱
+  - 🌱
+- Word: flori
+  Translation: blühen
+  Images:
+  - 🌸
+  - 🌸
+  - 🌸
+- Word: velki
+  Translation: welken
+  Also accepted:
+  - verwelken
+  Images:
+  - 🥀
+  - 🥀
+  - 🥀
+- Word: akvumi
+  Translation: gießen
+  Images:
+  - 💧
+  - 💧
+  - 💧
+- Word: lilio
+  Translation: Lilie
+  Images:
+  - ⚜️
+  - ⚜️
+  - ⚜️
+- Word: violo
+  Translation: Veilchen
+- Word: papavo
+  Translation: Mohn
+  Also accepted:
+  - Mohnblume
+- Word: lavendo
+  Translation: Lavendel
+- Word: siringo
+  Translation: Flieder
+- Word: petalo
+  Translation: Blütenblatt
+- Word: orkideo
+  Translation: Orchidee
+Phrases:
+- Phrase: Mia patrino plantis rozojn en la ĝardeno.
+  Translation: Meine Mutter hat Rosen im Garten gepflanzt.
+  Alternative translations:
+  - Meine Mutter hat im Garten Rosen gepflanzt.
+- Phrase: La tulipoj floras en printempo.
+  Translation: Die Tulpen blühen im Frühling.
+- Phrase: Ne forgesu akvumi la florojn!
+  Translation: Vergiss nicht, die Blumen zu gießen!
+- Phrase: La sunfloro estas pli alta ol mi.
+  Translation: Die Sonnenblume ist größer als ich.
+  Alternative translations:
+  - Die Sonnenblume ist höher als ich.
+- Phrase: Mi aĉetis bukedon por vi.
+  Translation: Ich habe einen Blumenstrauß für dich gekauft.
+  Alternative translations:
+  - Ich habe einen Strauß für dich gekauft.
+- Phrase: La siringo odoras tre bone.
+  Translation: Der Flieder riecht sehr gut.
+  Alternative translations:
+  - Der Flieder duftet sehr gut.
+- Phrase: Sen akvo la plantoj velkos.
+  Translation: Ohne Wasser werden die Pflanzen welken.
+  Alternative translations:
+  - Ohne Wasser welken die Pflanzen.
+- Phrase: Ĉu vi ŝatus lavendon aŭ papavojn?
+  Translation: Hättest du gern Lavendel oder Mohn?
+  Alternative translations:
+  - Möchtest du Lavendel oder Mohn?
+- Phrase: Kiom da semoj vi bezonas?
+  Translation: Wie viele Samen brauchst du?
+- Phrase: La violoj estas malgrandaj kaj bluaj.
+  Translation: Die Veilchen sind klein und blau.
+Mini-dictionary:
+  Esperanto:
+  - plantis: pflanzte, hat gepflanzt
+  - rozojn: Rosen (Akkusativ)
+  - ĝardeno: Garten
+  - tulipoj: Tulpen
+  - floras: blüht, blühen
+  - printempo: Frühling
+  - akvumi: gießen
+  - sunfloro: Sonnenblume
+  - pli: mehr (pli … ol = …er als)
+  - ol: als
+  - bukedon: Blumenstrauß (Akkusativ)
+  - siringo: Flieder
+  - odoras: riecht, duftet
+  - Sen: ohne
+  - plantoj: Pflanzen
+  - velkos: werden welken
+  - lavendon: Lavendel (Akkusativ)
+  - papavojn: Mohnblumen (Akkusativ)
+  - semoj: Samen (Mehrzahl)
+  - bezonas: brauchst, braucht
+  - violoj: Veilchen (Mehrzahl)
+  - malgrandaj: klein (Mehrzahl)
+  - bluaj: blau (Mehrzahl)
+  - rozoj: Rosen
+  - belegaj: wunderschön (Mehrzahl)
+  - ilin: sie (Akkusativ Mehrzahl)
+  - plantos: werde pflanzen
+  - Plantu: pflanze!
+  - floro: Blume
+  - hiacinto: Hyazinthe
+  - kelkajn: einige, ein paar (Akkusativ)
+  Deutsch:
+  - Rose: rozo
+  - Tulpe: tulipo
+  - Sonnenblume: sunfloro
+  - Margerite: lekanto
+  - Hyazinthe: hiacinto
+  - Blumenstrauß: bukedo
+  - Garten: ĝardeno
+  - Pflanze: planto
+  - Samen: semo
+  - blühen: flori
+  - welken: velki
+  - gießen: akvumi
+  - Lilie: lilio
+  - Veilchen: violo
+  - Mohn: papavo
+  - Lavendel: lavendo
+  - Flieder: siringo
+  - Blütenblatt: petalo
+  - Orchidee: orkideo
+  - Rosen: rozoj
+  - gepflanzt: plantis
+  - Tulpen: tulipoj
+  - Frühling: printempo
+  - größer: pli granda, pli alta
+  - gekauft: aĉetis
+  - riecht: odoras
+  - Ohne: sen
+  - Pflanzen:
+    - plantoj
+    - planti
+  - Hättest: -us (ŝatus)
+  - brauchst: bezonas
+Gespräch:
+  Titel: Im Garten
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Ho, viaj rozoj estas belegaj!
+    Deutsch: Oh, deine Rosen sind wunderschön!
+  - Wer: Tomaso
+    Esperanto: Dankon! Mi plantis ilin lastan jaron.
+    Deutsch: Danke! Ich habe sie letztes Jahr gepflanzt.
+    Falsche Antworten:
+    - Mi plantos ilin lastan jaron.
+    - Plantu rozojn!
+  - Wer: Lina
+    Esperanto: Kaj kio estas tiu blua floro?
+    Deutsch: Und was ist diese blaue Blume?
+  - Wer: Tomaso
+    Esperanto: Tio estas hiacinto. Ĝi odoras tre bone.
+    Deutsch: Das ist eine Hyazinthe. Sie riecht sehr gut.
+  - Wer: Lina
+    Esperanto: Ĉu mi povus havi kelkajn florojn?
+    Deutsch: Könnte ich ein paar Blumen haben?
+  - Wer: Tomaso
+    Esperanto: Kompreneble! Mi faros bukedon por vi.
+    Deutsch: Natürlich! Ich mache dir einen Strauß.
+    Falsche Antworten:
+    - Kompreneble! Mi faris bukedon lastan jaron.
+    - La trajno malfruas.

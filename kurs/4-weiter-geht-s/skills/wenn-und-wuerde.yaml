@@ -1,0 +1,241 @@
+Skill:
+  Name: Wenn und würde
+  Id: 27
+  Thumbnails:
+  - ❔
+  - 💰
+  - 🪙
+New words:
+- Word: se
+  Translation: wenn
+  Also accepted:
+  - falls
+  Images:
+  - ❔
+  - ❔
+  - ❔
+- Word: riĉa
+  Translation: reich
+  Images:
+  - 💰
+  - 💰
+  - 💰
+- Word: malriĉa
+  Translation: arm
+  Images:
+  - 🪙
+  - 🪙
+  - 🪙
+- Word: mono
+  Translation: Geld
+  Images:
+  - 💵
+  - 💵
+  - 💵
+- Word: domaĝe
+  Translation: schade
+  Images:
+  - 😕
+  - 😕
+  - 😕
+- Word: feliĉa
+  Translation: glücklich
+  Images:
+  - 😄
+  - 😄
+  - 😄
+- Word: malfeliĉa
+  Translation: unglücklich
+  Images:
+  - 😢
+  - 😢
+  - 😢
+- Word: revi
+  Translation: träumen
+  Images:
+  - 💭
+  - 💭
+  - 💭
+- Word: deziri
+  Translation: wünschen
+  Images:
+  - 🌠
+  - 🌠
+  - 🌠
+- Word: vivi
+  Translation: leben
+  Images:
+  - 🌱
+  - 🌱
+  - 🌱
+- Word: mondo
+  Translation: Welt
+  Images:
+  - 🌍
+  - 🌍
+  - 🌍
+- Word: insulo
+  Translation: Insel
+  Images:
+  - 🏝️
+  - 🏝️
+  - 🏝️
+- Word: prefere
+  Translation: lieber
+  Images:
+  - 👍
+  - 👍
+  - 👍
+- Word: certe
+  Translation: sicher
+  Also accepted:
+  - bestimmt
+  Images:
+  - ✔️
+  - ✔️
+  - ✔️
+- Word: eble
+  Translation: vielleicht
+  Images:
+  - 🤷
+  - 🤷
+  - 🤷
+Phrases:
+- Phrase: Se mi estus riĉa, mi vojaĝus tra la mondo.
+  Translation: Wenn ich reich wäre, würde ich um die Welt reisen.
+  Alternative translations:
+  - Wenn ich reich wäre, würde ich durch die Welt reisen.
+  - Wäre ich reich, würde ich um die Welt reisen.
+- Phrase: Mi ŝatus loĝi sur insulo.
+  Translation: Ich würde gern auf einer Insel wohnen.
+  Alternative translations:
+  - Ich würde gerne auf einer Insel wohnen.
+  - Ich möchte auf einer Insel wohnen.
+- Phrase: Se mi havus tempon, mi venus.
+  Translation: Wenn ich Zeit hätte, würde ich kommen.
+  Alternative translations:
+  - Hätte ich Zeit, würde ich kommen.
+- Phrase: Ĉu vi povus helpi min?
+  Translation: Könntest du mir helfen?
+  Alternative translations:
+  - Könnten Sie mir helfen?
+- Phrase: Domaĝe, ke vi ne venis.
+  Translation: Schade, dass du nicht gekommen bist.
+- Phrase: Eble ni iros al la kino morgaŭ.
+  Translation: Vielleicht gehen wir morgen ins Kino.
+- Phrase: Mi deziras al vi feliĉan vivon.
+  Translation: Ich wünsche dir ein glückliches Leben.
+- Phrase: Ŝi estus feliĉa, se vi telefonus.
+  Translation: Sie wäre glücklich, wenn du anrufen würdest.
+- Phrase: Mi prefere restus hejme.
+  Translation: Ich würde lieber zu Hause bleiben.
+  Alternative translations:
+  - Ich bliebe lieber zu Hause.
+- Phrase: Kiam mi estis malriĉa, mi revis pri mono.
+  Translation: Als ich arm war, habe ich von Geld geträumt.
+  Alternative translations:
+  - Als ich arm war, träumte ich von Geld.
+Mini-dictionary:
+  Esperanto:
+  - Se: wenn, falls
+  - estus: wäre
+  - riĉa: reich
+  - vojaĝus: würde reisen
+  - tra: durch
+  - mondo: Welt
+  - loĝi: wohnen
+  - sur: auf
+  - insulo: Insel
+  - havus: hätte
+  - venus: würde kommen
+  - povus: könnte
+  - Domaĝe: schade
+  - Eble: vielleicht
+  - deziras: wünsche, wünscht
+  - feliĉan: glücklichen (Akkusativ)
+  - vivon: Leben (Akkusativ)
+  - feliĉa: glücklich
+  - telefonus: würde anrufen
+  - prefere: lieber
+  - restus: würde bleiben
+  - malriĉa: arm
+  - revis: träumte, hat geträumt
+  - pri: über, von
+  - mono: Geld
+  - farus: würde machen
+  - aĉetus: würde kaufen
+  - domon: Haus (Akkusativ)
+  - maro: Meer
+  - aĉetis: kaufte, hat gekauft
+  - Aĉetu: kaufe!
+  - tuta: ganz
+  - vizitus: würde besuchen
+  - Certe:
+    - sicher
+    - bestimmt
+    - klar
+  - Restu: bleib!
+  - revu: träume! (ni revu = lass uns träumen)
+  Deutsch:
+  - wenn:
+    - se
+    - kiam
+  - reich: riĉa
+  - arm: malriĉa
+  - Geld: mono
+  - schade: domaĝe
+  - glücklich: feliĉa
+  - unglücklich: malfeliĉa
+  - träumen: revi
+  - wünschen: deziri
+  - leben:
+    - vivi
+    - vivo
+  - Welt: mondo
+  - Insel: insulo
+  - lieber: prefere
+  - sicher: certe
+  - vielleicht: eble
+  - wäre: estus
+  - einer: unu
+  - wohnen: loĝi
+  - hätte: havus
+  - Könntest: povus
+  - wünsche: deziras
+  - glückliches: feliĉa
+  - würdest: -us
+  - bleiben: resti
+  - Als:
+    - ol
+    - kiam
+  - geträumt: revis
+Gespräch:
+  Titel: Wenn ich reich wäre …
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Kion vi farus, se vi estus riĉa?
+    Deutsch: Was würdest du machen, wenn du reich wärst?
+  - Wer: Tomaso
+    Esperanto: Mi aĉetus domon apud la maro. Kaj vi?
+    Deutsch: Ich würde ein Haus am Meer kaufen. Und du?
+    Falsche Antworten:
+    - Mi aĉetis domon apud la maro.
+    - Aĉetu domon apud la maro!
+  - Wer: Lina
+    Esperanto: Mi vojaĝus tra la tuta mondo.
+    Deutsch: Ich würde durch die ganze Welt reisen.
+  - Wer: Tomaso
+    Esperanto: Ĉu vi vizitus ankaŭ min?
+    Deutsch: Würdest du auch mich besuchen?
+  - Wer: Lina
+    Esperanto: Certe! Sed domaĝe, mi ne estas riĉa.
+    Deutsch: Klar! Aber schade, ich bin nicht reich.
+    Falsche Antworten:
+    - Ne, mi vizitis vin hieraŭ.
+    - Restu hejme!
+  - Wer: Tomaso
+    Esperanto: Do ni revu kune!
+    Deutsch: Dann lass uns zusammen träumen!

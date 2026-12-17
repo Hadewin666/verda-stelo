@@ -1006,3 +1006,10 @@ DE.update({
     "weg": "for", "finden": "trovi", "karte": "mapo", "entschuldigung": "pardonu", "geh": "iru",
     "bieg": "turnu", "finde": "trovas", "verlaufen": "perdiĝi",
 })
+
+
+# ======================================================================
+# Ab Version 0.6: Zeitformen, In der Natur, Beim Sport (siehe kurs_v06.py)
+from kurs_v06 import erweitern  # noqa: E402
+
+erweitern(MODULES, EO, DE)

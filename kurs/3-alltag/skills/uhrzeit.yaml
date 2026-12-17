@@ -1,0 +1,244 @@
+Skill:
+  Name: Uhrzeit
+  Id: 45
+  Thumbnails:
+  - 🕐
+  - ⏱️
+  - ⏲️
+New words:
+- Word: horo
+  Translation: Stunde
+  Also accepted:
+  - Uhr
+  Images:
+  - 🕐
+  - 🕐
+  - 🕐
+- Word: minuto
+  Translation: Minute
+  Images:
+  - ⏱️
+  - ⏱️
+  - ⏱️
+- Word: sekundo
+  Translation: Sekunde
+  Images:
+  - ⏲️
+  - ⏲️
+  - ⏲️
+- Word: duono
+  Translation: Hälfte
+  Also accepted:
+  - halb
+  Images:
+  - ½
+  - ½
+  - ½
+- Word: kvarono
+  Translation: Viertel
+  Images:
+  - ¼
+  - ¼
+  - ¼
+- Word: tagmezo
+  Translation: Mittag
+  Images:
+  - 🕛
+  - 🕛
+  - 🕛
+- Word: noktomezo
+  Translation: Mitternacht
+- Word: antaŭtagmezo
+  Translation: Vormittag
+- Word: posttagmezo
+  Translation: Nachmittag
+- Word: frue
+  Translation: früh
+  Images:
+  - 🐓
+  - 🐓
+  - 🐓
+- Word: malfrue
+  Translation: spät
+- Word: akurate
+  Translation: pünktlich
+  Also accepted:
+  - genau
+- Word: vekhorloĝo
+  Translation: Wecker
+  Images:
+  - ⏰
+  - ⏰
+  - ⏰
+- Word: kioma
+  Translation: wievielte
+  Also accepted:
+  - wie spät
+Phrases:
+- Phrase: Kioma horo estas?
+  Translation: Wie spät ist es?
+  Alternative translations:
+  - Wie viel Uhr ist es?
+- Phrase: Estas la tria.
+  Translation: Es ist drei Uhr.
+  Alternative translations:
+  - Es ist drei.
+- Phrase: Estas la sepa kaj duono.
+  Translation: Es ist halb acht.
+  Alternative translations:
+  - Es ist sieben Uhr dreißig.
+- Phrase: Estas kvarono post la naŭa.
+  Translation: Es ist Viertel nach neun.
+- Phrase: Estas kvarono antaŭ la oka.
+  Translation: Es ist Viertel vor acht.
+- Phrase: La trajno foriras je la deka.
+  Translation: Der Zug fährt um zehn Uhr ab.
+  Alternative translations:
+  - Der Zug fährt um zehn ab.
+- Phrase: Atendu kvin minutojn!
+  Translation: Warte fünf Minuten!
+- Phrase: Unu minuto havas sesdek sekundojn.
+  Translation: Eine Minute hat sechzig Sekunden.
+- Phrase: Hieraŭ mi venis tro malfrue.
+  Translation: Gestern bin ich zu spät gekommen.
+  Alternative translations:
+  - Gestern kam ich zu spät.
+- Phrase: Venu akurate!
+  Translation: Komm pünktlich!
+- Phrase: La filmo daŭris du horojn.
+  Translation: Der Film hat zwei Stunden gedauert.
+  Alternative translations:
+  - Der Film dauerte zwei Stunden.
+- Phrase: Je noktomezo ni festos la novan jaron.
+  Translation: Um Mitternacht feiern wir das neue Jahr.
+  Alternative translations:
+  - Um Mitternacht werden wir das neue Jahr feiern.
+- Phrase: Mia vekhorloĝo sonoris je la kvina!
+  Translation: Mein Wecker hat um fünf geklingelt!
+  Alternative translations:
+  - Mein Wecker klingelte um fünf!
+  - Mein Wecker hat um fünf Uhr geklingelt!
+- Phrase: Antaŭtagmeze mi laboras, posttagmeze mi lernas.
+  Translation: Vormittags arbeite ich, nachmittags lerne ich.
+  Alternative translations:
+  - Am Vormittag arbeite ich, am Nachmittag lerne ich.
+- Phrase: Mi vekiĝas frue.
+  Translation: Ich wache früh auf.
+Mini-dictionary:
+  Esperanto:
+  - Kioma: der wievielte (Kioma horo? = Wie spät?)
+  - horo: Stunde, Uhr
+  - tria: dritte (la tria = drei Uhr)
+  - sepa: siebte (la sepa = sieben Uhr)
+  - duono: Hälfte (kaj duono = halb)
+  - kvarono: Viertel
+  - post: nach
+  - naŭa: neunte (je la naŭa = um neun)
+  - oka: achte (je la oka = um acht Uhr)
+  - trajno: Zug
+  - foriras: fährt ab
+  - je: um (Uhrzeit)
+  - Atendu: warte!
+  - minutojn: Minuten (Akkusativ)
+  - minuto: Minute
+  - sesdek: sechzig
+  - sekundojn: Sekunden (Akkusativ)
+  - venis: kam, ist gekommen
+  - tro: zu (zu viel)
+  - malfrue: spät
+  - Venu: komm!
+  - akurate: pünktlich
+  - filmo: Film
+  - daŭris: dauerte, hat gedauert
+  - horojn: Stunden (Akkusativ)
+  - noktomezo: Mitternacht
+  - festos: werden feiern
+  - novan: neu (Akkusativ)
+  - jaron: Jahr (Akkusativ)
+  - vekhorloĝo: Wecker
+  - sonoris: klingelte, hat geklingelt
+  - kvina: fünfte (la kvina = fünf Uhr)
+  - Antaŭtagmeze: vormittags
+  - posttagmeze: nachmittags
+  - vekiĝas: wache auf
+  - frue: früh
+  - Rapidu: beeil dich!
+  - alvenis: bin angekommen
+  - neniam: nie
+  - plu: weiter
+  - malfruos: wird zu spät kommen
+  - Tion: das (Akkusativ)
+  - diris: sagte, hat gesagt
+  - lastan: letzte (Akkusativ)
+  - semajnon: Woche (Akkusativ)
+  Deutsch:
+  - Stunde: horo
+  - Minute: minuto
+  - Sekunde: sekundo
+  - Hälfte: duono
+  - Viertel: kvarono
+  - Mittag: tagmezo
+  - Mitternacht: noktomezo
+  - Vormittag: antaŭtagmezo
+  - Nachmittag: posttagmezo
+  - früh:
+    - frue
+    - matene
+  - spät: malfrue
+  - pünktlich: akurate
+  - Wecker: vekhorloĝo
+  - wievielte: kioma
+  - Uhr: horloĝo
+  - halb: … kaj duono (halb acht = la sepa kaj duono)
+  - vor: antaŭ
+  - Zug: trajno
+  - fährt: veturas
+  - um: je
+  - ab: for
+  - Warte: atendu
+  - Minuten: minutoj
+  - sechzig: sesdek
+  - Sekunden: sekundoj
+  - zu: al
+  - gekommen: venis
+  - Komm: venu
+  - Film: filmo
+  - Stunden: horoj
+  - gedauert: daŭris
+  - feiern: festi
+  - neue: nova
+  - Jahr: jaro
+  - geklingelt: sonoris
+  - Vormittags: antaŭtagmeze
+  - nachmittags: posttagmeze
+  - wache: vekiĝas (aufwachen)
+Gespräch:
+  Titel: Zu spät!
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Tomaso, kioma horo estas?
+    Deutsch: Tomaso, wie spät ist es?
+  - Wer: Tomaso
+    Esperanto: Estas la oka kaj duono.
+    Deutsch: Es ist halb neun.
+    Falsche Antworten:
+    - Estas la oka monato.
+    - Mi havas du horojn.
+  - Wer: Lina
+    Esperanto: Ho ve! La trajno foriras je kvarono antaŭ la naŭa!
+    Deutsch: Oh je! Der Zug fährt um Viertel vor neun ab!
+  - Wer: Tomaso
+    Esperanto: Do ni havas nur dek kvin minutojn. Rapidu!
+    Deutsch: Dann haben wir nur fünfzehn Minuten. Beeil dich!
+    Falsche Antworten:
+    - Do ni havis dek kvin horojn.
+    - Do la trajno alvenis hieraŭ.
+  - Wer: Lina
+    Esperanto: Mi neniam plu malfruos!
+    Deutsch: Ich komme nie wieder zu spät!
+  - Wer: Tomaso
+    Esperanto: Tion vi diris ankaŭ lastan semajnon.
+    Deutsch: Das hast du letzte Woche auch gesagt.

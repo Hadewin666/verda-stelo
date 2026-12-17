@@ -1,0 +1,208 @@
+Skill:
+  Name: Wettkampf
+  Id: 42
+  Thumbnails:
+  - 🎖️
+  - 🥇
+  - 🥈
+New words:
+- Word: medalo
+  Translation: Medaille
+  Images:
+  - 🎖️
+  - 🎖️
+  - 🎖️
+- Word: ora
+  Translation: golden
+  Also accepted:
+  - Gold-
+  Images:
+  - 🥇
+  - 🥇
+  - 🥇
+- Word: arĝenta
+  Translation: silbern
+  Images:
+  - 🥈
+  - 🥈
+  - 🥈
+- Word: bronza
+  Translation: bronzen
+  Images:
+  - 🥉
+  - 🥉
+  - 🥉
+- Word: pokalo
+  Translation: Pokal
+  Images:
+  - 🏆
+  - 🏆
+  - 🏆
+- Word: publiko
+  Translation: Publikum
+  Images:
+  - 👏
+  - 👏
+  - 👏
+- Word: trikoto
+  Translation: Trikot
+  Images:
+  - 👕
+  - 👕
+  - 👕
+- Word: venki
+  Translation: siegen
+  Also accepted:
+  - besiegen
+- Word: gajni
+  Translation: gewinnen
+  Also accepted:
+  - erringen
+- Word: teamo
+  Translation: Mannschaft
+  Also accepted:
+  - Team
+- Word: ludanto
+  Translation: Spieler
+- Word: ĉampiono
+  Translation: Meister
+  Also accepted:
+  - Champion
+- Word: poento
+  Translation: Punkt
+- Word: rezulto
+  Translation: Ergebnis
+- Word: arbitracianto
+  Translation: Schiedsrichter
+- Word: ludo
+  Translation: Spiel
+- Word: konkurso
+  Translation: Wettbewerb
+  Also accepted:
+  - Wettkampf
+Phrases:
+- Phrase: Nia teamo venkis!
+  Translation: Unsere Mannschaft hat gewonnen!
+  Alternative translations:
+  - Unser Team hat gewonnen!
+- Phrase: Ŝi gajnis oran medalon.
+  Translation: Sie hat eine Goldmedaille gewonnen.
+- Phrase: La teamo kun la flavaj trikotoj perdis.
+  Translation: Die Mannschaft mit den gelben Trikots hat verloren.
+  Alternative translations:
+  - Das Team mit den gelben Trikots hat verloren.
+- Phrase: Kiu estas la rezulto?
+  Translation: Wie ist das Ergebnis?
+- Phrase: Tri poentoj kontraŭ du.
+  Translation: Drei Punkte zu zwei.
+  Alternative translations:
+  - Drei zu zwei.
+- Phrase: La arbitracianto ne vidis la eraron.
+  Translation: Der Schiedsrichter hat den Fehler nicht gesehen.
+- Phrase: Morgaŭ estos la granda konkurso.
+  Translation: Morgen ist der große Wettbewerb.
+  Alternative translations:
+  - Morgen findet der große Wettkampf statt.
+- Phrase: Se ni venkos, ni ricevos la pokalon.
+  Translation: Wenn wir gewinnen, bekommen wir den Pokal.
+- Phrase: La publiko kantis dum la tuta ludo.
+  Translation: Das Publikum hat während des ganzen Spiels gesungen.
+- Phrase: Li estis ĉampiono antaŭ du jaroj.
+  Translation: Er war vor zwei Jahren Meister.
+Mini-dictionary:
+  Esperanto:
+  - teamo: Mannschaft, Team
+  - venkis: siegte, hat gewonnen
+  - gajnis: gewann, hat gewonnen
+  - oran: golden (Akkusativ)
+  - medalon: Medaille (Akkusativ)
+  - trikotoj: Trikots
+  - rezulto: Ergebnis
+  - poentoj: Punkte
+  - kontraŭ: gegen (tri kontraŭ du = drei zu zwei)
+  - arbitracianto: Schiedsrichter
+  - eraron: Fehler (Akkusativ)
+  - konkurso: Wettbewerb
+  - venkos: werden gewinnen
+  - ricevos: werden bekommen
+  - pokalon: Pokal (Akkusativ)
+  - publiko: Publikum
+  - kantis: sang, hat gesungen
+  - ludo: Spiel
+  - ĉampiono: Meister
+  - jaroj: Jahre
+  - spektis: hast angeschaut
+  - finalon: Finale (Akkusativ)
+  - Venku: siege!
+  - povis: konnte
+  - kredi: glauben
+  - lasta: letzte
+  - poento: Punkt
+  - saltis: sprang, ist gesprungen
+  - orajn: golden (Akkusativ Mehrzahl)
+  - medalojn: Medaillen (Akkusativ)
+  - bronzan: bronzen (Akkusativ)
+  - ŝuon: Schuh (Akkusativ)
+  Deutsch:
+  - Medaille: medalo
+  - golden: ora
+  - silbern: arĝenta
+  - bronzen: bronza
+  - Pokal: pokalo
+  - Publikum: publiko
+  - Trikot: trikoto
+  - siegen: venki
+  - gewinnen:
+    - gajni
+    - venki
+  - Mannschaft: teamo
+  - Spieler: ludanto
+  - Meister: ĉampiono
+  - Punkt: poento
+  - Ergebnis: rezulto
+  - Schiedsrichter: arbitracianto
+  - Spiel: ludo
+  - Wettbewerb: konkurso
+  - gewonnen:
+    - venkis
+    - gajnis
+  - Goldmedaille: ora medalo
+  - gelben: flava
+  - Trikots: trikotoj
+  - Punkte: poentoj
+  - Fehler: eraro
+  - während: dum
+  - ganzen: tuta
+  - Spiels: ludo
+  - gesungen: kantis
+  - Jahren: jaroj
+Gespräch:
+  Titel: Das Finale
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Ĉu vi spektis la finalon hieraŭ?
+    Deutsch: Hast du gestern das Finale gesehen?
+  - Wer: Lina
+    Esperanto: Jes! Nia teamo venkis tri kontraŭ du!
+    Deutsch: Ja! Unsere Mannschaft hat drei zu zwei gewonnen!
+    Falsche Antworten:
+    - Jes! Nia teamo venkos tri kontraŭ du!
+    - Jes! Venku, teamo!
+  - Wer: Tomaso
+    Esperanto: Mi ne povis kredi! Kaj la lasta poento?
+    Deutsch: Ich konnte es nicht glauben! Und der letzte Punkt?
+  - Wer: Lina
+    Esperanto: Belega! La publiko saltis kaj kantis.
+    Deutsch: Wunderschön! Das Publikum ist gesprungen und hat gesungen.
+  - Wer: Tomaso
+    Esperanto: Kaj nun ili ricevos la pokalon.
+    Deutsch: Und jetzt bekommen sie den Pokal.
+  - Wer: Lina
+    Esperanto: Kaj orajn medalojn!
+    Deutsch: Und Goldmedaillen!
+    Falsche Antworten:
+    - Kaj bronzan ŝuon!
+    - Kaj ni naĝis en la lago.

@@ -1,0 +1,240 @@
+Skill:
+  Name: Wetter und Jahreszeiten
+  Id: 33
+  Thumbnails:
+  - 🌦️
+  - ☀️
+  - 🌙
+New words:
+- Word: vetero
+  Translation: Wetter
+  Images:
+  - 🌦️
+  - 🌦️
+  - 🌦️
+- Word: suno
+  Translation: Sonne
+  Images:
+  - ☀️
+  - ☀️
+  - ☀️
+- Word: luno
+  Translation: Mond
+  Images:
+  - 🌙
+  - 🌙
+  - 🌙
+- Word: stelo
+  Translation: Stern
+  Images:
+  - ⭐
+  - ⭐
+  - ⭐
+- Word: nubo
+  Translation: Wolke
+  Images:
+  - ☁️
+  - ☁️
+  - ☁️
+- Word: pluvo
+  Translation: Regen
+  Images:
+  - 🌧️
+  - 🌧️
+  - 🌧️
+- Word: neĝo
+  Translation: Schnee
+  Images:
+  - ❄️
+  - ❄️
+  - ❄️
+- Word: vento
+  Translation: Wind
+  Images:
+  - 💨
+  - 💨
+  - 💨
+- Word: ŝtormo
+  Translation: Sturm
+  Images:
+  - ⛈️
+  - ⛈️
+  - ⛈️
+- Word: fulmo
+  Translation: Blitz
+  Images:
+  - ⚡
+  - ⚡
+  - ⚡
+- Word: nebulo
+  Translation: Nebel
+  Images:
+  - 🌫️
+  - 🌫️
+  - 🌫️
+- Word: ĉielarko
+  Translation: Regenbogen
+  Images:
+  - 🌈
+  - 🌈
+  - 🌈
+- Word: temperaturo
+  Translation: Temperatur
+  Images:
+  - 🌡️
+  - 🌡️
+  - 🌡️
+- Word: printempo
+  Translation: Frühling
+  Images:
+  - 🌸
+  - 🌸
+  - 🌸
+- Word: somero
+  Translation: Sommer
+  Images:
+  - 🌞
+  - 🌞
+  - 🌞
+- Word: aŭtuno
+  Translation: Herbst
+  Images:
+  - 🍂
+  - 🍂
+  - 🍂
+- Word: vintro
+  Translation: Winter
+  Images:
+  - ⛄
+  - ⛄
+  - ⛄
+- Word: ĉielo
+  Translation: Himmel
+- Word: tondro
+  Translation: Donner
+Phrases:
+- Phrase: Kia estas la vetero hodiaŭ?
+  Translation: Wie ist das Wetter heute?
+- Phrase: Hodiaŭ pluvas kaj blovas forta vento.
+  Translation: Heute regnet es und es weht ein starker Wind.
+- Phrase: Morgaŭ neĝos.
+  Translation: Morgen wird es schneien.
+  Alternative translations:
+  - Morgen schneit es.
+- Phrase: Hieraŭ estis ŝtormo kun fulmoj kaj tondro.
+  Translation: Gestern war ein Sturm mit Blitzen und Donner.
+  Alternative translations:
+  - Gestern gab es einen Sturm mit Blitzen und Donner.
+- Phrase: Post la pluvo aperis ĉielarko.
+  Translation: Nach dem Regen erschien ein Regenbogen.
+  Alternative translations:
+  - Nach dem Regen ist ein Regenbogen erschienen.
+- Phrase: En somero la suno brilas longe.
+  Translation: Im Sommer scheint die Sonne lange.
+- Phrase: En vintro la temperaturo estas malalta.
+  Translation: Im Winter ist die Temperatur niedrig.
+- Phrase: Nokte ni vidas la lunon kaj la stelojn.
+  Translation: Nachts sehen wir den Mond und die Sterne.
+- Phrase: Ĉu vi preferas printempon aŭ aŭtunon?
+  Translation: Magst du lieber den Frühling oder den Herbst?
+  Alternative translations:
+  - Magst du lieber Frühling oder Herbst?
+- Phrase: Se estus pli varme, ni irus al la strando.
+  Translation: Wenn es wärmer wäre, würden wir an den Strand gehen.
+Mini-dictionary:
+  Esperanto:
+  - vetero: Wetter
+  - blovas: weht
+  - forta: stark
+  - vento: Wind
+  - neĝos: es wird schneien
+  - ŝtormo: Sturm
+  - fulmoj: Blitze
+  - tondro: Donner
+  - pluvo: Regen
+  - aperis: erschien
+  - ĉielarko: Regenbogen
+  - suno: Sonne
+  - brilas:
+    - scheint
+    - glänzt
+    - leuchten
+  - vintro: Winter
+  - temperaturo: Temperatur
+  - malalta: niedrig
+  - Nokte: nachts
+  - vidas: sehen, sieht
+  - lunon: Mond (Akkusativ)
+  - stelojn: Sterne (Akkusativ)
+  - preferas: magst lieber, bevorzugst
+  - printempon: Frühling (Akkusativ)
+  - aŭtunon: Herbst (Akkusativ)
+  - pluvos: es wird regnen
+  - brilos: wird scheinen
+  - pluvis: es regnete
+  - brilis: schien
+  - Pluvu: regne!
+  - povos: werden können
+  - promeni: spazieren gehen
+  - kunportu: nimm mit!
+  - pluvombrelon: Regenschirm (Akkusativ)
+  - diros: wirst sagen
+  - Brilu: scheine!
+  - Oni: man
+  - scias: weiß
+  Deutsch:
+  - Wetter: vetero
+  - Sonne: suno
+  - Mond: luno
+  - Stern: stelo
+  - Wolke: nubo
+  - Regen: pluvo
+  - Schnee: neĝo
+  - Wind: vento
+  - Sturm: ŝtormo
+  - Blitz: fulmo
+  - Nebel: nebulo
+  - Regenbogen: ĉielarko
+  - Temperatur: temperaturo
+  - Winter: vintro
+  - Donner: tondro
+  - weht: blovas
+  - starker: forta
+  - schneien: neĝi
+  - Blitzen: fulmoj
+  - erschien: aperis
+  - scheint: brilas
+  - niedrig: malalta
+  - Nachts: nokte
+  - Sterne: steloj
+  - wärmer: pli varma
+Gespräch:
+  Titel: Wie wird das Wetter?
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Tomaso
+    Esperanto: Kia vetero estos morgaŭ?
+    Deutsch: Wie wird das Wetter morgen?
+  - Wer: Lina
+    Esperanto: Matene pluvos, sed posttagmeze la suno brilos.
+    Deutsch: Morgens regnet es, aber nachmittags scheint die Sonne.
+    Falsche Antworten:
+    - Matene pluvis, sed posttagmeze la suno brilis.
+    - Pluvu matene!
+  - Wer: Tomaso
+    Esperanto: Bone! Do ni povos promeni.
+    Deutsch: Gut! Dann können wir spazieren gehen.
+  - Wer: Lina
+    Esperanto: Jes, sed kunportu vian pluvombrelon!
+    Deutsch: Ja, aber nimm deinen Regenschirm mit!
+  - Wer: Tomaso
+    Esperanto: Kial? Vi diris, ke la suno brilos!
+    Deutsch: Warum? Du hast gesagt, dass die Sonne scheint!
+    Falsche Antworten:
+    - Kial? Vi diros, ke la suno brilis!
+    - Kial? Brilu, suno!
+  - Wer: Lina
+    Esperanto: Oni neniam scias.
+    Deutsch: Man weiß nie.

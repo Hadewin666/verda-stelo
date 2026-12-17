@@ -1,0 +1,253 @@
+Skill:
+  Name: Tiere in der Natur
+  Id: 34
+  Thumbnails:
+  - 🐻
+  - 🐺
+  - 🦊
+New words:
+- Word: urso
+  Translation: Bär
+  Images:
+  - 🐻
+  - 🐻
+  - 🐻
+- Word: lupo
+  Translation: Wolf
+  Images:
+  - 🐺
+  - 🐺
+  - 🐺
+- Word: vulpo
+  Translation: Fuchs
+  Images:
+  - 🦊
+  - 🦊
+  - 🦊
+- Word: cervo
+  Translation: Hirsch
+  Images:
+  - 🦌
+  - 🦌
+  - 🦌
+- Word: leporo
+  Translation: Hase
+  Images:
+  - 🐇
+  - 🐇
+  - 🐇
+- Word: sciuro
+  Translation: Eichhörnchen
+  Images:
+  - 🐿️
+  - 🐿️
+  - 🐿️
+- Word: erinaco
+  Translation: Igel
+  Images:
+  - 🦔
+  - 🦔
+  - 🦔
+- Word: aglo
+  Translation: Adler
+  Images:
+  - 🦅
+  - 🦅
+  - 🦅
+- Word: strigo
+  Translation: Eule
+  Images:
+  - 🦉
+  - 🦉
+  - 🦉
+- Word: papilio
+  Translation: Schmetterling
+  Images:
+  - 🦋
+  - 🦋
+  - 🦋
+- Word: abelo
+  Translation: Biene
+  Images:
+  - 🐝
+  - 🐝
+  - 🐝
+- Word: formiko
+  Translation: Ameise
+  Images:
+  - 🐜
+  - 🐜
+  - 🐜
+- Word: serpento
+  Translation: Schlange
+  Images:
+  - 🐍
+  - 🐍
+  - 🐍
+- Word: rano
+  Translation: Frosch
+  Images:
+  - 🐸
+  - 🐸
+  - 🐸
+- Word: anaso
+  Translation: Ente
+  Images:
+  - 🦆
+  - 🦆
+  - 🦆
+- Word: cigno
+  Translation: Schwan
+  Images:
+  - 🦢
+  - 🦢
+  - 🦢
+- Word: apro
+  Translation: Wildschwein
+  Images:
+  - 🐗
+  - 🐗
+  - 🐗
+- Word: araneo
+  Translation: Spinne
+  Images:
+  - 🕷️
+  - 🕷️
+  - 🕷️
+- Word: heliko
+  Translation: Schnecke
+  Images:
+  - 🐌
+  - 🐌
+  - 🐌
+Phrases:
+- Phrase: La vulpo estas ruĝa kaj ruza.
+  Translation: Der Fuchs ist rot und schlau.
+  Alternative translations:
+  - Der Fuchs ist rot und listig.
+- Phrase: En la arbaro ni vidis cervon.
+  Translation: Im Wald haben wir einen Hirsch gesehen.
+- Phrase: La sciuro kolektas nuksojn por la vintro.
+  Translation: Das Eichhörnchen sammelt Nüsse für den Winter.
+- Phrase: Abeloj faras mielon.
+  Translation: Bienen machen Honig.
+- Phrase: La strigo dormas tage kaj ĉasas nokte.
+  Translation: Die Eule schläft am Tag und jagt in der Nacht.
+  Alternative translations:
+  - Die Eule schläft tagsüber und jagt nachts.
+- Phrase: Ĉu vi timas serpentojn?
+  Translation: Hast du Angst vor Schlangen?
+- Phrase: La ranoj kvakas en la lago.
+  Translation: Die Frösche quaken im See.
+- Phrase: Iam lupoj loĝis en ĉi tiu arbaro.
+  Translation: Früher lebten Wölfe in diesem Wald.
+  Alternative translations:
+  - Einst lebten Wölfe in diesem Wald.
+- Phrase: La heliko rampas tre malrapide.
+  Translation: Die Schnecke kriecht sehr langsam.
+- Phrase: Se vi vidos urson, restu trankvila!
+  Translation: Wenn du einen Bären siehst, bleib ruhig!
+Mini-dictionary:
+  Esperanto:
+  - vulpo: Fuchs
+  - ruza: schlau, listig
+  - cervon: Hirsch (Akkusativ)
+  - sciuro: Eichhörnchen
+  - nuksojn: Nüsse (Akkusativ)
+  - Abeloj: Bienen
+  - mielon: Honig (Akkusativ)
+  - strigo: Eule
+  - tage: am Tag, tagsüber
+  - ĉasas: jagt
+  - timas: fürchtest, hast Angst vor
+  - serpentojn: Schlangen (Akkusativ)
+  - ranoj: Frösche
+  - kvakas: quaken
+  - lupoj: Wölfe
+  - loĝis: wohnten, lebten
+  - heliko: Schnecke
+  - rampas: kriecht
+  - urson: Bär (Akkusativ)
+  - trankvila: ruhig
+  - spuroj: Spuren
+  - neĝo: Schnee
+  - pensas: denke, glaube
+  - pasis: kam vorbei
+  - pasos: wird vorbeikommen
+  - pasu: geh vorbei!
+  - aplikaĵo: App
+  - sovaĝa: wild
+  - sekvu: folge! (ni ne sekvu = folgen wir nicht)
+  - spurojn: Spuren (Akkusativ)
+  - sekvis: folgten
+  - urso: Bär
+  Deutsch:
+  - Bär: urso
+  - Wolf: lupo
+  - Fuchs: vulpo
+  - Hirsch: cervo
+  - Hase: leporo
+  - Eichhörnchen: sciuro
+  - Igel: erinaco
+  - Adler: aglo
+  - Eule: strigo
+  - Schmetterling: papilio
+  - Biene: abelo
+  - Ameise: formiko
+  - Schlange: serpento
+  - Frosch: rano
+  - Ente: anaso
+  - Schwan: cigno
+  - Wildschwein: apro
+  - Spinne: araneo
+  - Schnecke: heliko
+  - schlau: ruza
+  - sammelt: kolektas
+  - Nüsse: nuksoj
+  - Bienen: abeloj
+  - Honig: mielo
+  - schläft: dormas
+  - jagt: ĉasas
+  - Angst: timo
+  - Schlangen: serpentoj
+  - Frösche: ranoj
+  - quaken: kvaki
+  - Früher: iam
+  - lebten:
+    - loĝis
+    - vivis
+  - Wölfe: lupoj
+  - diesem: ĉi tiu
+  - kriecht: rampas
+  - Bären: urso
+  - bleib: restu
+Gespräch:
+  Titel: Spuren im Schnee
+  Personen:
+    Lina: 1
+    Tomaso: 2
+  Zeilen:
+  - Wer: Lina
+    Esperanto: Rigardu, spuroj en la neĝo!
+    Deutsch: Schau, Spuren im Schnee!
+  - Wer: Tomaso
+    Esperanto: Ĉu de hundo?
+    Deutsch: Von einem Hund?
+  - Wer: Lina
+    Esperanto: Ne, mi pensas, ke vulpo pasis ĉi tie.
+    Deutsch: Nein, ich glaube, hier ist ein Fuchs vorbeigekommen.
+    Falsche Antworten:
+    - Ne, mi pensas, ke vulpo pasos ĉi tie.
+    - Ne, pasu ĉi tie!
+  - Wer: Tomaso
+    Esperanto: Kiel Vulpo, nia amiko el la aplikaĵo!
+    Deutsch: Wie Vulpo, unser Freund aus der App!
+  - Wer: Lina
+    Esperanto: Ha ha, jes! Sed ĉi tiu vulpo estas sovaĝa.
+    Deutsch: Haha, ja! Aber dieser Fuchs ist wild.
+  - Wer: Tomaso
+    Esperanto: Do ni ne sekvu la spurojn.
+    Deutsch: Dann folgen wir den Spuren lieber nicht.
+    Falsche Antworten:
+    - Do ni sekvis la spurojn hieraŭ.
+    - Do la urso dormas.
