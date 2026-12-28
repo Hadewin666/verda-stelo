@@ -3,6 +3,8 @@
   import { prefs, setPref } from "../prefs"
   import { daily, setGoal, GOAL_OPTIONS } from "../daily"
 
+  import { erstelleSicherung, ladeSicherung } from "../utils/sicherung"
+
   const dispatch = createEventDispatcher()
   const close = () => dispatch("close")
 
@@ -35,6 +37,63 @@
     loadReminder()
     // Die Berechtigungsabfrage laeuft asynchron, danach neu einlesen
     setTimeout(loadReminder, 1500)
+  }
+
+  // Lernstand sichern und uebertragen
+  let dateiFeld
+  let meldung = ""
+  let fehler = false
+  let beschaeftigt = false
+
+  const melde = (text, istFehler = false) => {
+    meldung = text
+    fehler = istFehler
+  }
+
+  const sichern = async () => {
+    beschaeftigt = true
+    try {
+      const { name, inhalt } = await erstelleSicherung()
+      if (bridge && bridge.saveFile) {
+        // In der Android-App fragt das System, wohin die Datei soll
+        bridge.saveFile(name, inhalt)
+        melde("")
+      } else {
+        const url = URL.createObjectURL(
+          new Blob([inhalt], { type: "application/json" })
+        )
+        const link = document.createElement("a")
+        link.href = url
+        link.download = name
+        document.body.appendChild(link)
+        link.click()
+        link.remove()
+        setTimeout(() => URL.revokeObjectURL(url), 60000)
+        melde(`Gesichert als ${name} (im Download-Ordner).`)
+      }
+    } catch {
+      melde("Das Sichern hat nicht geklappt.", true)
+    }
+    beschaeftigt = false
+  }
+
+  const laden = async (event) => {
+    const feld = event.target
+    const datei = feld.files && feld.files[0]
+    if (!datei) return
+    beschaeftigt = true
+    try {
+      const anzahl = await ladeSicherung(await datei.text())
+      melde(
+        `Geladen: ${anzahl} ${anzahl === 1 ? "Lektion" : "Lektionen"} mit Lernstand.`
+      )
+      // Neu laden, damit Kurs, Serie und Statistik den neuen Stand zeigen
+      setTimeout(() => window.location.reload(), 1500)
+    } catch (err) {
+      melde(err.message || "Das Laden hat nicht geklappt.", true)
+      beschaeftigt = false
+    }
+    feld.value = ""
   }
 
   onMount(() => {
@@ -167,6 +226,46 @@
       />
     </label>
 
+    <div class="option column" data-test="backup">
+      <span class="text">
+        <span class="title">💾 Lernstand</span>
+        <span class="hint">
+          Er liegt nur auf diesem Gerät. Mit einer Datei kannst du ihn sichern
+          oder auf ein anderes Gerät übertragen. Beim Laden kommt der Stand aus
+          der Datei dazu, es geht nichts verloren.
+        </span>
+      </span>
+      <div class="goals">
+        <button
+          type="button"
+          class="wide"
+          disabled={beschaeftigt}
+          data-test="backup save"
+          on:click={sichern}>Sichern</button
+        >
+        <button
+          type="button"
+          class="wide"
+          disabled={beschaeftigt}
+          data-test="backup load"
+          on:click={() => dateiFeld.click()}>Laden</button
+        >
+        <input
+          type="file"
+          accept=".json,application/json"
+          hidden
+          bind:this={dateiFeld}
+          data-test="backup file"
+          on:change={laden}
+        />
+      </div>
+      {#if meldung}
+        <span class="hint" class:fehler role="status" data-test="backup message"
+          >{meldung}</span
+        >
+      {/if}
+    </div>
+
     <button type="button" class="done" on:click={close}>Fertig</button>
   </div>
 </div>
@@ -260,6 +359,12 @@
   .hint {
     font-size: 0.85rem;
     color: var(--vs-text-muted);
+  }
+  .hint.fehler {
+    color: var(--vs-danger);
+  }
+  .goals button:disabled {
+    opacity: 0.5;
   }
   .switch {
     appearance: none;

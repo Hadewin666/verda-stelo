@@ -16,7 +16,7 @@
 
   const homepageLink = $page?.params?.courseName
     ? `course/${$page.params.courseName}/`
-    : "/"
+    : "."
 
   let showSettings = false
 
@@ -36,7 +36,7 @@
 <NavBar>
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <div slot="left" on:click|capture={onLogoClick} data-test="navbar logo">
-    <Logo src="/images/esperanto-logo.svg" alt="Verda Stelo" link={homepageLink} />
+    <Logo src="images/esperanto-logo.svg" alt="Verda Stelo" link={homepageLink} />
   </div>
 
   <div slot="right">

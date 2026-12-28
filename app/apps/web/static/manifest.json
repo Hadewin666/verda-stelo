@@ -7,8 +7,8 @@
   "theme_color": "#1f7a3f",
   "display": "standalone",
   "orientation": "portrait",
-  "start_url": "/course/esperanto-de/",
-  "scope": "/",
+  "start_url": "course/esperanto-de/",
+  "scope": "./",
   "icons": [
     {
       "src": "logo-192.png",
