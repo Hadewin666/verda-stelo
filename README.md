@@ -34,6 +34,8 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 
 Der Lernstand liegt nur auf dem jeweiligen Gerät. Unter ⚙️ → **Lernstand** kannst du ihn als Datei sichern und auf einem anderen Gerät laden.
 
+Ist auf dem Handy auch die App Alivo installiert (ab 0.14.0), teilen beide Apps gelernte Wörter direkt miteinander. Wörter aus Alivo stehen im Wörterbuch unter „Aus Alivo“.
+
 ## Aufbau
 
 ```

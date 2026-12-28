@@ -14,6 +14,7 @@
   import { get_wordlist } from "../../../course-client"
   import { loadSkillStats, startedIds } from "../../../utils/progress"
   import { speak } from "../../../media/sound"
+  import { alivoWoerter, schluessel } from "../../../alivo"
   import { prefs } from "../../../prefs"
 
   export let courseName
@@ -37,6 +38,17 @@
     loaded = true
   })
 
+  // Woerter aus der App Alivo, deren Lektion hier noch nicht angefangen ist
+  const kurswoerter = new Map(
+    lessons.flatMap((lesson) =>
+      lesson.words.map((word) => [schluessel(word.eo), { word, id: lesson.id }])
+    )
+  )
+  $: ausAlivo = Object.entries($alivoWoerter)
+    .filter(([key]) => !(kurswoerter.has(key) && unlocked.has(kurswoerter.get(key).id)))
+    .map(([key, wort]) => (kurswoerter.has(key) ? kurswoerter.get(key).word : wort))
+    .sort((a, b) => a.eo.localeCompare(b.eo, "eo"))
+
   $: open = lessons.filter((lesson) => unlocked.has(lesson.id))
   $: locked = lessons.filter((lesson) => !unlocked.has(lesson.id))
   $: totalWords = lessons.reduce((n, lesson) => n + lesson.words.length, 0)
@@ -52,6 +64,11 @@
       lesson,
       entries: (showPhrases ? lesson.phrases : lesson.words).filter(matches),
     }))
+    .concat(
+      showPhrases
+        ? []
+        : { lesson: { id: "alivo", title: "Aus Alivo" }, entries: ausAlivo.filter(matches) }
+    )
     .filter(({ entries }) => entries.length)
 </script>
 
@@ -68,7 +85,7 @@
       <h1>Wörterbuch</h1>
       {#if loaded}
         <p class="sub" data-test="dictionary count">
-          {openWords} von {totalWords} Wörtern freigeschaltet
+          {openWords} von {totalWords} Wörtern freigeschaltet{#if ausAlivo.length}, {ausAlivo.length} aus Alivo{/if}
         </p>
       {/if}
     </div>
@@ -94,12 +111,12 @@
     >
   </div>
 
-  {#if loaded && open.length === 0}
+  {#if loaded && open.length === 0 && ausAlivo.length === 0}
     <div class="empty">
       <p>Noch leer! Jede Lektion, die du anfängst, füllt dein Wörterbuch.</p>
       <a class="button-like" href={`course/${courseName}`}>Zur ersten Lektion</a>
     </div>
-  {:else if loaded && results.length === 0}
+  {:else if loaded && results.length === 0 && q}
     <p class="empty">Nichts gefunden für „{query}“.</p>
   {/if}
 
