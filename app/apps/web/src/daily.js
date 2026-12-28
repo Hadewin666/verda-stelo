@@ -103,6 +103,8 @@ const notifyServer = () => {
   // Optional: meldet dem Pi, dass heute geuebt wurde (z. B. fuer Home Assistant).
   // Ohne Konfiguration antwortet der Server einfach mit 204.
   if (!isBrowser() || typeof fetch === "undefined") return
+  // Auf GitHub Pages (Unterordner) gibt es keinen Server, der zuhoert
+  if (new URL(document.baseURI).pathname !== "/") return
   try {
     const state = get(daily)
     const params = `tag=${dayKey()}&heute=${getToday(state)}&ziel=${state.goal}`

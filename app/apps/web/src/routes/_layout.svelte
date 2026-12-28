@@ -99,30 +99,17 @@
 </script>
 
 <svelte:head>
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta
-    name="twitter:description"
-    content="an experiment to create a community-owned language-learning
-    platform"
-  />
-  <meta name="twitter:title" content="LibreLingo" />
-
-  <meta
-    name="twitter:image"
-    content="https://librelingo.app/images/social_cover_1.png"
-  />
-  <meta name="twitter:creator" content="@cacophonism" />
-
-  <meta property="og:title" content="LibreLingo" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Verda Stelo – Esperanto lernen" />
   <meta
     property="og:description"
-    content="an experiment to create a community-driven language-learning
-    platform"
+    content="Esperanto lernen mit Vulpo: frei, ohne Konto und ohne Werbung"
   />
   <meta
     property="og:image"
-    content="https://librelingo.app/images/social_cover_1.png"
+    content="https://raw.githubusercontent.com/Hadewin666/verda-stelo/main/fastlane/metadata/android/de-DE/images/featureGraphic.png"
   />
+  <meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
 {#if isBrowser() !== true}

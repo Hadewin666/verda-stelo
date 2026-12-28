@@ -2,6 +2,7 @@ package io.github.hadewin666.verdastelo;
 
 import android.Manifest;
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.res.Configuration;
@@ -10,12 +11,18 @@ import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.Toast;
+
+import java.io.IOException;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
 
 /**
  * Zeigt die Lern-App in einer WebView. Alle Inhalte (Kurs, Audio, Bilder)
@@ -29,6 +36,14 @@ public class MainActivity extends Activity {
     static final String START_PATH = "/course/esperanto-de/";
 
     private static final int REQUEST_NOTIFICATIONS = 42;
+    private static final int REQUEST_SAVE = 43;
+    private static final int REQUEST_OPEN = 44;
+    private static final String STATE_SAVE = "zuSpeichern";
+
+    // Lernstand, der auf den gewaehlten Speicherort wartet
+    private String pendingSave;
+    // Antwort an das Dateifeld der Web-App ("Lernstand laden")
+    private ValueCallback<Uri[]> pendingOpen;
 
     private WebView webView;
 
@@ -113,14 +128,88 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
-        webView.setWebChromeClient(new WebChromeClient());
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback,
+                    FileChooserParams params) {
+                finishOpen(null);
+                pendingOpen = callback;
+                // Alle Dateien zeigen: manche Dateimanager kennen den Typ JSON nicht
+                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE)
+                        .setType("*/*");
+                try {
+                    startActivityForResult(intent, REQUEST_OPEN);
+                } catch (ActivityNotFoundException e) {
+                    finishOpen(null);
+                    toast("Keine App zum Auswählen von Dateien gefunden");
+                }
+                return true;
+            }
+        });
         webView.addJavascriptInterface(new AppBridge(this), "VerdaStelo");
 
         if (savedInstanceState != null) {
+            pendingSave = savedInstanceState.getString(STATE_SAVE);
             webView.restoreState(savedInstanceState);
         } else {
             webView.loadUrl(ORIGIN + START_PATH);
         }
+    }
+
+    /** Oeffnet den Systemdialog "Speichern unter" fuer den Lernstand. */
+    void saveFile(String name, String content) {
+        pendingSave = content;
+        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                .addCategory(Intent.CATEGORY_OPENABLE)
+                .setType("application/json")
+                .putExtra(Intent.EXTRA_TITLE, name);
+        try {
+            startActivityForResult(intent, REQUEST_SAVE);
+        } catch (ActivityNotFoundException e) {
+            pendingSave = null;
+            toast("Keine App zum Speichern von Dateien gefunden");
+        }
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        Uri uri = resultCode == RESULT_OK && data != null ? data.getData() : null;
+        if (requestCode == REQUEST_OPEN) {
+            finishOpen(uri);
+        } else if (requestCode == REQUEST_SAVE) {
+            String content = pendingSave;
+            pendingSave = null;
+            if (uri != null && content != null) {
+                writeFile(uri, content);
+            }
+        }
+    }
+
+    private void writeFile(Uri uri, String content) {
+        // "wt": eine vorhandene, laengere Datei wird vollstaendig ersetzt
+        try (OutputStream out = getContentResolver().openOutputStream(uri, "wt")) {
+            if (out == null) {
+                throw new IOException("kein Zugriff");
+            }
+            out.write(content.getBytes(StandardCharsets.UTF_8));
+            toast("Lernstand gesichert");
+        } catch (IOException | SecurityException e) {
+            toast("Sichern hat nicht geklappt");
+        }
+    }
+
+    /** Das Dateifeld braucht immer eine Antwort, sonst reagiert es nicht mehr. */
+    private void finishOpen(Uri uri) {
+        if (pendingOpen != null) {
+            pendingOpen.onReceiveValue(uri == null ? null : new Uri[] {uri});
+            pendingOpen = null;
+        }
+    }
+
+    private void toast(String text) {
+        Toast.makeText(this, text, Toast.LENGTH_LONG).show();
     }
 
     /** Fragt ab Android 13 nach der Erlaubnis fuer Benachrichtigungen. */
@@ -136,6 +225,7 @@ public class MainActivity extends Activity {
     protected void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
         webView.saveState(outState);
+        outState.putString(STATE_SAVE, pendingSave);
     }
 
     @Override

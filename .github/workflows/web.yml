@@ -1,0 +1,68 @@
+name: Web-Version
+
+# Baut die Web-App und veroeffentlicht sie auf GitHub Pages.
+# Einmalig einschalten: Settings -> Pages -> Source: GitHub Actions
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "kurs/**"
+      - ".github/workflows/web.yml"
+  # Neue Sprachdateien committet der Workflow "Sprachausgabe"; solche Commits
+  # loesen "push" nicht aus, deshalb danach noch einmal bauen
+  workflow_run:
+    workflows: [Sprachausgabe]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web-version
+  cancel-in-progress: true
+
+jobs:
+  web:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Web-App bauen
+        env:
+          WEB_BASIS: ${{ github.event.repository.name }}
+        run: |
+          mkdir -p app/courses
+          cp -r kurs app/courses/esperanto-de
+          cd app
+          npx --yes yarn@1.22.22 install --frozen-lockfile --ignore-engines --network-timeout 600000
+          pip install --prefer-binary -r requirements.txt
+          ./scripts/build.sh
+          # Unbekannte Adressen bekommen die App-Shell (wie bei nginx)
+          cd "apps/web/__sapper__/export/$WEB_BASIS"
+          cp service-worker-index.html 404.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/apps/web/__sapper__/export/${{ github.event.repository.name }}
+
+      - name: Auf GitHub Pages veroeffentlichen
+        id: pages
+        uses: actions/deploy-pages@v4

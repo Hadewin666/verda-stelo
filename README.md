@@ -30,6 +30,10 @@ Als **Android-App** funktioniert sie komplett offline. Alternativ läuft sie als
 * **Android (Beta):** APK unter [Releases](https://github.com/Hadewin666/verda-stelo/releases) herunterladen. Bequemer geht es mit [Obtainium](https://obtainium.imranr.dev/), dann kommen Updates automatisch. Schritt für Schritt: **[Anleitung für Obtainium](OBTAINIUM.md)**
 * **F-Droid:** beantragt
 
+* **Im Browser (PC, iPhone, …):** https://hadewin666.github.io/verda-stelo/ – funktioniert nach dem ersten Besuch auch offline und lässt sich als App installieren.
+
+Der Lernstand liegt nur auf dem jeweiligen Gerät. Unter ⚙️ → **Lernstand** kannst du ihn als Datei sichern und auf einem anderen Gerät laden.
+
 ## Aufbau
 
 ```
@@ -53,6 +57,14 @@ cd android && gradle assembleDebug  # oder das Projekt "android" in Android Stud
 ```
 
 Release-APKs baut GitHub Actions automatisch, sobald ein Tag wie `v0.1.0-beta` gepusht wird. Die Anleitung steht in [VEROEFFENTLICHEN.md](VEROEFFENTLICHEN.md).
+
+## Web-Version auf GitHub Pages
+
+Der Workflow `.github/workflows/web.yml` baut die Web-App bei jeder Änderung auf `main` und veröffentlicht sie. Einmalig nötig: **Settings → Pages → Source: GitHub Actions**. Von Hand baut man sie für einen Unterordner so:
+
+```bash
+WEB_BASIS=verda-stelo ./app/scripts/build.sh   # Kurs vorher nach app/courses/esperanto-de kopieren
+```
 
 ## Als Web-App selbst hosten (Docker)
 

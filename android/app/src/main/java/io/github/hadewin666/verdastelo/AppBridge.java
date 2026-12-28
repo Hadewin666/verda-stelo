@@ -40,6 +40,17 @@ final class AppBridge {
         });
     }
 
+    /** Lernstand als Datei speichern, den Ort waehlt man im Systemdialog */
+    @JavascriptInterface
+    public void saveFile(final String name, final String content) {
+        activity.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                activity.saveFile(name, content);
+            }
+        });
+    }
+
     @JavascriptInterface
     public void setReminder(boolean enabled, int hour, int minute) {
         Reminders.configure(activity, enabled, hour, minute);

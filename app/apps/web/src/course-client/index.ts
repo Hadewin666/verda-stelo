@@ -134,7 +134,7 @@ const formatSkilldata = async (
     skillId,
     challengesPerLevel,
     reviewChallenges: gistId ? [] : getReviewChallenges(courseName, skillName),
-    courseURL: `/course/${courseName}`,
+    courseURL: `course/${courseName}`,
   }
 }
 
