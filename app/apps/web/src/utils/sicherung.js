@@ -4,6 +4,7 @@
 // wurde, bleibt erhalten, und dieselbe Datei zweimal zu laden aendert nichts.
 import db from "../db/db"
 import { dayKey } from "../daily"
+import { mischeWoerter, STORAGE_KEY as ALIVO } from "../alivo"
 import { loadJSON } from "./storage"
 
 export const KENNUNG = "verda-stelo-lernstand"
@@ -15,7 +16,7 @@ const STERNE = "verdastelo-sterne"
 const SPIELE = "verdastelo-spiele"
 const GESEHEN = "verdastelo-gesehen"
 const EINSTELLUNGEN = "verdastelo-einstellungen"
-const SCHLUESSEL = [TAGE, STATISTIK, STERNE, SPIELE, GESEHEN, EINSTELLUNGEN]
+const SCHLUESSEL = [TAGE, STATISTIK, STERNE, SPIELE, GESEHEN, ALIVO, EINSTELLUNGEN]
 
 // Bei diesen Spielen ist ein kleinerer Wert besser (Zuege)
 const WENIGER_IST_BESSER = new Set(["memory"])
@@ -121,6 +122,7 @@ export const mische = (hier, dort) => {
       [STERNE]: mischeSterne(a[STERNE], b[STERNE]),
       [SPIELE]: mischeSpiele(a[SPIELE], b[SPIELE]),
       [GESEHEN]: mischeGesehen(a[GESEHEN], b[GESEHEN]),
+      [ALIVO]: mischeWoerter(a[ALIVO], b[ALIVO]),
       [EINSTELLUNGEN]: {
         ...objekt(sonst[EINSTELLUNGEN]),
         ...objekt(vorrang[EINSTELLUNGEN]),

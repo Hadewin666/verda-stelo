@@ -40,6 +40,12 @@ final class AppBridge {
         });
     }
 
+    /** Gelernte Woerter mit der App Alivo austauschen (Antwort kommt als Ereignis) */
+    @JavascriptInterface
+    public void exchangeWords(String words) {
+        activity.exchangeWords(words);
+    }
+
     /** Lernstand als Datei speichern, den Ort waehlt man im Systemdialog */
     @JavascriptInterface
     public void saveFile(final String name, final String content) {

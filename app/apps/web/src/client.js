@@ -37,6 +37,11 @@ sapper.start({
   target: document.querySelector("#sapper"),
 })
 
+// Nur in der Android-App: gelernte Woerter mit der App Alivo teilen
+if (window.VerdaStelo && window.VerdaStelo.exchangeWords) {
+  import("./alivo").then(({ starteAustausch }) => starteAustausch(window.VerdaStelo))
+}
+
 if (!window.isCypress) {
   require("@openfonts/noto-sans_all")
 }

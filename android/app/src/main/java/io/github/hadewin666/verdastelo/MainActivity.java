@@ -23,6 +23,11 @@ import android.widget.Toast;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.RejectedExecutionException;
+
+import org.json.JSONObject;
 
 /**
  * Zeigt die Lern-App in einer WebView. Alle Inhalte (Kurs, Audio, Bilder)
@@ -46,6 +51,9 @@ public class MainActivity extends Activity {
     private ValueCallback<Uri[]> pendingOpen;
 
     private WebView webView;
+
+    // Nacheinander und nicht im Hauptthread: Alivo muss dafuer evtl. erst starten
+    private final ExecutorService exchangeThread = Executors.newSingleThreadExecutor();
 
     // Farben wie in der Web-App (hell / dunkel)
     private static final int BAR_LIGHT = 0xFF1F7A3F;
@@ -157,6 +165,37 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** Schickt die Woerter an Alivo und meldet die Antwort der Web-App. */
+    void exchangeWords(final String words) {
+        try {
+            exchangeThread.execute(new Runnable() {
+                @Override
+                public void run() {
+                    final String answer = WordExchange.exchange(getApplicationContext(), words);
+                    if (answer != null) {
+                        runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                deliverWords(answer);
+                            }
+                        });
+                    }
+                }
+            });
+        } catch (RejectedExecutionException e) {
+            // App wird gerade beendet
+        }
+    }
+
+    private void deliverWords(String answer) {
+        if (webView != null && !isDestroyed()) {
+            // JSONObject.quote macht aus dem Text ein sicheres JavaScript-Literal
+            webView.evaluateJavascript(
+                    "window.dispatchEvent(new CustomEvent('verdastelo-alivo',{detail:"
+                            + JSONObject.quote(answer) + "}))", null);
+        }
+    }
+
     /** Oeffnet den Systemdialog "Speichern unter" fuer den Lernstand. */
     void saveFile(String name, String content) {
         pendingSave = content;
@@ -242,6 +281,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        exchangeThread.shutdown();
         if (webView != null) {
             webView.destroy();
         }
